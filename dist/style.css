@@ -27,3 +27,5 @@
 .venue-header{position:sticky;top:0;z-index:2;background:#1b2229;padding-top:3px}#inspector .venue-header .inspector-title{position:static;padding-top:0;font-size:21px}.venue-header .inspector-type{font-size:11px;margin-bottom:9px}.venue-header .live-venue{margin-bottom:0;padding:10px 0}.venue-header .live-venue strong{font-size:16px}.venue-header+.select-label{margin-top:16px}
 #inspector .select-label{display:block}
 @media(max-width:650px){#inspector,.inspecting #inspector{top:auto;bottom:310px;height:270px;left:12px;right:12px;width:auto}.venue-header .live-venue{padding:7px 0}.venue-header .inspector-type{margin-bottom:5px}#inspector .venue-header .inspector-title{font-size:19px;padding-bottom:4px}.venue-header .live-venue strong{font-size:15px}}
+.spacing-note{margin:8px 0 15px;line-height:1.5}.inspecting #controls .spacing-note{display:none}#controls label[for=width]{flex-wrap:wrap;gap:4px}#controls label[for=width] output{margin-left:auto}
+@media(min-width:1001px){#controls{max-height:calc(100dvh - 410px)}#controls h1{font-size:18px}#controls .range-label{margin-top:14px}#controls .intro{margin-bottom:12px}#controls .select-label{margin-top:12px}}
