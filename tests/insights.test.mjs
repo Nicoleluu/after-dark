@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {layoutInsight,baselineContext,metricComparison} from '../dist/insights.js';
+import {defaultConfig,clone} from '../dist/data.js';
+test('diagnosis ranks accumulated queue exposure and includes unfinished waits',()=>{const r=layoutInsight({stalls:[{queuePersonMinutes:5,peakQueue:3,fullFraction:.2,pendingQueue:0},{queuePersonMinutes:12,peakQueue:6,fullFraction:.8,pendingQueue:2}]});assert.match(r.title,/Herbal ribs/);assert.match(r.evidence,/12.0 person-minutes/);assert.match(r.evidence,/2 still waiting/);});
+test('baseline flags scenario changes but allows layout and service experiments',()=>{const a=defaultConfig(),b=clone(a);b.width=4;b.service=2;assert.equal(baselineContext(a,b).matched,true);b.crowd++;assert.equal(baselineContext(a,b).matched,false);b.crowd--;b.mix.play++;assert.equal(baselineContext(a,b).matched,false);});
+test('deltas distinguish percentage points, improvements and missing observations',()=>{assert.deepEqual(metricComparison(.9,.8,true,true),{text:'+10 percentage points · baseline 80%',tone:'better'});assert.equal(metricComparison(2,3,false,false).tone,'better');assert.equal(metricComparison(4,3,false,false).tone,'worse');assert.equal(metricComparison(null,2,false,false).tone,'neutral');});
