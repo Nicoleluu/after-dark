@@ -31,7 +31,7 @@ export class Simulation{
  }
  this.placeQueues();
  }
- addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],observations:{},landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
+ addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],completedTasks:[],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],observations:{},landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
  visible(a,b){const d=euclidean(a,b),n=Math.ceil(d*3);for(let i=1;i<n;i++){const t=i/n;const sample=cell(a.x+(b.x-a.x)*t,a.z+(b.z-a.z)*t);if(sample!==cell(b.x,b.z)&&this.grid[sample])return false;}return true;}
  scan(a){a.scanCount++;for(let z=Math.max(0,Math.floor(a.z-6));z<Math.min(12,a.z+7);z++)for(let x=Math.max(0,Math.floor(a.x-6));x<Math.min(W,a.x+7);x++){let p={x:x+.5,z:z+.5};if(euclidean(a,p)<=6&&this.visible(a,p))a.known[cell(p.x,p.z)]=1;}
  a.known[cell(a.x,a.z)]=1;
@@ -40,7 +40,7 @@ export class Simulation{
  }
  servicePoint(s){const {w,d}=footprint(s);return {x:s.x+w/2,z:s.fixed?.5:s.z<6?s.z+d+.6:s.z-.6};}
  activityPoint(s,slot){const {w,d}=footprint(s),v=VENDORS[s.id];if(v.group==='play')return {x:s.x+w*((slot+.5)/(s.capacity||1)),z:s.z<6?s.z+d+.35:s.z-.35};if(s.seats)return {x:s.x+4.3+(slot%2)*1.45,z:s.z+.7+Math.floor(slot/2)*1.7};return {x:s.x+w*((slot+.5)/(s.capacity||1)),z:s.fixed?.5:s.z<6?s.z+d-.4:s.z+.4};}
- complete(a,s){const exit=this.servicePoint(s);a.x=exit.x;a.z=exit.z;const category=VENDORS[s.id].category;this.records.push({stall:s.id,category,group:VENDORS[s.id].group,wait:a.serviceStarted-a.queuedAt,elapsed:this.time-a.taskStart});a.goals.splice(a.goals.indexOf(category),1);a.taskStart=this.time;a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}
+ complete(a,s){const exit=this.servicePoint(s);a.x=exit.x;a.z=exit.z;const category=VENDORS[s.id].category;a.completedTasks.push({goal:category,stall:s.id,elapsed:this.time-a.taskStart,at:this.time});this.records.push({stall:s.id,category,group:VENDORS[s.id].group,wait:a.serviceStarted-a.queuedAt,elapsed:this.time-a.taskStart});a.goals.splice(a.goals.indexOf(category),1);a.taskStart=this.time;a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}
  choose(a){
  let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals.includes(s.id):a.goals.includes(VENDORS[s.id].category)&&(VENDORS[s.id].group!=='play'||VENDORS[s.id].kind===a.gamePreference)));
  candidates.sort((s,t)=>euclidean(a,this.servicePoint(s))+(a.observations[s.id]?.queue||0)*2-euclidean(a,this.servicePoint(t))-(a.observations[t.id]?.queue||0)*2);
@@ -69,7 +69,7 @@ export class Simulation{
  for(const a of this.agents){if(a.done||this.time<a.spawn)continue;this.visits[cell(a.x,a.z)]++;
  if(a.phase==='using'||a.phase==='seated')continue;
  if(a.phase==='queued')continue;
- if(a.phase==='unloading'){a.wait-=dt;if(a.wait<=0){this.deliveries.push(this.time-a.taskStart);a.goals.splice(a.goals.indexOf(a.target),1);a.taskStart=this.time;a.target=null;a.nextPlan=0;a.phase='exploring';if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;}}continue;}
+ if(a.phase==='unloading'){a.wait-=dt;if(a.wait<=0){a.completedTasks.push({goal:a.target,stall:a.target,elapsed:this.time-a.taskStart,at:this.time});this.deliveries.push(this.time-a.taskStart);a.goals.splice(a.goals.indexOf(a.target),1);a.taskStart=this.time;a.target=null;a.nextPlan=0;a.phase='exploring';if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;}}continue;}
  if(this.time>=a.nextPlan){this.scan(a);this.choose(a);a.nextPlan=this.time+4;a.replans++;}
  if(a.target!==null&&euclidean(a,this.servicePoint(this.config.stalls[a.target]))<1.1){if(a.type==='supplier'){a.phase='unloading';a.wait=8;}else{a.phase='queued';a.queuedAt=this.time;a.serviceRemaining=VENDORS[a.target].duration;this.queues[a.target].push(a.id);}a.path=[];continue;}
  if(a.path.length){const p=point(a.path[0]),d=euclidean(a,p);let density=0;for(const b of this.agents)if(b!==a&&!b.done&&this.time>=b.spawn&&euclidean(a,b)<1.3)density++;
@@ -97,3 +97,6 @@ export class Simulation{
  const stalls=this.config.stalls.map(s=>{const rows=this.records.filter(r=>r.stall===s.id);return {completed:rows.length,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null};});const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length/60:null;return {deliveryDiagnostics:this.deliveryDiagnostics(),categories,stalls,shopping:this.finished/this.config.crowd,waiting:avg(this.waits),delivery:this.deliveries.length/this.config.stalls.length,deliveryTime:avg(this.deliveries),finished:this.finished,visitors:this.config.crowd,deliveries:this.deliveries.length,congestion:this.walking?this.blocked/this.walking:0,time:this.time,queue:this.queues.reduce((s,q)=>s+q.length,0)};}
 }
 export function evaluate(config,seconds=1800){const s=new Simulation(config);for(let t=0;t<seconds;t+=.5)s.step(.5);return s.metrics();}
+
+export function agentProgress(a,time){const end=a.done?a.completedAt:time;return {completed:a.initialGoals.length-a.goals.length,total:a.initialGoals.length,elapsed:Math.max(0,end-a.spawn),currentElapsed:a.done?0:Math.max(0,time-a.taskStart),done:a.done};}
+export function canRecycleAgent(a,time,selectedId=null){return a.done&&a.id!==selectedId&&time-a.completedAt>2;}

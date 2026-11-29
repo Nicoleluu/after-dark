@@ -112,3 +112,9 @@ The header and selected venue show **Live now** counts. The **30-min forecast** 
 
 ### Visible aroma field
 Selecting a food venue displays a persistent translucent amber field with a dashed boundary and radius label. Its center matches `servicePoint`, the center used by the scent-distance check. Adjusting Aroma reach updates the field immediately. This is a simplified radial exploration cue, not a physical airflow or scent-diffusion model. It does not automatically reveal map cells, grant a route, or complete a goal.
+
+
+### Following an autonomous agent
+Follow a visitor / Follow a supplier selects an active, spawned agent near the camera. The camera eases into a neighborhood view and tracks the rendered position; manual camera movement unlocks follow without pausing the simulation. Resume following re-centers smoothly. Closing details restores the pre-inspection camera.
+
+The live journey card reports initial-goal completion, current state and destination, simulated elapsed time from spawn, current-task elapsed time, and per-task completion durations. A visitor task completes after the activity ends, and a delivery completes after unloading. A selected completed agent is retained with a frozen duration until deselected, so recycling does not erase the result. Position-only edits preserve the tracked journey; configuration edits that rebuild the cohort end tracking. Agent knowledge is collapsed by default and can reveal remembered landmarks, observed cells and route-distance diagnostics.
