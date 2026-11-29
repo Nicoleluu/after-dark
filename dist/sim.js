@@ -17,6 +17,20 @@ export class Simulation{
  for(let i=0;i<config.crowd;i++){const first=pick();this.addAgent(i,'visitor',[first,pick(first)],i*.35);}
  for(let i=0;i<3;i++)this.addAgent(config.crowd+i,'supplier',config.stalls.filter((_,j)=>j%3===i).map(s=>s.id),i*2);
  }
+ // Live spacing edits preserve the cohort, queues, active visits and clock.
+ // The separate finite evaluator still starts from the standard seeded cohort.
+ relayout(config){
+ this.config=clone(config);this.grid=makeGrid(config);this.queueSignature=null;
+ for(const a of this.agents){
+  a.path=[];a.nextPlan=0;a.known.fill(0);a.exploreVisits.fill(0);a.memory=[];a.observations={};a.landmarks=[];
+  if(a.target!==null&&['using','seated'].includes(a.phase)){Object.assign(a,this.activityPoint(this.config.stalls[a.target],a.slot));continue;}
+  if(a.target!==null&&a.phase==='unloading'){Object.assign(a,this.servicePoint(this.config.stalls[a.target]));continue;}
+  if(a.phase==='queued')continue;
+  if(this.grid[cell(a.x,a.z)]){let closest=null,distance=Infinity;for(let n=0;n<this.grid.length;n++){if(this.grid[n])continue;const p=point(n),d=euclidean(a,p);if(d<distance){distance=d;closest=p;}}if(closest)Object.assign(a,closest);}
+  if(!a.done){a.target=null;a.phase='exploring';}
+ }
+ this.placeQueues();
+ }
  addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],observations:{},landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
  visible(a,b){const d=euclidean(a,b),n=Math.ceil(d*3);for(let i=1;i<n;i++){const t=i/n;const sample=cell(a.x+(b.x-a.x)*t,a.z+(b.z-a.z)*t);if(sample!==cell(b.x,b.z)&&this.grid[sample])return false;}return true;}
  scan(a){a.scanCount++;for(let z=Math.max(0,Math.floor(a.z-6));z<Math.min(12,a.z+7);z++)for(let x=Math.max(0,Math.floor(a.x-6));x<Math.min(W,a.x+7);x++){let p={x:x+.5,z:z+.5};if(euclidean(a,p)<=6&&this.visible(a,p))a.known[cell(p.x,p.z)]=1;}

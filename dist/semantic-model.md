@@ -98,3 +98,6 @@ Layout performance is a finite 30-minute evaluation. Queue now / In use now are 
 
 ## Fixed street / movable rows
 Space between stalls sets the geometric gap between the two street-stall fronts (2–5 m). The 180 × 12 m road and fixed shops remain unchanged. Each movable row translates by half the gap change; no venue is scaled. The UI eases positions over 420 ms, displays a temporary gap dimension plus a fixed 12 m street reference, and respects reduced-motion preferences. Evaluation continues to use the target configuration, with queue occupancy separate from geometric clearance.
+
+## Continuous spacing preview
+Spacing-only edits preserve the live cohort, queues, remaining activity duration and simulation clock. Routes and spatial observations are invalidated for the changed geometry; queued and active visitors are reassigned to the same venue in the new geometry, with smoothly interpolated rendered positions. Walkers caught in a new obstacle are relocated to the nearest walkable cell and rendered with smoothing. This is a design transition, not a physical evacuation model. The separate finite 30-minute evaluation still restarts from the standard seeded cohort. Other setting changes continue to rebuild the live demonstration. Stall focus now includes neighboring and opposite venues, with a gold footprint outline identifying the selection.
