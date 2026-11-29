@@ -1,8 +1,958 @@
 [
   {
-    "name": "Baseline",
-    "description": "A balanced night: 180 visitors, 3 m walkway and original venue capacity.",
-    "modelVersion": 9,
+    "name": "1A \u00b7 Narrow aisle \u00b7 2 m",
+    "config": {
+      "crowd": 180,
+      "width": 2,
+      "service": 1,
+      "seed": 42,
+      "mix": {
+        "food": 3,
+        "play": 1,
+        "shopping": 1,
+        "services": 1
+      },
+      "stalls": [
+        {
+          "id": 0,
+          "x": 5,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 1,
+          "x": 5,
+          "z": 7,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 2,
+          "x": 14.4,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 3,
+          "x": 14.4,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 4,
+          "x": 23.8,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 5,
+          "x": 23.8,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 6,
+          "x": 33.2,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 7,
+          "x": 33.2,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 8,
+          "x": 42.6,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 9,
+          "x": 42.6,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 10,
+          "x": 52,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 11,
+          "x": 52,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 12,
+          "x": 61.400000000000006,
+          "z": 1.7000000000000002,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 13,
+          "x": 61.400000000000006,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 14,
+          "x": 70.8,
+          "z": 1.6,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 15,
+          "x": 70.8,
+          "z": 7,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 16,
+          "x": 80.2,
+          "z": 1.7999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 17,
+          "x": 80.2,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 18,
+          "x": 89.60000000000001,
+          "z": 1.7999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 19,
+          "x": 89.60000000000001,
+          "z": 7,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 20,
+          "x": 99,
+          "z": 2.2,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 21,
+          "x": 99,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 22,
+          "x": 108.4,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 23,
+          "x": 108.4,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 24,
+          "x": 117.80000000000001,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 25,
+          "x": 117.80000000000001,
+          "z": 7,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 26,
+          "x": 127.2,
+          "z": 1.6,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 27,
+          "x": 127.2,
+          "z": 7,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 28,
+          "x": 136.6,
+          "z": 1.7999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 29,
+          "x": 136.6,
+          "z": 7,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 30,
+          "x": 146,
+          "z": 1.7999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 31,
+          "x": 146,
+          "z": 7,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 32,
+          "x": 155.4,
+          "z": 2.2,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": false
+        },
+        {
+          "id": 33,
+          "x": 155.4,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 34,
+          "x": 164.8,
+          "z": 2,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 35,
+          "x": 164.8,
+          "z": 7,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 36,
+          "x": 6.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 37,
+          "x": 36.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 38,
+          "x": 66.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 39,
+          "x": 96.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 40,
+          "x": 126.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 41,
+          "x": 156.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "queueStyle": "east",
+          "aroma": 0,
+          "fixed": true
+        }
+      ]
+    },
+    "metrics": {
+      "deliveryDiagnostics": {
+        "completed": 42,
+        "undiscovered": 0,
+        "unreachable": 0,
+        "pending": 0,
+        "travelling": 0,
+        "unloading": 0
+      },
+      "categories": {
+        "food": {
+          "assigned": 174,
+          "completed": 149,
+          "completion": 0.8563218390804598,
+          "waiting": 0.9258948545861297,
+          "time": 1.8980648769574946
+        },
+        "play": {
+          "assigned": 67,
+          "completed": 54,
+          "completion": 0.8059701492537313,
+          "waiting": 0.237962962962963,
+          "time": 3.6728086419753083
+        },
+        "shopping": {
+          "assigned": 56,
+          "completed": 46,
+          "completion": 0.8214285714285714,
+          "waiting": 0.6519927536231884,
+          "time": 3.315579710144928
+        },
+        "services": {
+          "assigned": 63,
+          "completed": 41,
+          "completion": 0.6507936507936508,
+          "waiting": 8.038617886178862,
+          "time": 11.765813008130083
+        }
+      },
+      "stalls": [
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.4166666666666665,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.5777777777777777
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 3.175,
+          "fullFraction": 0.0636111111111111,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.5375
+        },
+        {
+          "peakQueue": 9,
+          "queuePersonMinutes": 31.366666666666667,
+          "fullFraction": 0.21333333333333335,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 1.96875
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 8.558333333333334,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
+          "completed": 11,
+          "waiting": 0.7863636363636364
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.825,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.2833333333333333
+        },
+        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 15.625,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 1.3104166666666666
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 5.741666666666666,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.7260416666666667
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 4.641666666666667,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.6714285714285714
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 7.291666666666667,
+          "fullFraction": 0.12,
+          "pendingQueue": 0,
+          "completed": 9,
+          "waiting": 0.8185185185185185
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.0333333333333334,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.26666666666666666
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.009444444444444445,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 11.316666666666666,
+          "fullFraction": 0.25,
+          "pendingQueue": 0,
+          "completed": 13,
+          "waiting": 0.8788461538461539
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 1.0833333333333333,
+          "fullFraction": 0.11611111111111111,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 0.11666666666666667
+        },
+        {
+          "peakQueue": 19,
+          "queuePersonMinutes": 349.5833333333333,
+          "fullFraction": 0.9047222222222222,
+          "pendingQueue": 9,
+          "completed": 13,
+          "waiting": 10.146153846153846
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.0916666666666666,
+          "fullFraction": 0.10111111111111111,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 0.09930555555555555
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02638888888888889,
+          "pendingQueue": 0,
+          "completed": 9,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.36666666666666664,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.13055555555555556
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02666666666666667,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.0583333333333333,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.27291666666666664
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 3.2583333333333333,
+          "fullFraction": 0.06305555555555556,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.5513888888888889
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.04472222222222222,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.036944444444444446,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 9,
+          "queuePersonMinutes": 101.09166666666667,
+          "fullFraction": 0.7333333333333333,
+          "pendingQueue": 0,
+          "completed": 11,
+          "waiting": 9.198484848484847
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 5.533333333333333,
+          "fullFraction": 0.15305555555555556,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 0.3541666666666667
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.023055555555555555,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 62.416666666666664,
+          "fullFraction": 0.6666666666666666,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 7.810416666666667
+        },
+        {
+          "peakQueue": 8,
+          "queuePersonMinutes": 39.05833333333333,
+          "fullFraction": 0.32,
+          "pendingQueue": 0,
+          "completed": 24,
+          "waiting": 1.6357638888888888
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.2833333333333334,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.16875
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 8.108333333333333,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 0.8191666666666666
+        },
+        {
+          "peakQueue": 9,
+          "queuePersonMinutes": 22.983333333333334,
+          "fullFraction": 0.16666666666666666,
+          "pendingQueue": 0,
+          "completed": 18,
+          "waiting": 1.2851851851851852
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 33.94166666666667,
+          "fullFraction": 0.5833333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 4.857142857142858
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 1.9083333333333334,
+          "fullFraction": 0.06666666666666667,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.246875
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        }
+      ],
+      "shopping": 0.7777777777777778,
+      "waiting": 1.8276918671248568,
+      "delivery": 1,
+      "deliveryTime": 1.6168650793650794,
+      "finished": 140,
+      "visitors": 180,
+      "eventCount": 0,
+      "deliveries": 42,
+      "congestion": 0.30386652421976224,
+      "time": 1800,
+      "queue": 9
+    }
+  },
+  {
+    "name": "1B \u00b7 Room to move \u00b7 3 m",
     "config": {
       "crowd": 180,
       "width": 3,
@@ -604,170 +1554,338 @@
       },
       "stalls": [
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.5,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.5916666666666667
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 3.1,
+          "fullFraction": 0.06583333333333333,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.525
         },
         {
+          "peakQueue": 10,
+          "queuePersonMinutes": 33.141666666666666,
+          "fullFraction": 0.21333333333333335,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 2.0796875
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 7.016666666666667,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
           "completed": 11,
           "waiting": 0.6462121212121212
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.7916666666666666,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 0.2722222222222222
         },
         {
+          "peakQueue": 7,
+          "queuePersonMinutes": 15.1,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 1.2666666666666666
         },
         {
+          "peakQueue": 4,
+          "queuePersonMinutes": 5.775,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 0.7302083333333333
         },
         {
+          "peakQueue": 4,
+          "queuePersonMinutes": 4.716666666666667,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
           "completed": 7,
           "waiting": 0.6821428571428572
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 5,
+          "queuePersonMinutes": 13.708333333333334,
+          "fullFraction": 0.18666666666666668,
+          "pendingQueue": 0,
           "completed": 14,
           "waiting": 0.9875
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.5166666666666667,
+          "fullFraction": 0.059722222222222225,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 0.07291666666666667
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.9166666666666665,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 0.3347222222222222
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02638888888888889,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 4,
+          "queuePersonMinutes": 14.433333333333334,
+          "fullFraction": 0.2916666666666667,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 0.9104166666666667
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.6416666666666667,
+          "fullFraction": 0.08166666666666667,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 0.06180555555555556
         },
         {
+          "peakQueue": 16,
+          "queuePersonMinutes": 333.5,
+          "fullFraction": 0.9908333333333333,
+          "pendingQueue": 6,
           "completed": 14,
           "waiting": 11.782738095238095
         },
         {
+          "peakQueue": 6,
+          "queuePersonMinutes": 28.525,
+          "fullFraction": 0.26222222222222225,
+          "pendingQueue": 0,
           "completed": 19,
           "waiting": 1.5096491228070177
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.9083333333333333,
+          "fullFraction": 0.08777777777777777,
+          "pendingQueue": 0,
           "completed": 14,
           "waiting": 0.07321428571428572
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 6.008333333333334,
+          "fullFraction": 0.25,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 2.011111111111111
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.175,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.0375
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.13333333333333333,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
           "completed": 7,
           "waiting": 0.02738095238095238
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.013333333333333334,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.4416666666666667,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
           "completed": 4,
           "waiting": 0.36875
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.966666666666667,
+          "fullFraction": 0.06166666666666667,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.5027777777777778
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.016666666666666666,
+          "fullFraction": 0.03861111111111111,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.011666666666666665
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.045,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 8,
+          "queuePersonMinutes": 83.24166666666666,
+          "fullFraction": 0.6666666666666666,
+          "pendingQueue": 0,
           "completed": 10,
           "waiting": 8.3325
         },
         {
+          "peakQueue": 5,
+          "queuePersonMinutes": 11.275,
+          "fullFraction": 0.15638888888888888,
+          "pendingQueue": 0,
           "completed": 15,
           "waiting": 0.76
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 7,
+          "queuePersonMinutes": 62.49166666666667,
+          "fullFraction": 0.6666666666666666,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 7.819791666666666
         },
         {
+          "peakQueue": 9,
+          "queuePersonMinutes": 40.291666666666664,
+          "fullFraction": 0.32,
+          "pendingQueue": 0,
           "completed": 24,
           "waiting": 1.687152777777778
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.8166666666666667,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
           "completed": 11,
           "waiting": 0.17348484848484846
         },
         {
+          "peakQueue": 5,
+          "queuePersonMinutes": 7.933333333333334,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
           "completed": 10,
           "waiting": 0.8016666666666666
         },
         {
+          "peakQueue": 8,
+          "queuePersonMinutes": 23.183333333333334,
+          "fullFraction": 0.1963888888888889,
+          "pendingQueue": 0,
           "completed": 21,
           "waiting": 1.1123015873015873
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 17,
+          "queuePersonMinutes": 331.14166666666665,
+          "fullFraction": 0.9255555555555556,
+          "pendingQueue": 8,
           "completed": 11,
           "waiting": 10.909848484848485
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         }
@@ -778,6 +1896,7 @@
       "deliveryTime": 1.3246031746031748,
       "finished": 164,
       "visitors": 180,
+      "eventCount": 0,
       "deliveries": 42,
       "congestion": 0.2701756943938179,
       "time": 1800,
@@ -785,798 +1904,11 @@
     }
   },
   {
-    "name": "More walking space",
-    "description": "Widen the walkway from 3 to 5 m; keep demand and service unchanged.",
-    "modelVersion": 9,
+    "name": "2A \u00b7 Standard service \u00b7 1\u00d7",
     "config": {
       "crowd": 180,
-      "width": 5,
-      "service": 1,
-      "seed": 42,
-      "mix": {
-        "food": 3,
-        "play": 1,
-        "shopping": 1,
-        "services": 1
-      },
-      "stalls": [
-        {
-          "id": 0,
-          "x": 5,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 1,
-          "x": 5,
-          "z": 8.5,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 2,
-          "x": 14.4,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 3,
-          "x": 14.4,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 4,
-          "x": 23.8,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 5,
-          "x": 23.8,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 6,
-          "x": 33.2,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 7,
-          "x": 33.2,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 8,
-          "x": 42.6,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 9,
-          "x": 42.6,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 10,
-          "x": 52,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 11,
-          "x": 52,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 12,
-          "x": 61.400000000000006,
-          "z": 0.20000000000000018,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 13,
-          "x": 61.400000000000006,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 14,
-          "x": 70.8,
-          "z": 0.10000000000000009,
-          "w": 5.8,
-          "d": 3.4,
-          "seats": 0,
-          "capacity": 2,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 15,
-          "x": 70.8,
-          "z": 8.5,
-          "w": 5.4,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 2,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 16,
-          "x": 80.2,
-          "z": 0.2999999999999998,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 17,
-          "x": 80.2,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.5,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 18,
-          "x": 89.60000000000001,
-          "z": 0.2999999999999998,
-          "w": 5.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 19,
-          "x": 89.60000000000001,
-          "z": 8.5,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 20,
-          "x": 99,
-          "z": 0.7000000000000002,
-          "w": 3.2,
-          "d": 2.8,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 21,
-          "x": 99,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 22,
-          "x": 108.4,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 23,
-          "x": 108.4,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 24,
-          "x": 117.80000000000001,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 25,
-          "x": 117.80000000000001,
-          "z": 8.5,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 26,
-          "x": 127.2,
-          "z": 0.10000000000000009,
-          "w": 5.8,
-          "d": 3.4,
-          "seats": 0,
-          "capacity": 2,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 27,
-          "x": 127.2,
-          "z": 8.5,
-          "w": 5.4,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 2,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 28,
-          "x": 136.6,
-          "z": 0.2999999999999998,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 29,
-          "x": 136.6,
-          "z": 8.5,
-          "w": 2.8,
-          "d": 2.5,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 30,
-          "x": 146,
-          "z": 0.2999999999999998,
-          "w": 5.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 31,
-          "x": 146,
-          "z": 8.5,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 32,
-          "x": 155.4,
-          "z": 0.7000000000000002,
-          "w": 3.2,
-          "d": 2.8,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 33,
-          "x": 155.4,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 34,
-          "x": 164.8,
-          "z": 0.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 35,
-          "x": 164.8,
-          "z": 8.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 36,
-          "x": 6.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 37,
-          "x": 36.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": true
-        },
-        {
-          "id": 38,
-          "x": 66.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 39,
-          "x": 96.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 40,
-          "x": 126.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": true
-        },
-        {
-          "id": 41,
-          "x": 156.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        }
-      ]
-    },
-    "metrics": {
-      "deliveryDiagnostics": {
-        "completed": 41,
-        "undiscovered": 1,
-        "unreachable": 0,
-        "pending": 0,
-        "travelling": 0,
-        "unloading": 0
-      },
-      "categories": {
-        "food": {
-          "assigned": 174,
-          "completed": 174,
-          "completion": 1,
-          "waiting": 0.9310344827586207,
-          "time": 1.945009578544061
-        },
-        "play": {
-          "assigned": 67,
-          "completed": 66,
-          "completion": 0.9850746268656716,
-          "waiting": 0.37866161616161614,
-          "time": 2.974280303030303
-        },
-        "shopping": {
-          "assigned": 56,
-          "completed": 56,
-          "completion": 1,
-          "waiting": 1.4010416666666667,
-          "time": 3.3681696428571426
-        },
-        "services": {
-          "assigned": 63,
-          "completed": 46,
-          "completion": 0.7301587301587301,
-          "waiting": 10.628804347826087,
-          "time": 13.584239130434783
-        }
-      },
-      "stalls": [
-        {
-          "completed": 7,
-          "waiting": 0.6023809523809525
-        },
-        {
-          "completed": 5,
-          "waiting": 0.175
-        },
-        {
-          "completed": 16,
-          "waiting": 1.7052083333333334
-        },
-        {
-          "completed": 11,
-          "waiting": 0.3643939393939394
-        },
-        {
-          "completed": 4,
-          "waiting": 0.30416666666666664
-        },
-        {
-          "completed": 12,
-          "waiting": 1.309027777777778
-        },
-        {
-          "completed": 8,
-          "waiting": 0.8666666666666667
-        },
-        {
-          "completed": 6,
-          "waiting": 0.525
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 16,
-          "waiting": 1.3864583333333333
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 8,
-          "waiting": 0.07395833333333333
-        },
-        {
-          "completed": 11,
-          "waiting": 0.27121212121212124
-        },
-        {
-          "completed": 7,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 16,
-          "waiting": 1.3307291666666667
-        },
-        {
-          "completed": 13,
-          "waiting": 0.12884615384615386
-        },
-        {
-          "completed": 14,
-          "waiting": 11.755952380952381
-        },
-        {
-          "completed": 22,
-          "waiting": 2.0128787878787877
-        },
-        {
-          "completed": 12,
-          "waiting": 0.07152777777777779
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 5,
-          "waiting": 0.4083333333333333
-        },
-        {
-          "completed": 5,
-          "waiting": 0.19333333333333333
-        },
-        {
-          "completed": 1,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 4,
-          "waiting": 0.2625
-        },
-        {
-          "completed": 6,
-          "waiting": 0.55
-        },
-        {
-          "completed": 6,
-          "waiting": 0.016666666666666666
-        },
-        {
-          "completed": 2,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 6,
-          "waiting": 0.15972222222222224
-        },
-        {
-          "completed": 12,
-          "waiting": 10.22638888888889
-        },
-        {
-          "completed": 17,
-          "waiting": 0.7970588235294117
-        },
-        {
-          "completed": 4,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 9,
-          "waiting": 9.07685185185185
-        },
-        {
-          "completed": 23,
-          "waiting": 1.959782608695652
-        },
-        {
-          "completed": 16,
-          "waiting": 0.5161458333333333
-        },
-        {
-          "completed": 10,
-          "waiting": 1.215
-        },
-        {
-          "completed": 17,
-          "waiting": 1.2132352941176472
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 11,
-          "waiting": 10.903030303030302
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        }
-      ],
-      "shopping": 0.9055555555555556,
-      "waiting": 2.3352713178294575,
-      "delivery": 0.9761904761904762,
-      "deliveryTime": 1.4849593495934958,
-      "finished": 163,
-      "visitors": 180,
-      "deliveries": 41,
-      "congestion": 0.15398692810457518,
-      "time": 1800,
-      "queue": 15
-    }
-  },
-  {
-    "name": "Busy, slow service",
-    "description": "Stress scenario: 300 visitors and 0.5× visit pace. Multiple variables change; this is not a single-factor causal comparison.",
-    "modelVersion": 9,
-    "config": {
-      "crowd": 300,
       "width": 3,
-      "service": 0.5,
+      "service": 1,
       "seed": 42,
       "mix": {
         "food": 3,
@@ -2135,8 +2467,8 @@
     },
     "metrics": {
       "deliveryDiagnostics": {
-        "completed": 41,
-        "undiscovered": 1,
+        "completed": 42,
+        "undiscovered": 0,
         "unreachable": 0,
         "pending": 0,
         "travelling": 0,
@@ -2144,220 +2476,387 @@
       },
       "categories": {
         "food": {
-          "assigned": 288,
-          "completed": 279,
-          "completion": 0.96875,
-          "waiting": 3.7351254480286737,
-          "time": 5.614587813620073
+          "assigned": 174,
+          "completed": 174,
+          "completion": 1,
+          "waiting": 0.8476532567049808,
+          "time": 1.8930124521072793
         },
         "play": {
-          "assigned": 113,
-          "completed": 94,
-          "completion": 0.831858407079646,
-          "waiting": 2.187145390070922,
-          "time": 6.569698581560285
+          "assigned": 67,
+          "completed": 65,
+          "completion": 0.9701492537313433,
+          "waiting": 0.2544871794871795,
+          "time": 3.004064102564102
         },
         "shopping": {
-          "assigned": 97,
-          "completed": 94,
-          "completion": 0.9690721649484536,
-          "waiting": 6.354166666666667,
-          "time": 10.026515957446808
+          "assigned": 56,
+          "completed": 56,
+          "completion": 1,
+          "waiting": 1.1330357142857144,
+          "time": 3.295372023809524
         },
         "services": {
-          "assigned": 102,
-          "completed": 30,
-          "completion": 0.29411764705882354,
-          "waiting": 9.229999999999999,
-          "time": 14.699111111111112
+          "assigned": 63,
+          "completed": 47,
+          "completion": 0.746031746031746,
+          "waiting": 9.295567375886524,
+          "time": 12.46941489361702
         }
       },
       "stalls": [
         {
-          "completed": 8,
-          "waiting": 2.066666666666667
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.5,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.5916666666666667
         },
         {
-          "completed": 10,
-          "waiting": 2.1791666666666667
+          "peakQueue": 2,
+          "queuePersonMinutes": 3.1,
+          "fullFraction": 0.06583333333333333,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.525
         },
         {
-          "completed": 24,
-          "waiting": 7.306597222222222
+          "peakQueue": 10,
+          "queuePersonMinutes": 33.141666666666666,
+          "fullFraction": 0.21333333333333335,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 2.0796875
         },
         {
-          "completed": 19,
-          "waiting": 3.892543859649123
-        },
-        {
-          "completed": 5,
-          "waiting": 0.9700000000000001
-        },
-        {
-          "completed": 18,
-          "waiting": 4.116666666666666
-        },
-        {
-          "completed": 19,
-          "waiting": 5.935526315789474
-        },
-        {
-          "completed": 12,
-          "waiting": 2.183333333333333
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 22,
-          "waiting": 3.9625
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 21,
-          "waiting": 4.542857142857143
-        },
-        {
-          "completed": 18,
-          "waiting": 2.531481481481481
-        },
-        {
-          "completed": 9,
-          "waiting": 0.025
-        },
-        {
-          "completed": 22,
-          "waiting": 7.26439393939394
-        },
-        {
-          "completed": 17,
-          "waiting": 0.7436274509803922
-        },
-        {
-          "completed": 7,
-          "waiting": 11.661904761904761
-        },
-        {
-          "completed": 31,
-          "waiting": 8.058602150537634
-        },
-        {
-          "completed": 20,
-          "waiting": 1.2
-        },
-        {
-          "completed": 3,
-          "waiting": 4.330555555555555
-        },
-        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 7.016666666666667,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
           "completed": 11,
-          "waiting": 0.8007575757575758
+          "waiting": 0.6462121212121212
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.7916666666666666,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.2722222222222222
+        },
+        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 15.1,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 1.2666666666666666
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 5.775,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
           "completed": 8,
-          "waiting": 0.27395833333333336
+          "waiting": 0.7302083333333333
         },
         {
+          "peakQueue": 4,
+          "queuePersonMinutes": 4.716666666666667,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.6821428571428572
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 13.708333333333334,
+          "fullFraction": 0.18666666666666668,
+          "pendingQueue": 0,
+          "completed": 14,
+          "waiting": 0.9875
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.5166666666666667,
+          "fullFraction": 0.059722222222222225,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.07291666666666667
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.9166666666666665,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 0.3347222222222222
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02638888888888889,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 14.433333333333334,
+          "fullFraction": 0.2916666666666667,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 0.9104166666666667
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.6416666666666667,
+          "fullFraction": 0.08166666666666667,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 0.06180555555555556
+        },
+        {
+          "peakQueue": 16,
+          "queuePersonMinutes": 333.5,
+          "fullFraction": 0.9908333333333333,
+          "pendingQueue": 6,
+          "completed": 14,
+          "waiting": 11.782738095238095
+        },
+        {
+          "peakQueue": 6,
+          "queuePersonMinutes": 28.525,
+          "fullFraction": 0.26222222222222225,
+          "pendingQueue": 0,
+          "completed": 19,
+          "waiting": 1.5096491228070177
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.9083333333333333,
+          "fullFraction": 0.08777777777777777,
+          "pendingQueue": 0,
+          "completed": 14,
+          "waiting": 0.07321428571428572
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 6.008333333333334,
+          "fullFraction": 0.25,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 2.011111111111111
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.175,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.0375
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.13333333333333333,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.02738095238095238
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.013333333333333334,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.4416666666666667,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.36875
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.966666666666667,
+          "fullFraction": 0.06166666666666667,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.5027777777777778
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.016666666666666666,
+          "fullFraction": 0.03861111111111111,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.011666666666666665
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 8,
-          "waiting": 1.9489583333333333
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.045,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 8,
-          "waiting": 1.6770833333333333
-        },
-        {
+          "peakQueue": 8,
+          "queuePersonMinutes": 83.24166666666666,
+          "fullFraction": 0.6666666666666666,
+          "pendingQueue": 0,
           "completed": 10,
-          "waiting": 0.7200000000000001
+          "waiting": 8.3325
         },
         {
-          "completed": 4,
-          "waiting": 0.40208333333333335
-        },
-        {
-          "completed": 7,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 7,
-          "waiting": 11.695238095238095
-        },
-        {
-          "completed": 21,
-          "waiting": 2.6662698412698416
-        },
-        {
-          "completed": 5,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 5,
-          "waiting": 9.591666666666667
-        },
-        {
-          "completed": 24,
-          "waiting": 5.327777777777778
-        },
-        {
-          "completed": 20,
-          "waiting": 4.105416666666667
-        },
-        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 11.275,
+          "fullFraction": 0.15638888888888888,
+          "pendingQueue": 0,
           "completed": 15,
-          "waiting": 3.737222222222222
+          "waiting": 0.76
         },
         {
-          "completed": 37,
-          "waiting": 7.872522522522522
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 7,
+          "queuePersonMinutes": 62.49166666666667,
+          "fullFraction": 0.6666666666666666,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 7.819791666666666
+        },
+        {
+          "peakQueue": 9,
+          "queuePersonMinutes": 40.291666666666664,
+          "fullFraction": 0.32,
+          "pendingQueue": 0,
+          "completed": 24,
+          "waiting": 1.687152777777778
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.8166666666666667,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
+          "completed": 11,
+          "waiting": 0.17348484848484846
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 7.933333333333334,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 0.8016666666666666
+        },
+        {
+          "peakQueue": 8,
+          "queuePersonMinutes": 23.183333333333334,
+          "fullFraction": 0.1963888888888889,
+          "pendingQueue": 0,
+          "completed": 21,
+          "waiting": 1.1123015873015873
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
-          "completed": 5,
-          "waiting": 9.651666666666667
+          "peakQueue": 17,
+          "queuePersonMinutes": 331.14166666666665,
+          "fullFraction": 0.9255555555555556,
+          "pendingQueue": 8,
+          "completed": 11,
+          "waiting": 10.909848484848485
         },
         {
-          "completed": 5,
-          "waiting": 0.04
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 7,
-          "waiting": 0.3333333333333333
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 3,
-          "waiting": 1.3972222222222221
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
         }
       ],
-      "shopping": 0.74,
-      "waiting": 4.4319993412384715,
-      "delivery": 0.9761904761904762,
-      "deliveryTime": 1.7640243902439026,
-      "finished": 222,
-      "visitors": 300,
-      "deliveries": 41,
-      "congestion": 0.48324070558182886,
+      "shopping": 0.9111111111111111,
+      "waiting": 2.071971899224806,
+      "delivery": 1,
+      "deliveryTime": 1.3246031746031748,
+      "finished": 164,
+      "visitors": 180,
+      "eventCount": 0,
+      "deliveries": 42,
+      "congestion": 0.2701756943938179,
       "time": 1800,
-      "queue": 69
+      "queue": 14
     }
   },
   {
-    "name": "Faster visits",
-    "description": "Double the global visit pace. This scales the entire activity duration, including play and dining.",
-    "modelVersion": 9,
+    "name": "2B \u00b7 Faster service \u00b7 2\u00d7",
     "config": {
       "crowd": 180,
       "width": 3,
@@ -2959,170 +3458,338 @@
       },
       "stalls": [
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 1.9,
+          "fullFraction": 0.04666666666666667,
+          "pendingQueue": 0,
           "completed": 7,
           "waiting": 0.27976190476190477
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.3333333333333333,
+          "fullFraction": 0.0225,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.075
         },
         {
+          "peakQueue": 8,
+          "queuePersonMinutes": 12.675,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 0.8005208333333333
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 2.0833333333333335,
+          "fullFraction": 0.07333333333333333,
+          "pendingQueue": 0,
           "completed": 11,
           "waiting": 0.19772727272727272
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 6,
+          "queuePersonMinutes": 5.866666666666666,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 0.4972222222222222
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 2.05,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 0.26458333333333334
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.6583333333333333,
+          "fullFraction": 0.04666666666666667,
+          "pendingQueue": 0,
           "completed": 7,
           "waiting": 0.10238095238095239
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.433333333333333,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 0.16041666666666668
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.01861111111111111,
+          "pendingQueue": 0,
           "completed": 7,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.0083333333333333,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 0.09236111111111112
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.01611111111111111,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 2.475,
+          "fullFraction": 0.09861111111111111,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 0.16302083333333334
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.009444444444444445,
+          "pendingQueue": 0,
           "completed": 13,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 15,
+          "queuePersonMinutes": 183.75,
+          "fullFraction": 0.7333333333333333,
+          "pendingQueue": 0,
           "completed": 22,
           "waiting": 8.360606060606061
         },
         {
+          "peakQueue": 4,
+          "queuePersonMinutes": 6.658333333333333,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
           "completed": 21,
           "waiting": 0.3253968253968254
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.008333333333333333,
+          "fullFraction": 0.03888888888888889,
+          "pendingQueue": 0,
           "completed": 15,
           "waiting": 0.008888888888888889
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.408333333333333,
+          "fullFraction": 0.125,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 0.8111111111111111
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.8833333333333333,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.15555555555555556
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.058333333333333334,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.018055555555555554
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.013333333333333334,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.5166666666666667,
+          "fullFraction": 0.03333333333333333,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.11166666666666666
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.575,
+          "fullFraction": 0.028333333333333332,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.12333333333333334
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.013055555555555556,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.5833333333333334,
+          "fullFraction": 0.020833333333333332,
+          "pendingQueue": 0,
           "completed": 6,
           "waiting": 0.10555555555555556
         },
         {
+          "peakQueue": 8,
+          "queuePersonMinutes": 40.016666666666666,
+          "fullFraction": 0.3333333333333333,
+          "pendingQueue": 0,
           "completed": 10,
           "waiting": 4.01
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 3.8833333333333333,
+          "fullFraction": 0.085,
+          "pendingQueue": 0,
           "completed": 16,
           "waiting": 0.25104166666666666
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 6,
+          "queuePersonMinutes": 27.733333333333334,
+          "fullFraction": 0.3333333333333333,
+          "pendingQueue": 0,
           "completed": 8,
           "waiting": 3.475
         },
         {
+          "peakQueue": 7,
+          "queuePersonMinutes": 10.3,
+          "fullFraction": 0.14666666666666667,
+          "pendingQueue": 0,
           "completed": 22,
           "waiting": 0.4765151515151515
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.3416666666666667,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
           "completed": 12,
           "waiting": 0.03680555555555556
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 2.1416666666666666,
+          "fullFraction": 0.06666666666666667,
+          "pendingQueue": 0,
           "completed": 10,
           "waiting": 0.2225
         },
         {
+          "peakQueue": 5,
+          "queuePersonMinutes": 6.833333333333333,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
           "completed": 19,
           "waiting": 0.36798245614035086
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 15,
+          "queuePersonMinutes": 170.06666666666666,
+          "fullFraction": 0.7916666666666666,
+          "pendingQueue": 0,
           "completed": 19,
           "waiting": 8.95921052631579
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.041666666666666664,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         }
@@ -3133,6 +3800,7 @@
       "deliveryTime": 1.3154761904761905,
       "finished": 180,
       "visitors": 180,
+      "eventCount": 0,
       "deliveries": 42,
       "congestion": 0.2024668314584069,
       "time": 1800,
@@ -3140,17 +3808,15 @@
     }
   },
   {
-    "name": "Folded queues",
-    "description": "Fold all venue queues into rows. The same cohort and capacities isolate queue-placement effects.",
-    "modelVersion": 9,
+    "name": "3A \u00b7 Game night \u00b7 one station per venue",
     "config": {
       "crowd": 180,
       "width": 3,
       "service": 1,
       "seed": 42,
       "mix": {
-        "food": 3,
-        "play": 1,
+        "food": 2,
+        "play": 8,
         "shopping": 1,
         "services": 1
       },
@@ -3164,7 +3830,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3177,7 +3843,7 @@
           "seats": 4,
           "capacity": 4,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3190,7 +3856,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3203,7 +3869,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3216,7 +3882,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3229,7 +3895,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3242,7 +3908,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3255,7 +3921,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3268,7 +3934,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3281,7 +3947,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3294,7 +3960,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3307,7 +3973,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3320,7 +3986,7 @@
           "seats": 4,
           "capacity": 4,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3333,7 +3999,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3344,9 +4010,9 @@
           "w": 5.8,
           "d": 3.4,
           "seats": 0,
-          "capacity": 2,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3357,9 +4023,9 @@
           "w": 5.4,
           "d": 3.2,
           "seats": 0,
-          "capacity": 2,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3370,9 +4036,9 @@
           "w": 4.8,
           "d": 3.2,
           "seats": 0,
-          "capacity": 3,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3385,7 +4051,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3398,7 +4064,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3409,9 +4075,9 @@
           "w": 4.8,
           "d": 3.2,
           "seats": 0,
-          "capacity": 3,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3424,7 +4090,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3437,7 +4103,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3450,7 +4116,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3463,7 +4129,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3476,7 +4142,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3489,7 +4155,7 @@
           "seats": 4,
           "capacity": 4,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3500,9 +4166,9 @@
           "w": 5.8,
           "d": 3.4,
           "seats": 0,
-          "capacity": 2,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3513,9 +4179,9 @@
           "w": 5.4,
           "d": 3.2,
           "seats": 0,
-          "capacity": 2,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3526,9 +4192,9 @@
           "w": 4.8,
           "d": 3.2,
           "seats": 0,
-          "capacity": 3,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3541,7 +4207,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3554,7 +4220,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3565,9 +4231,9 @@
           "w": 4.8,
           "d": 3.2,
           "seats": 0,
-          "capacity": 3,
+          "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3580,7 +4246,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": false
         },
@@ -3593,7 +4259,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3606,7 +4272,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3619,7 +4285,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": false
         },
@@ -3632,7 +4298,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": true
         },
@@ -3645,7 +4311,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": true
         },
@@ -3658,7 +4324,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": true
         },
@@ -3671,7 +4337,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": true
         },
@@ -3684,7 +4350,7 @@
           "seats": 0,
           "capacity": 3,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 7,
           "fixed": true
         },
@@ -3697,7 +4363,7 @@
           "seats": 0,
           "capacity": 1,
           "service": 1,
-          "queueStyle": "folded",
+          "queueStyle": "east",
           "aroma": 0,
           "fixed": true
         }
@@ -3714,227 +4380,394 @@
       },
       "categories": {
         "food": {
-          "assigned": 174,
-          "completed": 174,
+          "assigned": 92,
+          "completed": 92,
           "completion": 1,
-          "waiting": 0.8325191570881226,
-          "time": 1.8760584291187736
+          "waiting": 0.3985507246376812,
+          "time": 1.3451539855072465
         },
         "play": {
-          "assigned": 67,
-          "completed": 65,
-          "completion": 0.9701492537313433,
-          "waiting": 0.24564102564102563,
-          "time": 3.1119871794871794
+          "assigned": 165,
+          "completed": 134,
+          "completion": 0.8121212121212121,
+          "waiting": 7.322263681592039,
+          "time": 9.904546019900495
         },
         "shopping": {
-          "assigned": 56,
-          "completed": 56,
+          "assigned": 50,
+          "completed": 50,
           "completion": 1,
-          "waiting": 1.2313988095238095,
-          "time": 3.5009077380952385
+          "waiting": 1.2616666666666667,
+          "time": 3.33025
         },
         "services": {
-          "assigned": 63,
-          "completed": 47,
-          "completion": 0.746031746031746,
-          "waiting": 9.314184397163121,
-          "time": 12.486968085106383
+          "assigned": 53,
+          "completed": 39,
+          "completion": 0.7358490566037735,
+          "waiting": 7.8700854700854705,
+          "time": 11.609551282051285
         }
       },
       "stalls": [
         {
-          "completed": 6,
-          "waiting": 0.5916666666666667
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.45,
+          "fullFraction": 0.06666666666666667,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.4983333333333333
         },
         {
-          "completed": 6,
-          "waiting": 0.525
-        },
-        {
-          "completed": 16,
-          "waiting": 2.081770833333333
-        },
-        {
-          "completed": 11,
-          "waiting": 0.6325757575757576
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 3,
-          "waiting": 0.2722222222222222
-        },
-        {
-          "completed": 12,
-          "waiting": 1.2701388888888887
-        },
-        {
-          "completed": 8,
-          "waiting": 0.73125
-        },
-        {
-          "completed": 7,
-          "waiting": 0.6821428571428572
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 15,
-          "waiting": 0.8344444444444445
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 7,
-          "waiting": 0.07857142857142857
-        },
-        {
-          "completed": 12,
-          "waiting": 0.30486111111111114
-        },
-        {
-          "completed": 7,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 15,
-          "waiting": 0.9305555555555556
+          "peakQueue": 6,
+          "queuePersonMinutes": 11.075,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 1.1158333333333335
         },
         {
-          "completed": 13,
-          "waiting": 0.07179487179487179
+          "peakQueue": 4,
+          "queuePersonMinutes": 4.875,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.6177083333333333
         },
         {
-          "completed": 14,
-          "waiting": 11.773809523809524
-        },
-        {
-          "completed": 16,
-          "waiting": 1.3322916666666667
-        },
-        {
-          "completed": 13,
-          "waiting": 0.0673076923076923
-        },
-        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.38333333333333336,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
           "completed": 3,
-          "waiting": 2.0444444444444447
+          "waiting": 0.1361111111111111
         },
         {
-          "completed": 5,
-          "waiting": 0.08833333333333333
+          "peakQueue": 3,
+          "queuePersonMinutes": 1.6833333333333333,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.42916666666666664
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.08333333333333333,
+          "fullFraction": 0.02666666666666667,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.05
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.4916666666666667,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.38125
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.8083333333333333,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
           "completed": 7,
-          "waiting": 0.14642857142857144
+          "waiting": 0.12380952380952381
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.010555555555555556,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.175,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.20416666666666666
+        },
+        {
+          "peakQueue": 10,
+          "queuePersonMinutes": 113.04166666666667,
+          "fullFraction": 0.7,
+          "pendingQueue": 0,
+          "completed": 21,
+          "waiting": 5.391269841269842
+        },
+        {
+          "peakQueue": 14,
+          "queuePersonMinutes": 217.26666666666668,
+          "fullFraction": 0.9869444444444444,
+          "pendingQueue": 0,
+          "completed": 23,
+          "waiting": 9.262318840579711
+        },
+        {
+          "peakQueue": 20,
+          "queuePersonMinutes": 370.64166666666665,
+          "fullFraction": 0.9927777777777778,
+          "pendingQueue": 7,
+          "completed": 19,
+          "waiting": 10.71622807017544
+        },
+        {
+          "peakQueue": 11,
+          "queuePersonMinutes": 208.6,
+          "fullFraction": 0.9877777777777778,
+          "pendingQueue": 3,
+          "completed": 14,
+          "waiting": 10.661309523809525
+        },
+        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 17.008333333333333,
+          "fullFraction": 0.17666666666666667,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 1.0713541666666666
+        },
+        {
+          "peakQueue": 18,
+          "queuePersonMinutes": 341.2916666666667,
+          "fullFraction": 0.9936111111111111,
+          "pendingQueue": 10,
+          "completed": 19,
+          "waiting": 9.89780701754386
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.6416666666666667,
+          "fullFraction": 0.25,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.22222222222222224
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02666666666666667,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 4,
-          "waiting": 0.36875
-        },
-        {
-          "completed": 6,
-          "waiting": 0.5027777777777778
-        },
-        {
-          "completed": 6,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 3,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 5,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 10,
-          "waiting": 8.318333333333333
-        },
-        {
-          "completed": 15,
-          "waiting": 0.735
-        },
-        {
-          "completed": 3,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 8,
-          "waiting": 7.842708333333333
-        },
-        {
-          "completed": 24,
-          "waiting": 1.6211805555555554
-        },
-        {
-          "completed": 11,
-          "waiting": 0.14242424242424243
-        },
-        {
-          "completed": 10,
-          "waiting": 0.8016666666666666
-        },
-        {
-          "completed": 24,
-          "waiting": 1.5253472222222222
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 11,
-          "waiting": 10.987878787878788
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.013333333333333334,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.6666666666666666,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.23055555555555557
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 10,
+          "queuePersonMinutes": 79.475,
+          "fullFraction": 0.5333333333333333,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 4.975520833333333
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 32.03333333333333,
+          "fullFraction": 0.4583333333333333,
+          "pendingQueue": 0,
+          "completed": 11,
+          "waiting": 2.9204545454545454
+        },
+        {
+          "peakQueue": 9,
+          "queuePersonMinutes": 113.58333333333333,
+          "fullFraction": 0.75,
+          "pendingQueue": 0,
+          "completed": 15,
+          "waiting": 7.580555555555555
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 24.841666666666665,
+          "fullFraction": 0.4,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 4.148611111111111
+        },
+        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 15.55,
+          "fullFraction": 0.175,
+          "pendingQueue": 0,
+          "completed": 14,
+          "waiting": 1.119047619047619
+        },
+        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 37.74166666666667,
+          "fullFraction": 0.5,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 3.7824999999999998
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 11.366666666666667,
+          "fullFraction": 0.3333333333333333,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 2.85
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.5833333333333333,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.23452380952380952
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 7.9,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 0.6666666666666666
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.725,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.29583333333333334
+        },
+        {
+          "peakQueue": 10,
+          "queuePersonMinutes": 30.108333333333334,
+          "fullFraction": 0.19805555555555557,
+          "pendingQueue": 0,
+          "completed": 19,
+          "waiting": 1.592982456140351
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "peakQueue": 19,
+          "queuePersonMinutes": 368.35833333333335,
+          "fullFraction": 0.9333333333333333,
+          "pendingQueue": 9,
+          "completed": 11,
+          "waiting": 10.973484848484848
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         }
       ],
-      "shopping": 0.9055555555555556,
-      "waiting": 2.0828488372093026,
+      "shopping": 0.8055555555555556,
+      "waiting": 4.631666666666666,
       "delivery": 1,
-      "deliveryTime": 1.1347222222222222,
-      "finished": 163,
+      "deliveryTime": 1.277777777777778,
+      "finished": 145,
       "visitors": 180,
+      "eventCount": 0,
       "deliveries": 42,
-      "congestion": 0.28255816739750317,
+      "congestion": 0.30600461893764436,
       "time": 1800,
-      "queue": 14
+      "queue": 29
     }
   },
   {
-    "name": "Game night",
-    "description": "Increase play interest from 1× to 8×. Relative weights determine seeded goals, not demographic percentages.",
-    "modelVersion": 9,
+    "name": "3B \u00b7 Game night \u00b7 full station capacity",
     "config": {
       "crowd": 180,
       "width": 3,
       "service": 1,
       "seed": 42,
       "mix": {
-        "food": 3,
+        "food": 2,
         "play": 8,
         "shopping": 1,
         "services": 1
@@ -4499,999 +5332,383 @@
       },
       "categories": {
         "food": {
-          "assigned": 117,
-          "completed": 117,
+          "assigned": 92,
+          "completed": 92,
           "completion": 1,
-          "waiting": 0.41225071225071225,
-          "time": 1.424814814814815
+          "waiting": 0.40307971014492755,
+          "time": 1.333288043478261
         },
         "play": {
-          "assigned": 159,
-          "completed": 151,
-          "completion": 0.949685534591195,
-          "waiting": 1.8137417218543048,
-          "time": 4.529398454746137
+          "assigned": 165,
+          "completed": 154,
+          "completion": 0.9333333333333333,
+          "waiting": 1.6113636363636366,
+          "time": 4.372602813852813
         },
         "shopping": {
-          "assigned": 37,
-          "completed": 37,
+          "assigned": 50,
+          "completed": 50,
           "completion": 1,
-          "waiting": 0.5551801801801802,
-          "time": 2.7972297297297297
+          "waiting": 1.3846666666666667,
+          "time": 3.4283333333333332
         },
         "services": {
-          "assigned": 47,
+          "assigned": 53,
           "completed": 40,
-          "completion": 0.851063829787234,
-          "waiting": 7.7179166666666665,
-          "time": 11.318916666666667
+          "completion": 0.7547169811320755,
+          "waiting": 7.871458333333334,
+          "time": 11.410166666666669
         }
       },
       "stalls": [
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.45,
+          "fullFraction": 0.06666666666666667,
+          "pendingQueue": 0,
           "completed": 5,
-          "waiting": 0.4966666666666667
+          "waiting": 0.4983333333333333
         },
         {
-          "completed": 4,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 11,
-          "waiting": 1.2871212121212123
-        },
-        {
-          "completed": 9,
-          "waiting": 0.525
-        },
-        {
-          "completed": 4,
-          "waiting": 0.3729166666666667
-        },
-        {
-          "completed": 5,
-          "waiting": 0.46
-        },
-        {
-          "completed": 5,
-          "waiting": 0.44666666666666666
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 3,
-          "waiting": 0.12222222222222222
+          "waiting": 0.008333333333333333
         },
         {
+          "peakQueue": 6,
+          "queuePersonMinutes": 11.075,
+          "fullFraction": 0.13333333333333333,
+          "pendingQueue": 0,
+          "completed": 10,
+          "waiting": 1.1158333333333335
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 4.875,
+          "fullFraction": 0.10666666666666667,
+          "pendingQueue": 0,
+          "completed": 8,
+          "waiting": 0.6177083333333333
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.38333333333333336,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.1361111111111111
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 1.6833333333333333,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.42916666666666664
+        },
+        {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.08333333333333333,
+          "fullFraction": 0.02666666666666667,
+          "pendingQueue": 0,
+          "completed": 2,
+          "waiting": 0.05
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.4916666666666667,
+          "fullFraction": 0.05333333333333334,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 0.38125
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
-          "completed": 9,
-          "waiting": 0.5111111111111112
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.8083333333333333,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.14305555555555557
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.01,
+          "pendingQueue": 0,
           "completed": 5,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 10,
-          "waiting": 0.24416666666666667
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.175,
+          "fullFraction": 0.06666666666666667,
+          "pendingQueue": 0,
+          "completed": 5,
+          "waiting": 0.24333333333333332
         },
         {
-          "completed": 23,
-          "waiting": 1.7003623188405796
+          "peakQueue": 6,
+          "queuePersonMinutes": 18.166666666666668,
+          "fullFraction": 0.2986111111111111,
+          "pendingQueue": 0,
+          "completed": 21,
+          "waiting": 0.8734126984126984
         },
         {
-          "completed": 25,
-          "waiting": 3.2243333333333335
+          "peakQueue": 10,
+          "queuePersonMinutes": 73.29166666666667,
+          "fullFraction": 0.4855555555555556,
+          "pendingQueue": 0,
+          "completed": 24,
+          "waiting": 3.0621527777777775
         },
         {
+          "peakQueue": 10,
+          "queuePersonMinutes": 60.516666666666666,
+          "fullFraction": 0.4,
+          "pendingQueue": 0,
           "completed": 27,
-          "waiting": 2.6685185185185185
+          "waiting": 2.2496913580246916
         },
         {
+          "peakQueue": 10,
+          "queuePersonMinutes": 187.44166666666666,
+          "fullFraction": 0.9883333333333333,
+          "pendingQueue": 1,
           "completed": 14,
-          "waiting": 9.988095238095239
+          "waiting": 10.747023809523808
         },
         {
-          "completed": 13,
-          "waiting": 0.567948717948718
+          "peakQueue": 6,
+          "queuePersonMinutes": 19.95,
+          "fullFraction": 0.22111111111111112,
+          "pendingQueue": 0,
+          "completed": 16,
+          "waiting": 1.2552083333333333
         },
         {
-          "completed": 30,
-          "waiting": 1.4169444444444443
+          "peakQueue": 8,
+          "queuePersonMinutes": 48.34166666666667,
+          "fullFraction": 0.4,
+          "pendingQueue": 0,
+          "completed": 31,
+          "waiting": 1.5677419354838709
         },
         {
+          "peakQueue": 3,
+          "queuePersonMinutes": 10.383333333333333,
+          "fullFraction": 0.3333333333333333,
+          "pendingQueue": 0,
           "completed": 4,
-          "waiting": 2.78125
+          "waiting": 2.6041666666666665
         },
         {
+          "peakQueue": 1,
+          "queuePersonMinutes": 0.275,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
+          "completed": 3,
+          "waiting": 0.1
+        },
+        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.02666666666666667,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 6,
-          "waiting": 0.2625
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 0,
           "waiting": null
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 0.6666666666666666,
+          "fullFraction": 0.04,
+          "pendingQueue": 0,
           "completed": 3,
           "waiting": 0.23055555555555557
         },
         {
-          "completed": 4,
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 13,
-          "waiting": 1.082051282051282
-        },
-        {
-          "completed": 10,
-          "waiting": 0.7766666666666667
-        },
-        {
-          "completed": 15,
-          "waiting": 1.1455555555555557
-        },
-        {
-          "completed": 5,
-          "waiting": 2.868333333333333
-        },
-        {
-          "completed": 9,
-          "waiting": 0.2907407407407407
-        },
-        {
-          "completed": 8,
-          "waiting": 0.07291666666666667
-        },
-        {
-          "completed": 6,
-          "waiting": 5.205555555555555
-        },
-        {
-          "completed": 9,
-          "waiting": 0.34444444444444444
-        },
-        {
-          "completed": 12,
-          "waiting": 0.4173611111111111
-        },
-        {
-          "completed": 7,
-          "waiting": 0.4142857142857143
-        },
-        {
-          "completed": 15,
-          "waiting": 0.7027777777777777
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 11,
-          "waiting": 10.198484848484847
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 4,
-          "waiting": 0.008333333333333333
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        }
-      ],
-      "shopping": 0.95,
-      "waiting": 1.9775071633237822,
-      "delivery": 1,
-      "deliveryTime": 1.3168650793650793,
-      "finished": 171,
-      "visitors": 180,
-      "deliveries": 42,
-      "congestion": 0.28044089214885093,
-      "time": 1800,
-      "queue": 5
-    }
-  },
-  {
-    "name": "Fewer play stations",
-    "description": "Keep demand unchanged; use one station at each game venue to expose capacity limits.",
-    "modelVersion": 9,
-    "config": {
-      "crowd": 180,
-      "width": 3,
-      "service": 1,
-      "seed": 42,
-      "mix": {
-        "food": 3,
-        "play": 1,
-        "shopping": 1,
-        "services": 1
-      },
-      "stalls": [
-        {
-          "id": 0,
-          "x": 5,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 1,
-          "x": 5,
-          "z": 7.5,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 2,
-          "x": 14.4,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 3,
-          "x": 14.4,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 4,
-          "x": 23.8,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 5,
-          "x": 23.8,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 6,
-          "x": 33.2,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 7,
-          "x": 33.2,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 8,
-          "x": 42.6,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 9,
-          "x": 42.6,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 10,
-          "x": 52,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 11,
-          "x": 52,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 12,
-          "x": 61.400000000000006,
-          "z": 1.2000000000000002,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 13,
-          "x": 61.400000000000006,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 14,
-          "x": 70.8,
-          "z": 1.1,
-          "w": 5.8,
-          "d": 3.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 15,
-          "x": 70.8,
-          "z": 7.5,
-          "w": 5.4,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 16,
-          "x": 80.2,
-          "z": 1.2999999999999998,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 17,
-          "x": 80.2,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.5,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 18,
-          "x": 89.60000000000001,
-          "z": 1.2999999999999998,
-          "w": 5.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 19,
-          "x": 89.60000000000001,
-          "z": 7.5,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 20,
-          "x": 99,
-          "z": 1.7000000000000002,
-          "w": 3.2,
-          "d": 2.8,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 21,
-          "x": 99,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.6,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 22,
-          "x": 108.4,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 23,
-          "x": 108.4,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 24,
-          "x": 117.80000000000001,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 25,
-          "x": 117.80000000000001,
-          "z": 7.5,
-          "w": 6.8,
-          "d": 3.3,
-          "seats": 4,
-          "capacity": 4,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 26,
-          "x": 127.2,
-          "z": 1.1,
-          "w": 5.8,
-          "d": 3.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 27,
-          "x": 127.2,
-          "z": 7.5,
-          "w": 5.4,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 28,
-          "x": 136.6,
-          "z": 1.2999999999999998,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 29,
-          "x": 136.6,
-          "z": 7.5,
-          "w": 2.8,
-          "d": 2.5,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 30,
-          "x": 146,
-          "z": 1.2999999999999998,
-          "w": 5.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 31,
-          "x": 146,
-          "z": 7.5,
-          "w": 4.8,
-          "d": 3.2,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 32,
-          "x": 155.4,
-          "z": 1.7000000000000002,
-          "w": 3.2,
-          "d": 2.8,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": false
-        },
-        {
-          "id": 33,
-          "x": 155.4,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 34,
-          "x": 164.8,
-          "z": 1.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 35,
-          "x": 164.8,
-          "z": 7.5,
-          "w": 3.4,
-          "d": 3,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": false
-        },
-        {
-          "id": 36,
-          "x": 6.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 37,
-          "x": 36.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": true
-        },
-        {
-          "id": 38,
-          "x": 66.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 39,
-          "x": 96.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        },
-        {
-          "id": 40,
-          "x": 126.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 3,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 7,
-          "fixed": true
-        },
-        {
-          "id": 41,
-          "x": 156.3,
-          "z": -1.4,
-          "w": 5.4,
-          "d": 1.4,
-          "seats": 0,
-          "capacity": 1,
-          "service": 1,
-          "queueStyle": "east",
-          "aroma": 0,
-          "fixed": true
-        }
-      ]
-    },
-    "metrics": {
-      "deliveryDiagnostics": {
-        "completed": 42,
-        "undiscovered": 0,
-        "unreachable": 0,
-        "pending": 0,
-        "travelling": 0,
-        "unloading": 0
-      },
-      "categories": {
-        "food": {
-          "assigned": 174,
-          "completed": 174,
-          "completion": 1,
-          "waiting": 0.8913314176245211,
-          "time": 1.944386973180076
-        },
-        "play": {
-          "assigned": 67,
-          "completed": 65,
-          "completion": 0.9701492537313433,
-          "waiting": 2.769871794871795,
-          "time": 5.590038461538461
-        },
-        "shopping": {
-          "assigned": 56,
-          "completed": 56,
-          "completion": 1,
-          "waiting": 0.9946428571428572,
-          "time": 3.164494047619048
-        },
-        "services": {
-          "assigned": 63,
-          "completed": 47,
-          "completion": 0.746031746031746,
-          "waiting": 9.094503546099292,
-          "time": 12.374414893617024
-        }
-      },
-      "stalls": [
-        {
-          "completed": 6,
-          "waiting": 0.5916666666666667
-        },
-        {
-          "completed": 6,
-          "waiting": 0.525
-        },
-        {
+          "peakQueue": 6,
+          "queuePersonMinutes": 23.558333333333334,
+          "fullFraction": 0.23333333333333334,
+          "pendingQueue": 0,
           "completed": 16,
-          "waiting": 2.0796875
+          "waiting": 1.4807291666666667
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 4.608333333333333,
+          "fullFraction": 0.16055555555555556,
+          "pendingQueue": 0,
           "completed": 11,
-          "waiting": 0.6462121212121212
+          "waiting": 0.4272727272727273
         },
         {
-          "completed": 3,
-          "waiting": 0.2722222222222222
-        },
-        {
-          "completed": 12,
-          "waiting": 1.265277777777778
-        },
-        {
-          "completed": 8,
-          "waiting": 0.7302083333333333
-        },
-        {
-          "completed": 7,
-          "waiting": 0.6821428571428572
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
+          "peakQueue": 5,
+          "queuePersonMinutes": 16.341666666666665,
+          "fullFraction": 0.2,
+          "pendingQueue": 0,
           "completed": 15,
-          "waiting": 1.0333333333333334
+          "waiting": 1.0977777777777777
         },
         {
-          "completed": 0,
-          "waiting": null
+          "peakQueue": 4,
+          "queuePersonMinutes": 23.733333333333334,
+          "fullFraction": 0.4,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 3.963888888888889
         },
         {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 8,
-          "waiting": 0.07395833333333333
-        },
-        {
-          "completed": 12,
-          "waiting": 0.34930555555555554
-        },
-        {
-          "completed": 7,
-          "waiting": 0.11190476190476191
-        },
-        {
-          "completed": 16,
-          "waiting": 3.99375
-        },
-        {
-          "completed": 12,
-          "waiting": 4.363194444444445
-        },
-        {
+          "peakQueue": 7,
+          "queuePersonMinutes": 18.758333333333333,
+          "fullFraction": 0.17777777777777778,
+          "pendingQueue": 0,
           "completed": 14,
-          "waiting": 11.730952380952381
+          "waiting": 1.3482142857142856
         },
         {
+          "peakQueue": 2,
+          "queuePersonMinutes": 2.0416666666666665,
+          "fullFraction": 0.09111111111111111,
+          "pendingQueue": 0,
+          "completed": 9,
+          "waiting": 0.2351851851851852
+        },
+        {
+          "peakQueue": 3,
+          "queuePersonMinutes": 11.366666666666667,
+          "fullFraction": 0.3333333333333333,
+          "pendingQueue": 0,
+          "completed": 4,
+          "waiting": 2.85
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.5833333333333333,
+          "fullFraction": 0.09333333333333334,
+          "pendingQueue": 0,
+          "completed": 7,
+          "waiting": 0.23452380952380952
+        },
+        {
+          "peakQueue": 4,
+          "queuePersonMinutes": 8.041666666666666,
+          "fullFraction": 0.16,
+          "pendingQueue": 0,
+          "completed": 12,
+          "waiting": 0.6784722222222223
+        },
+        {
+          "peakQueue": 2,
+          "queuePersonMinutes": 1.725,
+          "fullFraction": 0.08,
+          "pendingQueue": 0,
+          "completed": 6,
+          "waiting": 0.29583333333333334
+        },
+        {
+          "peakQueue": 10,
+          "queuePersonMinutes": 30.108333333333334,
+          "fullFraction": 0.19805555555555557,
+          "pendingQueue": 0,
           "completed": 19,
-          "waiting": 1.0289473684210526
+          "waiting": 1.592982456140351
         },
         {
-          "completed": 14,
-          "waiting": 3.675
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
+          "completed": 0,
+          "waiting": null
         },
         {
-          "completed": 3,
-          "waiting": 1.6805555555555556
+          "peakQueue": 19,
+          "queuePersonMinutes": 388.05,
+          "fullFraction": 0.9325,
+          "pendingQueue": 10,
+          "completed": 11,
+          "waiting": 10.799242424242426
         },
         {
-          "completed": 5,
-          "waiting": 0.05333333333333334
-        },
-        {
-          "completed": 7,
-          "waiting": 0.03571428571428571
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 4,
-          "waiting": 0.36875
-        },
-        {
-          "completed": 6,
-          "waiting": 0.5027777777777778
-        },
-        {
-          "completed": 6,
-          "waiting": 0.6416666666666667
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0,
+          "pendingQueue": 0,
           "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 5,
-          "waiting": 1.3466666666666667
-        },
-        {
-          "completed": 10,
-          "waiting": 8.045
-        },
-        {
-          "completed": 16,
-          "waiting": 0.7072916666666667
-        },
-        {
-          "completed": 3,
-          "waiting": 0.31666666666666665
-        },
-        {
-          "completed": 8,
-          "waiting": 7.403125
-        },
-        {
-          "completed": 24,
-          "waiting": 1.9086805555555555
-        },
-        {
-          "completed": 11,
-          "waiting": 0.20454545454545456
-        },
-        {
-          "completed": 10,
-          "waiting": 0.8016666666666666
-        },
-        {
-          "completed": 21,
-          "waiting": 1.1825396825396826
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 11,
-          "waiting": 10.771212121212121
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 2,
-          "waiting": 0.008333333333333333
-        },
-        {
+          "peakQueue": 0,
+          "queuePersonMinutes": 0,
+          "fullFraction": 0.08333333333333333,
+          "pendingQueue": 0,
           "completed": 1,
           "waiting": 0.008333333333333333
         }
       ],
-      "shopping": 0.9111111111111111,
-      "waiting": 2.518871124031008,
+      "shopping": 0.9222222222222223,
+      "waiting": 2.101204523107178,
       "delivery": 1,
-      "deliveryTime": 1.279563492063492,
-      "finished": 164,
+      "deliveryTime": 1.1728174603174604,
+      "finished": 166,
       "visitors": 180,
+      "eventCount": 0,
       "deliveries": 42,
-      "congestion": 0.293163797414101,
+      "congestion": 0.24981731281970257,
       "time": 1800,
-      "queue": 14
+      "queue": 11
     }
   }
 ]
