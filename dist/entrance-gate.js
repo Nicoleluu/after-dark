@@ -12,7 +12,8 @@ export function buildEntranceGate(view,x){
  function sign(text,px,y,z,w,h,bg='#70251e',color='#ffedba',vertical=false,rotation=-Math.PI/2){
   const c=document.createElement('canvas');c.width=Math.round(w*220);c.height=Math.round(h*220);
   const ctx=c.getContext('2d');ctx.fillStyle=bg;ctx.fillRect(0,0,c.width,c.height);ctx.strokeStyle=color;ctx.lineWidth=4;ctx.strokeRect(9,9,c.width-18,c.height-18);ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;
-  let size=vertical?Math.min(c.width*.65,c.height/(text.length+1)):c.height*.68;ctx.font=`700 ${size}px sans-serif`;
+  const title=text==='AFTER DARK'||text==='NIGHT MARKET';
+  let size=vertical?Math.min(c.width*.65,c.height/(text.length+1)):c.height*(title?.94:.68);ctx.font=`700 ${size}px sans-serif`;
   if(vertical){[...text].forEach((s,i)=>ctx.fillText(s,c.width/2,c.height*(i+1)/(text.length+1)));}
   else{while(ctx.measureText(text).width>c.width*.88){size-=1;ctx.font=`700 ${size}px sans-serif`;}ctx.fillText(text,c.width/2,c.height*.52);}
   const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=Math.min(8,view.renderer.capabilities.getMaxAnisotropy());
@@ -31,7 +32,7 @@ export function buildEntranceGate(view,x){
  for(const side of [-1,1]){
   const face=x+side*.55;
   // Separate, aspect-correct title panels keep English lettering undistorted.
-  sign('AFTER DARK',face,5.5,0,5.9,.84);sign('NIGHT MARKET',face,4.88,0,4.7,.4);
+  sign('AFTER DARK',face,5.59,0,5.9,.74,'#70251e','#ffedba',false,side*Math.PI/2);sign('NIGHT MARKET',face,4.91,0,5.3,.6,'#70251e','#ffedba',false,side*Math.PI/2);
   for(const z of [-4,4]){
    const ring=new T.Mesh(new T.TorusGeometry(.46,.055,8,28),material);ring.rotation.y=Math.PI/2;ring.position.set(face,5.3,z);g.add(ring);
    trim([[face,5,z-.3],[face,5.6,z-.25],[face,5.4,z+.2],[face,5.05,z],[face,5.3,z-.13]],.055);
