@@ -139,3 +139,6 @@ Baseline deltas show the pinned value and use percentage points for completion r
 
 ### First-person visibility
 Nearby people directly in front of the camera fade locally; their simulation positions, queue order, activity state and all metrics remain unchanged. Activity camera positions are kept outside front counters, with smooth movement. Game gaze targets vary by activity (pool, pinball board, balloon wall or hoop), and seated gaze points toward the table. This remains an automatic follow camera, not player-controlled walking.
+
+### Rain atmosphere
+Rain gradually reveals a subtle wet pavement sheen, broken warm light reflections and small ripple rings. Reflections are stylized ground effects, not physically traced mirrors. Outdoor visitors open compact umbrellas in varied colours, including translucent canopies; they fold them under the modeled entry shelters and during activities. Nearby umbrellas fade in first person, and the followed person's own umbrella stays hidden with their body. Wetness fades more slowly after rain stops. These presentation effects do not alter collision footprints, queues, routing, task progress or forecast metrics; the existing rain preference rule remains the only behavioral weather effect. Scene exposure stays unchanged so venue details remain readable.
