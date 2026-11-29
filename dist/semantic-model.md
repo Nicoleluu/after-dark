@@ -4,18 +4,18 @@
 A compact, editable market lets a designer observe how stall placement, walking space and service capacity change food exploration and deliveries. The visual language is an illuminated geometric miniature; the behavioral model is deliberately simple and reproducible.
 
 ## Environment and scale
-- Physical street model: 60 × 12 m; rectangular modeled area 720 m².
-- The 60 m segment is a chosen representative subset, NOT a surveyed section or the entire market.
+- Physical street model: 180 × 12 m; rectangular modeled area 2,160 m².
+- The 180 m segment is a chosen representative subset, NOT a surveyed section or the entire market.
 - The 12 m width references the Songshan official chronology's 1975 road-widening record, NOT present-day pedestrian clear width.
 - The reported approximately 600 m market length provides context only.
 - Grid resolution: 1 m. Timestep: 0.5 simulated seconds.
-- 12 stalls, each represented by a 3.4 × 3 m obstacle footprint. Stall dimensions are assumptions.
+- 36 stalls, each represented by a 3.4 × 3 m obstacle footprint. Stall dimensions are assumptions.
 - Dynamic: agent positions, queues and local crowd density change over time.
 - Seeded stochastic initial preferences; deterministic evolution for a fixed seed and configuration.
 - Multi-agent and partially observable. Visitors and suppliers have no initial global route map.
 
 ## Entities and relations
-World contains three 20 m districts, stall occupants and moving agents. A stall sells one category. A visitor requests two different categories. A supplier is assigned four stall deliveries. Agents observe cells, discover stalls, create remembered landmarks, plan on their observed map, and consume spatial capacity.
+World contains nine 20 m coordinate districts within three navigable 60 m neighborhoods, stall occupants and moving agents. A stall sells one category. A visitor requests two different categories. A supplier is assigned 12 stall deliveries. Agents observe cells, discover stalls, create remembered landmarks, plan on their observed map, and consume spatial capacity.
 
 ## Two location frames
 1. World frame: (x,z), metres from the west/south study boundary.
@@ -37,10 +37,10 @@ Agent paths use only observed cells. The graph changes when the designer edits s
 - Action: walk, locally yield, join a queue, receive service, update remaining goals.
 - Performance: completed visitors / full assigned visitor cohort. Average order wait is queue-entry-to-service-completion time, including service, over completed purchases.
 ### Suppliers
-- Goals: complete four assigned deliveries per supplier, 12 total tasks across three suppliers.
+- Goals: complete 12 assigned deliveries per supplier, 36 total tasks across three suppliers.
 - Same limited map and landmark memory as visitors.
 - Action: explore, route, unload for eight seconds, move to next task.
-- Performance: completed deliveries / 12 assigned tasks; average completed delivery time from task assignment to completed unloading.
+- Performance: completed deliveries / 36 assigned tasks; average completed delivery time from task assignment to completed unloading.
 
 ## Obstacles, hindrances, affordances
 - Stalls are impassable grid obstacles. Fixed street boundaries limit placement.
@@ -72,3 +72,6 @@ Sources checked 2026-11-29. No live crowd or queue data is claimed.
 
 ## Assumptions and limits
 Service time (24 s base), speed, sensing range, aroma radius, preferences, footprints and crowd response are hypotheses. Fruit is grouped with refreshing food/drink goals for this small model. Building heights and lighting are artistic. The real-data secondary requirement is targeted; exact real-place 3D+time reconstruction is not claimed. A 1 m grid produces discretization effects, so small geometry changes may not change routes. This is an educational design experiment, not a prediction of real market safety or revenue.
+
+## Expanded street edition
+36 modeled stands repeat the 12 documented vendor/product samples three times. Repetitions are scenario instances, not assertions of extra real branches. Three named 60 m neighborhoods support camera navigation; nine 20 m coordinate districts support local positioning. Visitors enter at six distributed access points (assumed); queues receive live badges and ground markers. Camera position and zoom do not change model performance. The temple, lanterns, water tanks, tiled facades and furnishings are stylized, not surveyed heritage geometry.

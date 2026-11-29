@@ -22,7 +22,7 @@ Open http://localhost:4186. Requires a modern WebGL browser. No API keys, backen
 Saved layouts remain in this browser's local storage. Export for a portable copy. New Site publication is private; change audience intentionally before an instructor-facing submission.
 
 ## Visual direction
-A geometric night-market miniature inspired by the user's Tokyo 42 / Cloudpunk references, with original code-generated geometry and signs. Dark navy structures, saturated stall awnings, colored light pools, lantern gates and a restrained dark control interface. The 60 m segment is designed; 12 m width has historical provenance. No claim of photogrammetric reconstruction.
+A geometric night-market miniature inspired by the user's Tokyo 42 / Cloudpunk references, with original code-generated geometry and signs. Dark navy structures, saturated stall awnings, colored light pools, lantern gates and a restrained dark control interface. The 180 m segment is designed; 12 m width has historical provenance. No claim of photogrammetric reconstruction.
 
 ## First-version limitations
 Soft personal-space/yielding, coarse one-metre grid and simplified queues. Stalls are individually movable within two street bands; the road perimeter is fixed. No calibrated pedestrian physics or real-time crowd feeds. Exact heights are artistic. Final reviewed slide deck and videos are separate submission preparation; recording tools and a project guide are provided.

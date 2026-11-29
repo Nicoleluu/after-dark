@@ -1,9 +1,9 @@
 [
   {
     "name": "Baseline",
-    "description": "Default stalls, 48 visitors and standard service.",
+    "description": "Default stalls, 180 visitors and standard service.",
     "config": {
-      "crowd": 48,
+      "crowd": 180,
       "width": 3,
       "service": 1,
       "seed": 42,
@@ -91,18 +91,186 @@
           "z": 7.5,
           "service": 1,
           "aroma": 7
+        },
+        {
+          "id": 12,
+          "x": 61.400000000000006,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 13,
+          "x": 61.400000000000006,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 14,
+          "x": 70.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 15,
+          "x": 70.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 16,
+          "x": 80.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 17,
+          "x": 80.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 18,
+          "x": 89.60000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 19,
+          "x": 89.60000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 20,
+          "x": 99,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 21,
+          "x": 99,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 22,
+          "x": 108.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 23,
+          "x": 108.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 24,
+          "x": 117.80000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 25,
+          "x": 117.80000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 26,
+          "x": 127.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 27,
+          "x": 127.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 28,
+          "x": 136.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 29,
+          "x": 136.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 30,
+          "x": 146,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 31,
+          "x": 146,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 32,
+          "x": 155.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 33,
+          "x": 155.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 34,
+          "x": 164.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 35,
+          "x": 164.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
         }
       ]
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 1.9931423611111112,
-      "delivery": 1,
-      "deliveryTime": 0.6,
-      "finished": 48,
-      "visitors": 48,
-      "deliveries": 12,
-      "congestion": 0.2717925793473402,
+      "waiting": 2.2601851851851853,
+      "delivery": 0.4166666666666667,
+      "deliveryTime": 0.6127777777777778,
+      "finished": 180,
+      "visitors": 180,
+      "deliveries": 15,
+      "congestion": 0.17619939489987033,
       "time": 1800,
       "queue": 0
     }
@@ -111,7 +279,7 @@
     "name": "More walking space",
     "description": "A 5 m central corridor changes the available approach paths.",
     "config": {
-      "crowd": 48,
+      "crowd": 180,
       "width": 5,
       "service": 1,
       "seed": 42,
@@ -199,27 +367,195 @@
           "z": 8.5,
           "service": 1,
           "aroma": 7
+        },
+        {
+          "id": 12,
+          "x": 61.400000000000006,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 13,
+          "x": 61.400000000000006,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 14,
+          "x": 70.8,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 15,
+          "x": 70.8,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 16,
+          "x": 80.2,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 17,
+          "x": 80.2,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 18,
+          "x": 89.60000000000001,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 19,
+          "x": 89.60000000000001,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 20,
+          "x": 99,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 21,
+          "x": 99,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 22,
+          "x": 108.4,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 23,
+          "x": 108.4,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 24,
+          "x": 117.80000000000001,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 25,
+          "x": 117.80000000000001,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 26,
+          "x": 127.2,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 27,
+          "x": 127.2,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 28,
+          "x": 136.6,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 29,
+          "x": 136.6,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 30,
+          "x": 146,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 31,
+          "x": 146,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 32,
+          "x": 155.4,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 33,
+          "x": 155.4,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 34,
+          "x": 164.8,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 35,
+          "x": 164.8,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
         }
       ]
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 1.9981770833333334,
-      "delivery": 1,
-      "deliveryTime": 0.5958333333333333,
-      "finished": 48,
-      "visitors": 48,
-      "deliveries": 12,
-      "congestion": 0.12193126022913257,
+      "waiting": 2.353587962962963,
+      "delivery": 0.4166666666666667,
+      "deliveryTime": 0.6316666666666666,
+      "finished": 180,
+      "visitors": 180,
+      "deliveries": 15,
+      "congestion": 0.10482135170038744,
       "time": 1800,
       "queue": 0
     }
   },
   {
     "name": "Busy, slow service",
-    "description": "108 visitors with half-speed service exposes queue pressure.",
+    "description": "360 visitors with half-speed service exposes queue pressure.",
     "config": {
-      "crowd": 108,
+      "crowd": 360,
       "width": 3,
       "service": 0.5,
       "seed": 42,
@@ -307,27 +643,195 @@
           "z": 7.5,
           "service": 1,
           "aroma": 7
+        },
+        {
+          "id": 12,
+          "x": 61.400000000000006,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 13,
+          "x": 61.400000000000006,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 14,
+          "x": 70.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 15,
+          "x": 70.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 16,
+          "x": 80.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 17,
+          "x": 80.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 18,
+          "x": 89.60000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 19,
+          "x": 89.60000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 20,
+          "x": 99,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 21,
+          "x": 99,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 22,
+          "x": 108.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 23,
+          "x": 108.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 24,
+          "x": 117.80000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 25,
+          "x": 117.80000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 26,
+          "x": 127.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 27,
+          "x": 127.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 28,
+          "x": 136.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 29,
+          "x": 136.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 30,
+          "x": 146,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 31,
+          "x": 146,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 32,
+          "x": 155.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 33,
+          "x": 155.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 34,
+          "x": 164.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 35,
+          "x": 164.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
         }
       ]
     },
     "metrics": {
-      "shopping": 0.9814814814814815,
-      "waiting": 8.684540498442368,
-      "delivery": 1,
-      "deliveryTime": 0.6166666666666667,
-      "finished": 106,
-      "visitors": 108,
-      "deliveries": 12,
-      "congestion": 0.5071677644323905,
+      "shopping": 0.875,
+      "waiting": 8.817098765432098,
+      "delivery": 0.4166666666666667,
+      "deliveryTime": 0.6444444444444444,
+      "finished": 315,
+      "visitors": 360,
+      "deliveries": 15,
+      "congestion": 0.4678568363230624,
       "time": 1800,
-      "queue": 2
+      "queue": 45
     }
   },
   {
     "name": "Faster kitchens",
-    "description": "Same 48 visitors, double-speed service.",
+    "description": "Same 180 visitors, double-speed service.",
     "config": {
-      "crowd": 48,
+      "crowd": 180,
       "width": 3,
       "service": 2,
       "seed": 42,
@@ -415,18 +919,186 @@
           "z": 7.5,
           "service": 1,
           "aroma": 7
+        },
+        {
+          "id": 12,
+          "x": 61.400000000000006,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 13,
+          "x": 61.400000000000006,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 14,
+          "x": 70.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 15,
+          "x": 70.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 16,
+          "x": 80.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 17,
+          "x": 80.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 18,
+          "x": 89.60000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 19,
+          "x": 89.60000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 20,
+          "x": 99,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 21,
+          "x": 99,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 22,
+          "x": 108.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 23,
+          "x": 108.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 24,
+          "x": 117.80000000000001,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 25,
+          "x": 117.80000000000001,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 26,
+          "x": 127.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 27,
+          "x": 127.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 28,
+          "x": 136.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 29,
+          "x": 136.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 30,
+          "x": 146,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 31,
+          "x": 146,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 32,
+          "x": 155.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 33,
+          "x": 155.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 34,
+          "x": 164.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 35,
+          "x": 164.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
         }
       ]
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 0.8847222222222223,
-      "delivery": 1,
-      "deliveryTime": 0.6131944444444444,
-      "finished": 48,
-      "visitors": 48,
-      "deliveries": 12,
-      "congestion": 0.29037875489769266,
+      "waiting": 0.9616435185185186,
+      "delivery": 0.4166666666666667,
+      "deliveryTime": 0.5755555555555555,
+      "finished": 180,
+      "visitors": 180,
+      "deliveries": 15,
+      "congestion": 0.1462758219377364,
       "time": 1800,
       "queue": 0
     }

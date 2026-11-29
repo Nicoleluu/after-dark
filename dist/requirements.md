@@ -11,7 +11,7 @@
 | Spatial memory / created landmarks | Persistent discovered stalls and named districts | Agent Remembers field |
 | Goals and measurable performance | Two purchases; four deliveries per supplier | Four Market pulse measures |
 | Planning ahead | Known-map BFS, four-second replanning, frontier exploration | Visible path when selecting an agent |
-| Physical vs abstract choice | Physical metric street | 60 × 12 m study model |
+| Physical vs abstract choice | Physical metric street | 180 × 12 m study model |
 | Multi-agent occupancy | Local density response and soft yielding | Animated visitors / carts |
 | Dynamic/static choice | Dynamic agents and queues | Continuous simulation |
 | Deterministic/stochastic choice | Seeded preferences, reproducible dynamics | Model tests |
