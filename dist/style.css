@@ -80,3 +80,12 @@
 @media(max-width:650px){.metric .metric-delta{font-size:0;line-height:1.1;min-height:12px}.metric .metric-delta::before{content:attr(data-compact);font-size:10px}.baseline-row #baselineLabel{font-size:0;line-height:1.2}.baseline-row #baselineLabel::before{content:attr(data-compact);font-size:10px}}
 .spatial-evidence{margin:14px 0;padding:12px 0;border-bottom:1px solid var(--line)}.spatial-evidence summary,#agentKnowledge summary{font-size:14px;color:#e8d3a2}#agentDiagnostics{white-space:normal}.spatial-evidence h3,#agentDiagnostics h3{font-size:14px;margin:17px 0 9px;color:#e6d7b6}.evidence-pair{display:grid;gap:7px}.evidence-pair>span{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;color:#c3cbc5}.evidence-pair b{font-weight:500;color:#f2e6cb;font-variant-numeric:tabular-nums}.memory-proof{padding-left:18px;font-size:12px;line-height:1.5}.memory-proof li{padding:5px 0}.memory-proof b,.memory-proof span{display:block}.memory-proof b{color:#d7c29a;font-weight:500}.memory-proof span{color:#bac5be}.evidence-legend{font-size:12px;line-height:1.6;color:#bac5be}.spatial-evidence a,#agentDiagnostics a{font-size:12px}.direct-key,.route-key{width:17px;border-top:2px dashed #edc37d;display:inline-block;flex-shrink:0}.route-key{border-top:2px solid #cef073}
 #agentDiagnostics{background:transparent;padding:0;color:#bac5c3}
+
+/* A shallower overview forecast leaves more of the street visible. */
+@media(min-width:651px){
+  body:not(.first-person) .pulse{padding:10px 20px;row-gap:7px}
+  body:not(.first-person) .pulse-heading{gap:4px}
+  body:not(.first-person) .metric{gap:2px}
+  body:not(.first-person) .metric strong{font-size:29px}
+  body:not(.first-person) .category-pulse{padding-top:7px}
+}
