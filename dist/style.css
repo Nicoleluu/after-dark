@@ -39,3 +39,10 @@
 .stall-actions button:hover::after,.stall-actions button:focus-visible::after{opacity:1}
 
 .swap-direction{display:block;transform-origin:center;pointer-events:none}
+
+.live{display:flex;align-items:center;gap:8px}.live b{color:#ebd29d;font-weight:600}.live #liveCounts{font-variant-numeric:tabular-nums;font-size:12px}.live i{margin:0}.live-heading{display:flex;justify-content:space-between;gap:10px;margin-top:18px;font-size:13px;color:#ebd29d}.live-heading span{color:#a9b6b0;font-size:12px}.live-heading+.live-venue{padding-top:10px}
+.mix-presets{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:14px}.mix-presets button{font-size:12px;padding:9px 6px;background:#252d30;border-color:#ffffff20}.mix-presets button[aria-pressed=true]{background:#4b4432;border-color:#d6b978;color:#ffe3a9}.mix-presets button:hover{border-color:#d6b978}
+.stall-actions button::after{max-width:240px;white-space:normal;width:max-content;text-align:center;line-height:1.45}
+@media(max-width:1100px){.live #liveCounts{display:none}}@media(max-width:650px){.top-actions .live{display:none}}
+
+.mix-tuning{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.mix-tuning summary{font-size:13px}.mix-presets button{font-size:14px;min-height:42px}

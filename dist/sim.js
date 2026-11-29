@@ -17,7 +17,7 @@ export class Simulation{
  for(let i=0;i<config.crowd;i++){const first=pick();this.addAgent(i,'visitor',[first,pick(first)],i*.35);}
  for(let i=0;i<3;i++)this.addAgent(config.crowd+i,'supplier',config.stalls.filter((_,j)=>j%3===i).map(s=>s.id),i*2);
  }
- // Live spacing edits preserve the cohort, queues, active visits and clock.
+ // Live position edits preserve the cohort, queues, active visits and clock.
  // The separate finite evaluator still starts from the standard seeded cohort.
  relayout(config){
  this.config=clone(config);this.grid=makeGrid(config);this.queueSignature=null;

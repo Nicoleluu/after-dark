@@ -55,3 +55,23 @@ export function validateLayout(c){
 }
 
 export function capacityLimit(s){return VENDORS[s.id].seats||VENDORS[s.id].capacity;}
+
+export const VISITOR_PRESETS={
+ balanced:{name:'Balanced',mix:{food:3,play:1,shopping:1,services:1}},
+ food:{name:'Food lovers',mix:{food:8,play:1,shopping:1,services:1}},
+ play:{name:'Game night',mix:{food:2,play:8,shopping:1,services:1}},
+ shopping:{name:'Shopping crowd',mix:{food:2,play:1,shopping:8,services:2}}
+};
+export function visitorPreset(mix){return Object.keys(VISITOR_PRESETS).find(key=>ACTIVITY_GROUPS.every(k=>mix?.[k]===VISITOR_PRESETS[key].mix[k]))||'custom';}
+// Only position edits are eligible for preserving the live cohort.
+export function positionOnly(a,b){const strip=c=>({...c,width:0,stalls:c.stalls.map(({x,z,...s})=>s)});return JSON.stringify(strip(a))===JSON.stringify(strip(b));}
+export function planSwap(config,id){
+ const next=clone(config),s=next.stalls[id];if(!s||s.fixed)return {error:'Fixed storefronts cannot move.'};
+ const north=s.z<6,opposite=next.stalls.filter(b=>!b.fixed&&b.id!==id&&(b.z<6)!==north&&s.x<b.x+b.w+.25&&s.x+s.w+.25>b.x);
+ if(opposite.length>1)return {error:'More than one stall occupies the opposite space. Move along the street first.'};
+ const other=opposite[0],oldX=s.x;
+ s.z=north?6+next.width/2:6-next.width/2-s.d;
+ if(other){s.x=other.x;other.x=oldX;other.z=north?6-next.width/2-other.d:6+next.width/2;}
+ if(!validateLayout(next))return {error:'These footprints do not fit in both spaces. Move along the street first.'};
+ return {config:next,otherId:other?.id,label:other?'Exchange with '+VENDORS[other.id].name:'Move to the opposite side'};
+}

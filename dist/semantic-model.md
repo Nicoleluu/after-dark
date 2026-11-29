@@ -101,3 +101,10 @@ Space between stalls sets the geometric gap between the two street-stall fronts 
 
 ## Continuous spacing preview
 Spacing-only edits preserve the live cohort, queues, remaining activity duration and simulation clock. Routes and spatial observations are invalidated for the changed geometry; queued and active visitors are reassigned to the same venue in the new geometry, with smoothly interpolated rendered positions. Walkers caught in a new obstacle are relocated to the nearest walkable cell and rendered with smoothing. This is a design transition, not a physical evacuation model. The separate finite 30-minute evaluation still restarts from the standard seeded cohort. Other setting changes continue to rebuild the live demonstration. Stall focus now includes neighboring and opposite venues, with a gold footprint outline identifying the selection.
+
+
+## Live layout continuity and visitor scenarios
+
+Position-only edits (drag, arrow move, exchange, spacing and their Undo) preserve the live agent cohort, queue order, active slots, remaining visit duration, delivery progress and simulation clock. Two movable venues exchange their opposite positions atomically after footprint validation; fixed shops never move. Multiple opposite overlaps or footprints that do not fit are rejected without changing the layout. The renderer interpolates both stall axes and associated visitors; navigation is replanned with locally rediscovered knowledge after the geometry changes.
+
+The header and selected venue show **Live now** counts. The **30-min forecast** dock runs a separate fixed-seed evaluation of the current configuration, not a projection from the exact state of the animated crowd. Visitor mix presets set food/play/shopping/services weights: Balanced 3/1/1/1; Food lovers 8/1/1/1; Game night 2/8/1/1; Shopping crowd 2/1/8/2. Weights are relative, not percentages. Changing interests generates a new cohort and recalculates the forecast. Fine-tuning and Undo remain available.
