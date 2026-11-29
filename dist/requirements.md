@@ -32,3 +32,6 @@
 
 ## Verification
 Meaningful automated tests cover bounds, obstacle routes, unknown-cell restrictions, reproducibility, completed goals, service sensitivity, memory acquisition and denominator correctness. Browser checks cover the scene, parameter edits, Undo, stall customization, save/restore and menus.
+
+## Mixed-use update
+The modeled destinations now include 36 street stalls and 6 fixed shops. Visitors pursue two goals from six categories; Activity results groups them into food, play, shopping and services, each with assigned/completed counts, completion rate, wait and finish duration. Variable footprints and finite seat/activity capacity are tested. These additions are scenario assumptions, not new real-world data claims.

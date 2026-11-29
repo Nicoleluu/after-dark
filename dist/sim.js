@@ -1,7 +1,7 @@
-import {VENDORS,clone,STREET_LENGTH} from './data.js';
+import {VENDORS,clone,STREET_LENGTH,footprint,ACTIVITY_GROUPS} from './data.js';
 export const W=STREET_LENGTH,H=12;
 export function rng(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
-export function makeGrid(c){const g=new Uint8Array(W*H);for(let z=0;z<H;z++)for(let x=0;x<W;x++)if(c.stalls.some(s=>x+.5>s.x&&x+.5<s.x+3.4&&z+.5>s.z&&z+.5<s.z+3))g[z*W+x]=1;return g;}
+export function makeGrid(c){const g=new Uint8Array(W*H);for(let z=0;z<H;z++)for(let x=0;x<W;x++)if(c.stalls.some(s=>x+.5>s.x&&x+.5<s.x+footprint(s).w&&z+.5>s.z&&z+.5<s.z+footprint(s).d))g[z*W+x]=1;return g;}
 export function cell(x,z){return Math.max(0,Math.min(11,Math.floor(z)))*W+Math.max(0,Math.min(W-1,Math.floor(x)));}
 export function point(n){return {x:n%W+.5,z:Math.floor(n/W)+.5};}
 export function pathfind(grid,start,end,known=null){
@@ -11,8 +11,8 @@ export function pathfind(grid,start,end,known=null){
 }
 export function euclidean(a,b){return Math.hypot(a.x-b.x,a.z-b.z);}
 export class Simulation{
- constructor(config){this.config=clone(config);this.grid=makeGrid(config);this.random=rng(config.seed);this.time=0;this.agents=[];this.waits=[];this.deliveries=[];this.blocked=0;this.walking=0;this.queues=config.stalls.map(()=>[]);this.visits=new Uint32Array(W*H);this.finished=0;
- const kinds=['savory','sweet','drink']; for(let i=0;i<config.crowd;i++){let k=Math.floor(this.random()*3);this.addAgent(i,'visitor',[kinds[k],kinds[(k+1+Math.floor(this.random()*2))%3]],i*.35);}
+ constructor(config){this.config=clone(config);this.grid=makeGrid(config);this.random=rng(config.seed);this.time=0;this.agents=[];this.waits=[];this.deliveries=[];this.blocked=0;this.walking=0;this.queues=config.stalls.map(()=>[]);this.visits=new Uint32Array(W*H);this.finished=0;this.active=config.stalls.map(()=>[]);this.records=[];
+ const kinds=['savory','sweet','drink','play','shopping','services'];for(let i=0;i<config.crowd;i++){let k=Math.floor(this.random()*kinds.length);this.addAgent(i,'visitor',[kinds[k],kinds[(k+1+Math.floor(this.random()*(kinds.length-1)))%kinds.length]],i*.35);}
  for(let i=0;i<3;i++)this.addAgent(config.crowd+i,'supplier',config.stalls.filter((_,j)=>j%3===i).map(s=>s.id),i*2);
  }
  addAgent(id,type,goals,spawn){const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
@@ -22,7 +22,9 @@ export class Simulation{
  for(const s of this.config.stalls){const p=this.servicePoint(s);if(euclidean(a,p)<6&&this.visible(a,p)&&!a.memory.includes(s.id)){a.memory.push(s.id);a.known[cell(p.x,p.z)]=1;a.landmarks.push(VENDORS[s.id].name);}}
  const zone=Math.floor(a.x/20),landmark='Street district '+(zone+1);if(!a.landmarks.includes(landmark))a.landmarks.push(landmark);
  }
- servicePoint(s){return {x:s.x+1.7,z:s.z<6?s.z+3.6:s.z-.6};}
+ servicePoint(s){const {w,d}=footprint(s);return {x:s.x+w/2,z:s.fixed?.5:s.z<6?s.z+d+.6:s.z-.6};}
+ activityPoint(s,slot){const {w,d}=footprint(s),v=VENDORS[s.id];if(s.seats)return {x:s.x+4.2+(slot%2)*1.45,z:s.z+.7+Math.floor(slot/2)*1.7};return {x:s.x+w*(slot+1)/((s.capacity||1)+1),z:s.fixed?.5:s.z<6?s.z+d-.4:s.z+.4};}
+ complete(a,s){const exit=this.servicePoint(s);a.x=exit.x;a.z=exit.z;const category=VENDORS[s.id].category;this.records.push({stall:s.id,category,group:VENDORS[s.id].group,wait:a.serviceStarted-a.queuedAt,elapsed:this.time-a.taskStart});a.goals.splice(a.goals.indexOf(category),1);a.taskStart=this.time;a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}
  choose(a){
  let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals[0]===s.id:a.goals.includes(VENDORS[s.id].category)));
  candidates.sort((s,t)=>euclidean(a,this.servicePoint(s))+this.queues[s.id].length*2-euclidean(a,this.servicePoint(t))-this.queues[t.id].length*2);
@@ -37,23 +39,28 @@ export class Simulation{
  else{a.heading*=-1;let knownStalls=this.config.stalls.filter(s=>a.memory.includes(s.id));if(knownStalls.length===this.config.stalls.length&&a.goals.length)a.phase='searching';a.path=[];}
  }
  step(dt=.5){this.time+=dt;
- // One server per stall. Suppliers have independent drop-off work, not customer queues.
- for(const s of this.config.stalls){const q=this.queues[s.id];if(q.length){const a=this.agents[q[0]];a.serviceRemaining-=dt*this.config.service*s.service;if(a.serviceRemaining<=0){q.shift();this.waits.push(this.time-a.queuedAt);a.goals.splice(a.goals.indexOf(VENDORS[s.id].category),1);a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}}}
+ // A visit occupies a real activity/seat slot; queued visitors wait outside it.
+ for(const s of this.config.stalls){const q=this.queues[s.id],active=this.active[s.id],v=VENDORS[s.id];
+  for(let i=active.length-1;i>=0;i--){const a=this.agents[active[i]];a.serviceRemaining-=dt*this.config.service*s.service;if(a.serviceRemaining<=0){active.splice(i,1);this.complete(a,s);}}
+  while(q.length&&active.length<(s.capacity||1)){const a=this.agents[q.shift()];a.serviceStarted=this.time;this.waits.push(this.time-a.queuedAt);a.phase=s.seats?'seated':'using';let slot=0;while(active.some(id=>this.agents[id].slot===slot))slot++;a.slot=slot;a.serviceRemaining=v.duration;active.push(a.id);const p=this.activityPoint(s,slot);a.x=p.x;a.z=p.z;}
+ }
  for(const a of this.agents){if(a.done||this.time<a.spawn)continue;this.visits[cell(a.x,a.z)]++;
+ if(a.phase==='using'||a.phase==='seated')continue;
  if(a.phase==='queued'){const s=this.config.stalls[a.target],idx=this.queues[s.id].indexOf(a.id),p=this.servicePoint(s);a.x=Math.min(W-2, p.x+idx*.62);a.z=p.z;continue;}
  if(a.phase==='unloading'){a.wait-=dt;if(a.wait<=0){this.deliveries.push(this.time-a.taskStart);a.goals.shift();a.taskStart=this.time;a.target=null;a.nextPlan=0;a.phase='exploring';if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;}}continue;}
  if(this.time>=a.nextPlan){this.scan(a);this.choose(a);a.nextPlan=this.time+4;a.replans++;}
- if(a.target!==null&&euclidean(a,this.servicePoint(this.config.stalls[a.target]))<1.1){if(a.type==='supplier'){a.phase='unloading';a.wait=8;}else{a.phase='queued';a.queuedAt=this.time;a.serviceRemaining=24;this.queues[a.target].push(a.id);}a.path=[];continue;}
+ if(a.target!==null&&euclidean(a,this.servicePoint(this.config.stalls[a.target]))<1.1){if(a.type==='supplier'){a.phase='unloading';a.wait=8;}else{a.phase='queued';a.queuedAt=this.time;a.serviceRemaining=VENDORS[a.target].duration;this.queues[a.target].push(a.id);}a.path=[];continue;}
  if(a.path.length){const p=point(a.path[0]),d=euclidean(a,p);let density=0;for(const b of this.agents)if(b!==a&&!b.done&&this.time>=b.spawn&&euclidean(a,b)<1.3)density++;
  const laneBonus=a.type==='supplier'&&a.z>=6&&a.z<=7?1.2:1;
  const speed=(a.type==='supplier'?.8:1.15)*laneBonus/(1+density*.28);this.walking++;if(density>2)this.blocked++;
  // Local occupancy avoidance, then a short yielding delay before progressing.
  const step=Math.min(d,speed*dt),nx=a.x+(p.x-a.x)/(d||1)*step,nz=a.z+(p.z-a.z)/(d||1)*step;
- const occupied=this.agents.some(b=>b!==a&&!b.done&&b.phase!=='queued'&&this.time>=b.spawn&&Math.hypot(nx-b.x,nz-b.z)<(a.type==='supplier'?.48:.32)&&b.id<a.id);
+ const occupied=this.agents.some(b=>b!==a&&!b.done&&!['queued','using','seated'].includes(b.phase)&&this.time>=b.spawn&&Math.hypot(nx-b.x,nz-b.z)<(a.type==='supplier'?.48:.32)&&b.id<a.id);
  if(occupied&&a.delay<2){a.delay+=dt;continue;}a.delay=0;a.x=nx;a.z=nz;if(d<=step+.01)a.path.shift();
  }else a.nextPlan=0;
  }
  }
- metrics(){const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length/60:null;return {shopping:this.finished/this.config.crowd,waiting:avg(this.waits),delivery:this.deliveries.length/this.config.stalls.length,deliveryTime:avg(this.deliveries),finished:this.finished,visitors:this.config.crowd,deliveries:this.deliveries.length,congestion:this.walking?this.blocked/this.walking:0,time:this.time,queue:this.queues.reduce((s,q)=>s+q.length,0)};}
+ metrics(){const categories={};for(const group of ACTIVITY_GROUPS){const rows=this.records.filter(r=>r.group===group),assigned=this.agents.filter(a=>a.type==='visitor').reduce((n,a)=>n+a.initialGoals.filter(c=>VENDORS.some(v=>v.category===c&&v.group===group)).length,0);categories[group]={assigned,completed:rows.length,completion:assigned?rows.length/assigned:0,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null,time:rows.length?rows.reduce((n,r)=>n+r.elapsed,0)/rows.length/60:null};}
+ const stalls=this.config.stalls.map(s=>{const rows=this.records.filter(r=>r.stall===s.id);return {completed:rows.length,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null};});const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length/60:null;return {categories,stalls,shopping:this.finished/this.config.crowd,waiting:avg(this.waits),delivery:this.deliveries.length/this.config.stalls.length,deliveryTime:avg(this.deliveries),finished:this.finished,visitors:this.config.crowd,deliveries:this.deliveries.length,congestion:this.walking?this.blocked/this.walking:0,time:this.time,queue:this.queues.reduce((s,q)=>s+q.length,0)};}
 }
 export function evaluate(config,seconds=1800){const s=new Simulation(config);for(let t=0;t<seconds;t+=.5)s.step(.5);return s.metrics();}

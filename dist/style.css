@@ -12,3 +12,8 @@
 @media(max-width:650px){.world-tools{bottom:273px;right:12px;left:12px;width:auto;padding:10px 12px}.world-tools .browse-label{margin-top:8px;font-size:11px}.world-tools input{margin:10px 0}.world-tools small{display:none}.world-tools .district-buttons button{font-size:10px}.world-tools .camera-row label{font-size:11px}.world-tools .camera-row select{font-size:11px}.scene-label{top:92px;left:17px}#inspector{top:135px;max-height:calc(100vh - 580px);min-height:170px}#controls{bottom:176px}.hint{display:none}}
 
 .panel,.pulse{backdrop-filter:none;background:#1b2229f5}dialog::backdrop{backdrop-filter:none}
+
+.venue-facts{font-size:13px;line-height:1.7;color:#e6cb96;background:#131d1c;padding:10px;border-radius:6px}.table-scroll{overflow-x:auto}.layout-actions{flex-wrap:wrap}#activityButton{margin-right:auto}#inspector .inspector-stat{gap:10px;line-height:1.4}#inspector .inspector-stat strong{white-space:nowrap}
+@media(max-width:650px){.layout-actions{gap:5px}.layout-actions button{font-size:11px;padding:8px}.pulse .metric>span{font-size:9px}}
+
+#activityResults table{min-width:600px}#activityResults td{white-space:nowrap}

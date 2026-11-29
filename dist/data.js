@@ -24,11 +24,32 @@ export const VENDORS=Array.from({length:36},(_,id)=>({...VENDOR_SAMPLE[id%12],id
 // Two designed food stands extend the sourced sample; they are not verified businesses.
 Object.assign(VENDORS[12],{name:'Stinky tofu',original:'現炸臭豆腐',category:'savory',sign:'TOFU',kind:'tofu',source:null});
 Object.assign(VENDORS[13],{name:'Bubble tea',original:'手搖珍珠奶茶',category:'drink',sign:'TEA',kind:'tea',source:null});
+
+export const ACTIVITY_GROUPS=['food','play','shopping','services'];
+const extras=[
+ ['Basketball toss','投籃高手','play','basketball',5.8,3.4,2,60,'HOOPS'],
+ ['Balloon shooting','射氣球','play','balloons',5.4,3.2,2,75,'BALLOONS'],
+ ['Goldfish scooping','撈金魚','play','goldfish',4.8,3.2,3,90,'GOLDFISH'],
+ ['Bird fortune','鳥卦','services','bird',2.8,2.5,1,120,'FORTUNE'],
+ ['Clothing stall','流行服飾','shopping','clothes',5.8,3.2,3,80,'CLOTHES'],
+ ['Pinball arcade','彈珠台','play','pinball',4.8,3.2,3,90,'PINBALL'],
+ ['Ear piercing','耳洞工作室','services','piercing',3.2,2.8,1,150,'PIERCING']
+];
+for(const v of VENDORS)Object.assign(v,{w:3.4,d:3,capacity:1,duration:24,seats:0,group:'food'});
+for(let i=0;i<7;i++)for(const offset of [14,26]){const [name,original,group,kind,w,d,capacity,duration,sign]=extras[i];Object.assign(VENDORS[offset+i],{name:name+(offset===26?' · 2':''),original,group,category:group,kind,w,d,capacity,duration,sign,source:null});}
+for(const id of [1,12,25])Object.assign(VENDORS[id],{w:6.8,d:3.3,seats:4,capacity:4,duration:120});
+for(const id of [3,5,13,21])Object.assign(VENDORS[id],{w:2.8,d:2.6});
+// Six active fixed shops sit outside the 12 m road boundary, along its north edge.
+for(let i=0;i<6;i++){const kind=['clothes','tea','piercing'][i%3],group=kind==='tea'?'food':kind==='clothes'?'shopping':'services';VENDORS.push({id:36+i,name:['Clothing shop','Tea shop','Piercing studio'][i%3]+' · '+(Math.floor(i/3)+1),original:['服飾店','茶行','耳洞工作室'][i%3],category:kind==='tea'?'drink':group,group,kind,shop:true,building:1+i*5,source:null,color:['#547363','#ac4b37','#a58b57'][i%3],w:5.4,d:1.4,capacity:kind==='piercing'?1:3,duration:kind==='piercing'?150:60,seats:0,sign:['CLOTHES','TEA','STUDIO'][i%3]});}
 export const clone = x=>JSON.parse(JSON.stringify(x));
-export function defaultConfig(){return {crowd:180,width:3,service:1,seed:42,stalls:VENDORS.map((v,i)=>({id:i,x:5+Math.floor(i/2)*9.4,z:i%2?7.5:1.5,service:1,aroma:7}))};}
-export function layoutWidth(c,w){c.width=w; for(const s of c.stalls)s.z=s.z<6?6-w/2-3:6+w/2; return c;}
+export const footprint=s=>({w:s.w??VENDORS[s.id].w,d:s.d??VENDORS[s.id].d});
+export function defaultConfig(){const c={crowd:180,width:3,service:1,seed:42,stalls:VENDORS.map((v,i)=>({id:i,x:v.shop?3+v.building*6-v.w/2:5+Math.floor(i/2)*9.4,z:v.shop?-v.d:i%2?7.5:1.5,w:v.w,d:v.d,seats:v.seats,capacity:v.capacity,service:1,aroma:v.group==='food'?7:0,fixed:!!v.shop}))};return layoutWidth(c,3);}
+export function layoutWidth(c,w){c.width=w;for(const s of c.stalls)if(!s.fixed)s.z=s.z<6?6-w/2-footprint(s).d:6+w/2;return c;}
 export function validateLayout(c){
- for(const s of c.stalls){if(s.x<2||s.x+3.4>STREET_LENGTH-2||s.z<0||s.z+3>12)return false;
- for(const b of c.stalls)if(b.id!==s.id&&s.x<b.x+3.7&&s.x+3.7>b.x&&s.z<b.z+3.3&&s.z+3.3>b.z)return false;}
- return c.stalls.every(s=>s.z+3<=6-c.width/2+.01||s.z>=6+c.width/2-.01);
+ for(const s of c.stalls){const {w,d}=footprint(s);if(!Number.isFinite(w)||!Number.isFinite(d)||w<=0||d<=0)return false;
+ if(s.fixed){const v=VENDORS[s.id];if(!v.shop||s.x!==3+v.building*6-v.w/2||s.z!==-v.d||w!==v.w||d!==v.d)return false;continue;}
+ if(s.x<2||s.x+w>STREET_LENGTH-2||s.z<0||s.z+d>12)return false;
+ if(!(s.z+d<=6-c.width/2+.01||s.z>=6+c.width/2-.01))return false;
+ for(const b of c.stalls){if(b.id===s.id||b.fixed)continue;const t=footprint(b);if(s.x<b.x+t.w+.25&&s.x+w+.25>b.x&&s.z<b.z+t.d+.25&&s.z+d+.25>b.z)return false;}}
+ return true;
 }

@@ -25,6 +25,8 @@ Saved layouts remain in this browser's local storage. Export for a portable copy
 A geometric night-market miniature inspired by the user's Tokyo 42 / Cloudpunk references, with original code-generated geometry and signs. Dark navy structures, saturated stall awnings, colored light pools, lantern gates and a restrained dark control interface. The 180 m segment is designed; 12 m width has historical provenance. No claim of photogrammetric reconstruction.
 
 ## First-version limitations
-Soft personal-space/yielding, coarse one-metre grid and simplified queues. Stalls are individually movable within two street bands; the road perimeter is fixed. No calibrated pedestrian physics or real-time crowd feeds. Exact heights are artistic. Final reviewed slide deck and videos are separate submission preparation; recording tools and a project guide are provided.
+Soft personal-space/yielding, coarse one-metre grid and simplified queues. Street stalls are individually movable within two bands, while six storefront destinations remain fixed; the road perimeter is fixed. No calibrated pedestrian physics or real-time crowd feeds. Exact heights are artistic. Final reviewed slide deck and videos are separate submission preparation; recording tools and a project guide are provided.
 
 Detailed-stall edition: 14 food-specific visual recipes in `dist/stalls.js`, including two explicitly designed (not sourced business) tofu/tea stands. Shared materials are batched per stall; steam animates separately. Models are stylized, not surveyed vendor equipment.
+
+Mixed-use edition: seven non-food types, variable obstacle footprints, finite activity slots and dine-in seating, 42 total destinations, and category-level performance. Browser saves use v4; older saves remain untouched under their earlier key. See the semantic model for simplified transitions and assumed durations.

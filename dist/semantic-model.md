@@ -1,7 +1,7 @@
 # AFTER DARK — Semantic model
 
 ## Spatial idea
-A compact, editable market lets a designer observe how stall placement, walking space and service capacity change food exploration and deliveries. The visual language is an illuminated geometric miniature; the behavioral model is deliberately simple and reproducible.
+A compact, editable market lets a designer observe how stall placement, walking space and service capacity change eating, play, shopping, services and deliveries. The visual language is an illuminated geometric miniature; the behavioral model is deliberately simple and reproducible.
 
 ## Environment and scale
 - Physical street model: 180 × 12 m; rectangular modeled area 2,160 m².
@@ -9,18 +9,18 @@ A compact, editable market lets a designer observe how stall placement, walking 
 - The 12 m width references the Songshan official chronology's 1975 road-widening record, NOT present-day pedestrian clear width.
 - The reported approximately 600 m market length provides context only.
 - Grid resolution: 1 m. Timestep: 0.5 simulated seconds.
-- 36 stalls, each represented by a 3.4 × 3 m obstacle footprint. Stall dimensions are assumptions.
+- 36 movable stalls use variable rectangular obstacle footprints (2.8–6.8 m wide, 2.5–3.4 m deep), plus 6 fixed storefront destinations outside the road boundary. Sizes are design assumptions. Dining areas are included in stall footprints.
 - Dynamic: agent positions, queues and local crowd density change over time.
 - Seeded stochastic initial preferences; deterministic evolution for a fixed seed and configuration.
 - Multi-agent and partially observable. Visitors and suppliers have no initial global route map.
 
 ## Entities and relations
-World contains nine 20 m coordinate districts within three navigable 60 m neighborhoods, stall occupants and moving agents. A stall sells one category. A visitor requests two different categories. A supplier is assigned 12 stall deliveries. Agents observe cells, discover stalls, create remembered landmarks, plan on their observed map, and consume spatial capacity.
+World contains nine 20 m coordinate districts within three navigable 60 m neighborhoods, stall occupants and moving agents. A stall sells one category. A visitor requests two different categories. A supplier is assigned 14 destination deliveries. Agents observe cells, discover stalls, create remembered landmarks, plan on their observed map, and consume spatial capacity.
 
 ## Two location frames
 1. World frame: (x,z), metres from the west/south study boundary.
 2. District frame: district index floor(x/20), local coordinate (x mod 20,z).
-A stall or agent occupies a position in both frames. The inspector exposes both. Display coordinates in the Three.js scene use the same metric scale with a translation of (-30,-6).
+A stall or agent occupies a position in both frames. The inspector exposes both. Display coordinates in the Three.js scene use the same metric scale with a translation of (-90,-6).
 
 ## Two distance metrics
 - Euclidean metric: sqrt((x1-x2)^2+(z1-z2)^2).
@@ -29,18 +29,18 @@ Agent paths use only observed cells. The graph changes when the designer edits s
 
 ## Agents
 ### Visitors
-- Goals: complete two food-category purchases, then leave.
+- Goals: complete two distinct category goals (savory, sweet, drink, play, shopping or services), then leave.
 - Knowledge: initially empty; 6 m line-of-sight scan with stall occlusion.
 - Aroma: within the local aroma radius, unknown stalls bias exploration toward promising visible frontiers; aroma does not reveal the whole map.
 - Memory: discovered stall IDs and named district/stall landmarks persist within a run.
 - Plan: choose a known needed stall by straight-line distance plus queue penalty; find an observed-cell path; otherwise explore a frontier. Replan every four simulated seconds or when a route ends.
-- Action: walk, locally yield, join a queue, receive service, update remaining goals.
-- Performance: completed visitors / full assigned visitor cohort. Average order wait is queue-entry-to-service-completion time, including service, over completed purchases.
+- Action: walk, locally yield, queue, occupy an activity slot or dining seat, complete a timed visit, update remaining goals.
+- Performance: completed visitors / full assigned visitor cohort. Overall queue wait measures entry-to-admission, excluding activity time, over admitted visits. Activity results separately report goal completion, average queue wait and goal-assignment-to-finish duration over completed visits for food, play, shopping and services.
 ### Suppliers
-- Goals: complete 12 assigned deliveries per supplier, 36 total tasks across three suppliers.
+- Goals: complete 14 assigned deliveries per supplier, 42 total tasks across three suppliers.
 - Same limited map and landmark memory as visitors.
 - Action: explore, route, unload for eight seconds, move to next task.
-- Performance: completed deliveries / 36 assigned tasks; average completed delivery time from task assignment to completed unloading.
+- Performance: completed deliveries / 42 assigned tasks; average completed delivery time from task assignment to completed unloading.
 
 ## Obstacles, hindrances, affordances
 - Stalls are impassable grid obstacles. Fixed street boundaries limit placement.
@@ -71,7 +71,13 @@ https://www.travel.taipei/en/attraction/details/1691/
 Sources checked 2026-11-29. No live crowd or queue data is claimed.
 
 ## Assumptions and limits
-Service time (24 s base), speed, sensing range, aroma radius, preferences, footprints and crowd response are hypotheses. Fruit is grouped with refreshing food/drink goals for this small model. Building heights and lighting are artistic. The real-data secondary requirement is targeted; exact real-place 3D+time reconstruction is not claimed. A 1 m grid produces discretization effects, so small geometry changes may not change routes. This is an educational design experiment, not a prediction of real market safety or revenue.
+Visit durations (24–150 s at 1×), speed, sensing range, aroma radius, preferences, footprints and crowd response are hypotheses. Fruit is grouped with refreshing food/drink goals for this small model. Building heights and lighting are artistic. The real-data secondary requirement is targeted; exact real-place 3D+time reconstruction is not claimed. A 1 m grid produces discretization effects, so small geometry changes may not change routes. This is an educational design experiment, not a prediction of real market safety or revenue.
 
-## Expanded street edition
-36 modeled stands draw on the 12 documented vendor/product samples, with two scenario stands replaced by designed stinky-tofu and bubble-tea vendors (IDs 12 and 13). These two additions have no verified business identity. Repetitions are scenario instances, not assertions of extra real branches. Three named 60 m neighborhoods support camera navigation; nine 20 m coordinate districts support local positioning. Visitors enter at six distributed access points (assumed); queues receive live badges and ground markers. Camera position and zoom do not change model performance. The temple, lanterns, water tanks, tiled facades and furnishings are stylized, not surveyed heritage geometry.
+## Mixed-use street edition
+The 12 documented food samples remain in the first 12 stalls. Other instances include designed tofu/tea stands and seven additional types: basketball, balloon shooting, goldfish scooping, bird fortune, clothing, pinball and ear piercing. Six fixed shops are active destinations; the other open ground-floor shops are visual scenery. All added venue identities, capacity, durations, dimensions and positions are design assumptions, not verified Raohe businesses.
+
+Three food stands have four modeled dining seats each, included in a 6.8 × 3.3 m footprint. A dine-in visit occupies a seat for the whole 120 s visit; ordering and eating are not separate stages. Games use two or three simultaneous slots; bird fortune and piercing use one. Completed activities return the visitor to the walkable service face. Transitions into and out of activity slots are simplified; agents do not pathfind within furniture layouts. Fixed-shop interaction occurs at the street threshold, not a simulated interior floor plan. Games measure session completion, not winning probability, dexterity or medical outcomes.
+
+Each experience's completion denominator includes all assigned goals, including unfinished goals. The category denominators sum to twice the visitor cohort. Each stall inspector reports live queue and occupancy plus its completed visits and mean wait from the 30-minute evaluation. Camera and outfit variation do not change performance.
+
+Existing v2 browser saves are retained under their original storage key; mixed-use layouts use a new v4 key because footprints and goal semantics changed. Exported experiments in this version use the updated model.

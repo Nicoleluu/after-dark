@@ -12,267 +12,719 @@
           "id": 0,
           "x": 5,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 1,
           "x": 5,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 2,
           "x": 14.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 3,
           "x": 14.4,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 4,
           "x": 23.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 5,
           "x": 23.8,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 6,
           "x": 33.2,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 7,
           "x": 33.2,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 8,
           "x": 42.6,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 9,
           "x": 42.6,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 10,
           "x": 52,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 11,
           "x": 52,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 12,
           "x": 61.400000000000006,
-          "z": 1.5,
+          "z": 1.2000000000000002,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 13,
           "x": 61.400000000000006,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 14,
           "x": 70.8,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 15,
           "x": 70.8,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 16,
           "x": 80.2,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 17,
           "x": 80.2,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 18,
           "x": 89.60000000000001,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 19,
           "x": 89.60000000000001,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 20,
           "x": 99,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 21,
           "x": 99,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 22,
           "x": 108.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 23,
           "x": 108.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 24,
           "x": 117.80000000000001,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 25,
           "x": 117.80000000000001,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 26,
           "x": 127.2,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 27,
           "x": 127.2,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 28,
           "x": 136.6,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 29,
           "x": 136.6,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 30,
           "x": 146,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 31,
           "x": 146,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 32,
           "x": 155.4,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 33,
           "x": 155.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 34,
           "x": 164.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 35,
           "x": 164.8,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 36,
+          "x": 6.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 37,
+          "x": 36.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 38,
+          "x": 66.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 39,
+          "x": 96.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 40,
+          "x": 126.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 41,
+          "x": 156.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
         }
       ]
     },
     "metrics": {
-      "shopping": 1,
-      "waiting": 2.387453703703704,
-      "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6066666666666667,
-      "finished": 180,
+      "categories": {
+        "food": {
+          "assigned": 191,
+          "completed": 191,
+          "completion": 1,
+          "waiting": 1.1489528795811519,
+          "time": 2.109214659685864
+        },
+        "play": {
+          "assigned": 57,
+          "completed": 47,
+          "completion": 0.8245614035087719,
+          "waiting": 0.6609929078014184,
+          "time": 2.557641843971631
+        },
+        "shopping": {
+          "assigned": 55,
+          "completed": 50,
+          "completion": 0.9090909090909091,
+          "waiting": 0.8674999999999999,
+          "time": 2.5875833333333333
+        },
+        "services": {
+          "assigned": 57,
+          "completed": 41,
+          "completion": 0.7192982456140351,
+          "waiting": 8.86808943089431,
+          "time": 11.596768292682926
+        }
+      },
+      "stalls": [
+        {
+          "completed": 6,
+          "waiting": 0.601388888888889
+        },
+        {
+          "completed": 6,
+          "waiting": 0.4236111111111111
+        },
+        {
+          "completed": 14,
+          "waiting": 0.8261904761904761
+        },
+        {
+          "completed": 8,
+          "waiting": 0.471875
+        },
+        {
+          "completed": 5,
+          "waiting": 0.5433333333333333
+        },
+        {
+          "completed": 12,
+          "waiting": 1.2326388888888888
+        },
+        {
+          "completed": 9,
+          "waiting": 0.799074074074074
+        },
+        {
+          "completed": 8,
+          "waiting": 0.8177083333333334
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 0.18796296296296297
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 16,
+          "waiting": 1.2317708333333333
+        },
+        {
+          "completed": 22,
+          "waiting": 1.3503787878787878
+        },
+        {
+          "completed": 10,
+          "waiting": 0.4266666666666667
+        },
+        {
+          "completed": 8,
+          "waiting": 0.8552083333333333
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 14,
+          "waiting": 12.540476190476191
+        },
+        {
+          "completed": 17,
+          "waiting": 0.6235294117647059
+        },
+        {
+          "completed": 11,
+          "waiting": 1.5075757575757576
+        },
+        {
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 8,
+          "waiting": 0.3177083333333333
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 0.3233333333333333
+        },
+        {
+          "completed": 5,
+          "waiting": 0.35333333333333333
+        },
+        {
+          "completed": 3,
+          "waiting": 0.11944444444444445
+        },
+        {
+          "completed": 9,
+          "waiting": 0.24444444444444444
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 7.427777777777778
+        },
+        {
+          "completed": 19,
+          "waiting": 1.0539473684210525
+        },
+        {
+          "completed": 6,
+          "waiting": 0.1361111111111111
+        },
+        {
+          "completed": 10,
+          "waiting": 10.332500000000001
+        },
+        {
+          "completed": 25,
+          "waiting": 2.420666666666667
+        },
+        {
+          "completed": 23,
+          "waiting": 1.595289855072464
+        },
+        {
+          "completed": 10,
+          "waiting": 1.2474999999999998
+        },
+        {
+          "completed": 14,
+          "waiting": 0.9107142857142858
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 3.17
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 2,
+          "waiting": 0.9958333333333333
+        }
+      ],
+      "shopping": 0.85,
+      "waiting": 2.073308080808081,
+      "delivery": 0.40476190476190477,
+      "deliveryTime": 0.8911764705882352,
+      "finished": 153,
       "visitors": 180,
-      "deliveries": 15,
-      "congestion": 0.19227016885553472,
+      "deliveries": 17,
+      "congestion": 0.1558470431302801,
       "time": 1800,
-      "queue": 0
+      "queue": 7
     }
   },
   {
@@ -288,267 +740,719 @@
           "id": 0,
           "x": 5,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 1,
           "x": 5,
           "z": 8.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 2,
           "x": 14.4,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 3,
           "x": 14.4,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 4,
           "x": 23.8,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 5,
           "x": 23.8,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 6,
           "x": 33.2,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 7,
           "x": 33.2,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 8,
           "x": 42.6,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 9,
           "x": 42.6,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 10,
           "x": 52,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 11,
           "x": 52,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 12,
           "x": 61.400000000000006,
-          "z": 0.5,
+          "z": 0.20000000000000018,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 13,
           "x": 61.400000000000006,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 14,
           "x": 70.8,
-          "z": 0.5,
+          "z": 0.10000000000000009,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 15,
           "x": 70.8,
           "z": 8.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 16,
           "x": 80.2,
-          "z": 0.5,
+          "z": 0.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 17,
           "x": 80.2,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 18,
           "x": 89.60000000000001,
-          "z": 0.5,
+          "z": 0.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 19,
           "x": 89.60000000000001,
           "z": 8.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 20,
           "x": 99,
-          "z": 0.5,
+          "z": 0.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 21,
           "x": 99,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 22,
           "x": 108.4,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 23,
           "x": 108.4,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 24,
           "x": 117.80000000000001,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 25,
           "x": 117.80000000000001,
           "z": 8.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 26,
           "x": 127.2,
-          "z": 0.5,
+          "z": 0.10000000000000009,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 27,
           "x": 127.2,
           "z": 8.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 28,
           "x": 136.6,
-          "z": 0.5,
+          "z": 0.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 29,
           "x": 136.6,
           "z": 8.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 30,
           "x": 146,
-          "z": 0.5,
+          "z": 0.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 31,
           "x": 146,
           "z": 8.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 32,
           "x": 155.4,
-          "z": 0.5,
+          "z": 0.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 33,
           "x": 155.4,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 34,
           "x": 164.8,
           "z": 0.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 35,
           "x": 164.8,
           "z": 8.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 36,
+          "x": 6.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 37,
+          "x": 36.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 38,
+          "x": 66.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 39,
+          "x": 96.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 40,
+          "x": 126.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 41,
+          "x": 156.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
         }
       ]
     },
     "metrics": {
-      "shopping": 1,
-      "waiting": 2.391574074074074,
-      "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6205555555555555,
-      "finished": 180,
+      "categories": {
+        "food": {
+          "assigned": 191,
+          "completed": 190,
+          "completion": 0.9947643979057592,
+          "waiting": 1.12109649122807,
+          "time": 2.0824780701754384
+        },
+        "play": {
+          "assigned": 57,
+          "completed": 47,
+          "completion": 0.8245614035087719,
+          "waiting": 0.7370567375886524,
+          "time": 2.422056737588653
+        },
+        "shopping": {
+          "assigned": 55,
+          "completed": 54,
+          "completion": 0.9818181818181818,
+          "waiting": 0.9967592592592592,
+          "time": 2.7185493827160494
+        },
+        "services": {
+          "assigned": 57,
+          "completed": 40,
+          "completion": 0.7017543859649122,
+          "waiting": 9.289166666666667,
+          "time": 11.980020833333333
+        }
+      },
+      "stalls": [
+        {
+          "completed": 6,
+          "waiting": 0.601388888888889
+        },
+        {
+          "completed": 6,
+          "waiting": 0.43194444444444446
+        },
+        {
+          "completed": 12,
+          "waiting": 0.58125
+        },
+        {
+          "completed": 7,
+          "waiting": 0.41904761904761906
+        },
+        {
+          "completed": 8,
+          "waiting": 0.6583333333333333
+        },
+        {
+          "completed": 13,
+          "waiting": 1.3551282051282052
+        },
+        {
+          "completed": 9,
+          "waiting": 0.737037037037037
+        },
+        {
+          "completed": 7,
+          "waiting": 0.6845238095238095
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 0.23333333333333334
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 15,
+          "waiting": 1.3027777777777778
+        },
+        {
+          "completed": 22,
+          "waiting": 1.3768939393939392
+        },
+        {
+          "completed": 12,
+          "waiting": 0.5513888888888889
+        },
+        {
+          "completed": 11,
+          "waiting": 0.9954545454545455
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 14,
+          "waiting": 12.64047619047619
+        },
+        {
+          "completed": 18,
+          "waiting": 0.951851851851852
+        },
+        {
+          "completed": 11,
+          "waiting": 1.5121212121212122
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 8,
+          "waiting": 0.12916666666666668
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 4,
+          "waiting": 0.17708333333333334
+        },
+        {
+          "completed": 6,
+          "waiting": 0.6069444444444444
+        },
+        {
+          "completed": 3,
+          "waiting": 0.11944444444444445
+        },
+        {
+          "completed": 4,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 7.426851851851851
+        },
+        {
+          "completed": 18,
+          "waiting": 1.0708333333333333
+        },
+        {
+          "completed": 6,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 10,
+          "waiting": 10.488333333333333
+        },
+        {
+          "completed": 25,
+          "waiting": 2.2123333333333335
+        },
+        {
+          "completed": 23,
+          "waiting": 1.625
+        },
+        {
+          "completed": 10,
+          "waiting": 1.2591666666666665
+        },
+        {
+          "completed": 18,
+          "waiting": 0.9675925925925927
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 4.161666666666666
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 2,
+          "waiting": 1.0333333333333334
+        }
+      ],
+      "shopping": 0.8666666666666667,
+      "waiting": 2.109387550200803,
+      "delivery": 0.40476190476190477,
+      "deliveryTime": 0.9318627450980392,
+      "finished": 156,
       "visitors": 180,
-      "deliveries": 15,
-      "congestion": 0.12550842533410808,
+      "deliveries": 17,
+      "congestion": 0.08911399838508405,
       "time": 1800,
-      "queue": 0
+      "queue": 8
     }
   },
   {
@@ -564,267 +1468,719 @@
           "id": 0,
           "x": 5,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 1,
           "x": 5,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 2,
           "x": 14.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 3,
           "x": 14.4,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 4,
           "x": 23.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 5,
           "x": 23.8,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 6,
           "x": 33.2,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 7,
           "x": 33.2,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 8,
           "x": 42.6,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 9,
           "x": 42.6,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 10,
           "x": 52,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 11,
           "x": 52,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 12,
           "x": 61.400000000000006,
-          "z": 1.5,
+          "z": 1.2000000000000002,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 13,
           "x": 61.400000000000006,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 14,
           "x": 70.8,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 15,
           "x": 70.8,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 16,
           "x": 80.2,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 17,
           "x": 80.2,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 18,
           "x": 89.60000000000001,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 19,
           "x": 89.60000000000001,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 20,
           "x": 99,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 21,
           "x": 99,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 22,
           "x": 108.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 23,
           "x": 108.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 24,
           "x": 117.80000000000001,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 25,
           "x": 117.80000000000001,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 26,
           "x": 127.2,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 27,
           "x": 127.2,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 28,
           "x": 136.6,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 29,
           "x": 136.6,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 30,
           "x": 146,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 31,
           "x": 146,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 32,
           "x": 155.4,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 33,
           "x": 155.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 34,
           "x": 164.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 35,
           "x": 164.8,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 36,
+          "x": 6.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 37,
+          "x": 36.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 38,
+          "x": 66.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 39,
+          "x": 96.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 40,
+          "x": 126.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 41,
+          "x": 156.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
         }
       ]
     },
     "metrics": {
-      "shopping": 0.8444444444444444,
-      "waiting": 9.444917168674698,
-      "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6294444444444445,
-      "finished": 304,
+      "categories": {
+        "food": {
+          "assigned": 364,
+          "completed": 327,
+          "completion": 0.8983516483516484,
+          "waiting": 6.208868501529052,
+          "time": 7.852250254842
+        },
+        "play": {
+          "assigned": 120,
+          "completed": 99,
+          "completion": 0.825,
+          "waiting": 3.698400673400674,
+          "time": 6.852617845117845
+        },
+        "shopping": {
+          "assigned": 112,
+          "completed": 93,
+          "completion": 0.8303571428571429,
+          "waiting": 7.6278673835125455,
+          "time": 10.639767025089606
+        },
+        "services": {
+          "assigned": 124,
+          "completed": 31,
+          "completion": 0.25,
+          "waiting": 8.724731182795699,
+          "time": 13.88465053763441
+        }
+      },
+      "stalls": [
+        {
+          "completed": 11,
+          "waiting": 3.0098484848484848
+        },
+        {
+          "completed": 10,
+          "waiting": 2.6933333333333334
+        },
+        {
+          "completed": 23,
+          "waiting": 5.751449275362319
+        },
+        {
+          "completed": 20,
+          "waiting": 4.100833333333333
+        },
+        {
+          "completed": 10,
+          "waiting": 3.0633333333333335
+        },
+        {
+          "completed": 21,
+          "waiting": 5.895238095238096
+        },
+        {
+          "completed": 20,
+          "waiting": 5.45625
+        },
+        {
+          "completed": 11,
+          "waiting": 3.178030303030303
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 17,
+          "waiting": 0.5784313725490196
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 28,
+          "waiting": 10.283035714285715
+        },
+        {
+          "completed": 35,
+          "waiting": 7.266904761904763
+        },
+        {
+          "completed": 23,
+          "waiting": 4.8847826086956525
+        },
+        {
+          "completed": 19,
+          "waiting": 6.123684210526316
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 7,
+          "waiting": 11.776190476190475
+        },
+        {
+          "completed": 33,
+          "waiting": 10.69949494949495
+        },
+        {
+          "completed": 15,
+          "waiting": 4.525555555555556
+        },
+        {
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 12,
+          "waiting": 0.65
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 2.1675925925925923
+        },
+        {
+          "completed": 11,
+          "waiting": 3.0568181818181817
+        },
+        {
+          "completed": 11,
+          "waiting": 2.1151515151515152
+        },
+        {
+          "completed": 12,
+          "waiting": 1.9145833333333333
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 7,
+          "waiting": 11.566666666666666
+        },
+        {
+          "completed": 31,
+          "waiting": 6.381720430107526
+        },
+        {
+          "completed": 19,
+          "waiting": 1.2271929824561405
+        },
+        {
+          "completed": 5,
+          "waiting": 9.665
+        },
+        {
+          "completed": 36,
+          "waiting": 10.36111111111111
+        },
+        {
+          "completed": 36,
+          "waiting": 10.775462962962964
+        },
+        {
+          "completed": 17,
+          "waiting": 4.911274509803921
+        },
+        {
+          "completed": 29,
+          "waiting": 5.464655172413793
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 8.181666666666667
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 3.5633333333333335
+        }
+      ],
+      "shopping": 0.6361111111111111,
+      "waiting": 6.403900709219858,
+      "delivery": 0.2857142857142857,
+      "deliveryTime": 0.6965277777777777,
+      "finished": 229,
       "visitors": 360,
-      "deliveries": 15,
-      "congestion": 0.4780317954826591,
+      "deliveries": 12,
+      "congestion": 0.36214749242333444,
       "time": 1800,
-      "queue": 56
+      "queue": 78
     }
   },
   {
@@ -840,265 +2196,717 @@
           "id": 0,
           "x": 5,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 1,
           "x": 5,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 2,
           "x": 14.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 3,
           "x": 14.4,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 4,
           "x": 23.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 5,
           "x": 23.8,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 6,
           "x": 33.2,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 7,
           "x": 33.2,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 8,
           "x": 42.6,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 9,
           "x": 42.6,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 10,
           "x": 52,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 11,
           "x": 52,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 12,
           "x": 61.400000000000006,
-          "z": 1.5,
+          "z": 1.2000000000000002,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 13,
           "x": 61.400000000000006,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 14,
           "x": 70.8,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 15,
           "x": 70.8,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 16,
           "x": 80.2,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 17,
           "x": 80.2,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 18,
           "x": 89.60000000000001,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 19,
           "x": 89.60000000000001,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 20,
           "x": 99,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 21,
           "x": 99,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.6,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 22,
           "x": 108.4,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 23,
           "x": 108.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 24,
           "x": 117.80000000000001,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 25,
           "x": 117.80000000000001,
           "z": 7.5,
+          "w": 6.8,
+          "d": 3.3,
+          "seats": 4,
+          "capacity": 4,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 26,
           "x": 127.2,
-          "z": 1.5,
+          "z": 1.1,
+          "w": 5.8,
+          "d": 3.4,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 27,
           "x": 127.2,
           "z": 7.5,
+          "w": 5.4,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 2,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 28,
           "x": 136.6,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 29,
           "x": 136.6,
           "z": 7.5,
+          "w": 2.8,
+          "d": 2.5,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 30,
           "x": 146,
-          "z": 1.5,
+          "z": 1.2999999999999998,
+          "w": 5.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 31,
           "x": 146,
           "z": 7.5,
+          "w": 4.8,
+          "d": 3.2,
+          "seats": 0,
+          "capacity": 3,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 32,
           "x": 155.4,
-          "z": 1.5,
+          "z": 1.7000000000000002,
+          "w": 3.2,
+          "d": 2.8,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 0,
+          "fixed": false
         },
         {
           "id": 33,
           "x": 155.4,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 34,
           "x": 164.8,
           "z": 1.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
         },
         {
           "id": 35,
           "x": 164.8,
           "z": 7.5,
+          "w": 3.4,
+          "d": 3,
+          "seats": 0,
+          "capacity": 1,
           "service": 1,
-          "aroma": 7
+          "aroma": 7,
+          "fixed": false
+        },
+        {
+          "id": 36,
+          "x": 6.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 37,
+          "x": 36.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 38,
+          "x": 66.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 39,
+          "x": 96.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
+        },
+        {
+          "id": 40,
+          "x": 126.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 3,
+          "service": 1,
+          "aroma": 7,
+          "fixed": true
+        },
+        {
+          "id": 41,
+          "x": 156.3,
+          "z": -1.4,
+          "w": 5.4,
+          "d": 1.4,
+          "seats": 0,
+          "capacity": 1,
+          "service": 1,
+          "aroma": 0,
+          "fixed": true
         }
       ]
     },
     "metrics": {
-      "shopping": 1,
-      "waiting": 1.0174074074074073,
-      "delivery": 0.4166666666666667,
-      "deliveryTime": 0.59,
-      "finished": 180,
+      "categories": {
+        "food": {
+          "assigned": 191,
+          "completed": 191,
+          "completion": 1,
+          "waiting": 0.3553228621291449,
+          "time": 0.9986387434554974
+        },
+        "play": {
+          "assigned": 57,
+          "completed": 47,
+          "completion": 0.8245614035087719,
+          "waiting": 0.21400709219858158,
+          "time": 1.4484219858156027
+        },
+        "shopping": {
+          "assigned": 55,
+          "completed": 51,
+          "completion": 0.9272727272727272,
+          "waiting": 0.4050653594771242,
+          "time": 1.5827124183006538
+        },
+        "services": {
+          "assigned": 57,
+          "completed": 49,
+          "completion": 0.8596491228070176,
+          "waiting": 6.878231292517007,
+          "time": 8.472414965986395
+        }
+      },
+      "stalls": [
+        {
+          "completed": 8,
+          "waiting": 0.284375
+        },
+        {
+          "completed": 4,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 14,
+          "waiting": 0.27261904761904765
+        },
+        {
+          "completed": 8,
+          "waiting": 0.10833333333333334
+        },
+        {
+          "completed": 5,
+          "waiting": 0.24833333333333335
+        },
+        {
+          "completed": 12,
+          "waiting": 0.45
+        },
+        {
+          "completed": 9,
+          "waiting": 0.2351851851851852
+        },
+        {
+          "completed": 8,
+          "waiting": 0.19166666666666668
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 0.06296296296296296
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 16,
+          "waiting": 0.4348958333333333
+        },
+        {
+          "completed": 22,
+          "waiting": 0.4022727272727273
+        },
+        {
+          "completed": 11,
+          "waiting": 0.0787878787878788
+        },
+        {
+          "completed": 7,
+          "waiting": 0.22023809523809523
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 24,
+          "waiting": 10.359375
+        },
+        {
+          "completed": 16,
+          "waiting": 0.09739583333333333
+        },
+        {
+          "completed": 11,
+          "waiting": 0.5492424242424242
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 0.07685185185185185
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 5,
+          "waiting": 0.08333333333333333
+        },
+        {
+          "completed": 5,
+          "waiting": 0.16
+        },
+        {
+          "completed": 6,
+          "waiting": 0.05694444444444444
+        },
+        {
+          "completed": 6,
+          "waiting": 0.11388888888888889
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 9,
+          "waiting": 3.4277777777777776
+        },
+        {
+          "completed": 21,
+          "waiting": 0.6968253968253968
+        },
+        {
+          "completed": 6,
+          "waiting": 0.09722222222222222
+        },
+        {
+          "completed": 10,
+          "waiting": 5.100833333333333
+        },
+        {
+          "completed": 24,
+          "waiting": 0.7496527777777777
+        },
+        {
+          "completed": 23,
+          "waiting": 0.46702898550724636
+        },
+        {
+          "completed": 10,
+          "waiting": 0.35666666666666663
+        },
+        {
+          "completed": 14,
+          "waiting": 0.319047619047619
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 4,
+          "waiting": 1.4166666666666667
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 0,
+          "waiting": null
+        },
+        {
+          "completed": 2,
+          "waiting": 0.44166666666666665
+        }
+      ],
+      "shopping": 0.8944444444444445,
+      "waiting": 1.2888067061143986,
+      "delivery": 0.40476190476190477,
+      "deliveryTime": 0.8813725490196078,
+      "finished": 161,
       "visitors": 180,
-      "deliveries": 15,
-      "congestion": 0.16317104565760582,
+      "deliveries": 17,
+      "congestion": 0.15938243023401327,
       "time": 1800,
       "queue": 0
     }
