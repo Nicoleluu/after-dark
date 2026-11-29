@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Baseline",
+    "description": "Default stalls, 48 visitors and standard service.",
+    "config": {
+      "crowd": 48,
+      "width": 3,
+      "service": 1,
+      "seed": 42,
+      "stalls": [
+        {
+          "id": 0,
+          "x": 5,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 1,
+          "x": 5,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 2,
+          "x": 14.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 3,
+          "x": 14.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 4,
+          "x": 23.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 5,
+          "x": 23.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 6,
+          "x": 33.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 7,
+          "x": 33.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 8,
+          "x": 42.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 9,
+          "x": 42.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 10,
+          "x": 52,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 11,
+          "x": 52,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        }
+      ]
+    },
+    "metrics": {
+      "shopping": 1,
+      "waiting": 1.9931423611111112,
+      "delivery": 1,
+      "deliveryTime": 0.6,
+      "finished": 48,
+      "visitors": 48,
+      "deliveries": 12,
+      "congestion": 0.2717925793473402,
+      "time": 1800,
+      "queue": 0
+    }
+  },
+  {
+    "name": "More walking space",
+    "description": "A 5 m central corridor changes the available approach paths.",
+    "config": {
+      "crowd": 48,
+      "width": 5,
+      "service": 1,
+      "seed": 42,
+      "stalls": [
+        {
+          "id": 0,
+          "x": 5,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 1,
+          "x": 5,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 2,
+          "x": 14.4,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 3,
+          "x": 14.4,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 4,
+          "x": 23.8,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 5,
+          "x": 23.8,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 6,
+          "x": 33.2,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 7,
+          "x": 33.2,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 8,
+          "x": 42.6,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 9,
+          "x": 42.6,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 10,
+          "x": 52,
+          "z": 0.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 11,
+          "x": 52,
+          "z": 8.5,
+          "service": 1,
+          "aroma": 7
+        }
+      ]
+    },
+    "metrics": {
+      "shopping": 1,
+      "waiting": 1.9981770833333334,
+      "delivery": 1,
+      "deliveryTime": 0.5958333333333333,
+      "finished": 48,
+      "visitors": 48,
+      "deliveries": 12,
+      "congestion": 0.12193126022913257,
+      "time": 1800,
+      "queue": 0
+    }
+  },
+  {
+    "name": "Busy, slow service",
+    "description": "108 visitors with half-speed service exposes queue pressure.",
+    "config": {
+      "crowd": 108,
+      "width": 3,
+      "service": 0.5,
+      "seed": 42,
+      "stalls": [
+        {
+          "id": 0,
+          "x": 5,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 1,
+          "x": 5,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 2,
+          "x": 14.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 3,
+          "x": 14.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 4,
+          "x": 23.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 5,
+          "x": 23.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 6,
+          "x": 33.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 7,
+          "x": 33.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 8,
+          "x": 42.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 9,
+          "x": 42.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 10,
+          "x": 52,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 11,
+          "x": 52,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        }
+      ]
+    },
+    "metrics": {
+      "shopping": 0.9814814814814815,
+      "waiting": 8.684540498442368,
+      "delivery": 1,
+      "deliveryTime": 0.6166666666666667,
+      "finished": 106,
+      "visitors": 108,
+      "deliveries": 12,
+      "congestion": 0.5071677644323905,
+      "time": 1800,
+      "queue": 2
+    }
+  },
+  {
+    "name": "Faster kitchens",
+    "description": "Same 48 visitors, double-speed service.",
+    "config": {
+      "crowd": 48,
+      "width": 3,
+      "service": 2,
+      "seed": 42,
+      "stalls": [
+        {
+          "id": 0,
+          "x": 5,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 1,
+          "x": 5,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 2,
+          "x": 14.4,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 3,
+          "x": 14.4,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 4,
+          "x": 23.8,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 5,
+          "x": 23.8,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 6,
+          "x": 33.2,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 7,
+          "x": 33.2,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 8,
+          "x": 42.6,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 9,
+          "x": 42.6,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 10,
+          "x": 52,
+          "z": 1.5,
+          "service": 1,
+          "aroma": 7
+        },
+        {
+          "id": 11,
+          "x": 52,
+          "z": 7.5,
+          "service": 1,
+          "aroma": 7
+        }
+      ]
+    },
+    "metrics": {
+      "shopping": 1,
+      "waiting": 0.8847222222222223,
+      "delivery": 1,
+      "deliveryTime": 0.6131944444444444,
+      "finished": 48,
+      "visitors": 48,
+      "deliveries": 12,
+      "congestion": 0.29037875489769266,
+      "time": 1800,
+      "queue": 0
+    }
+  }
+]

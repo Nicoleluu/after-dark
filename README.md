@@ -1,0 +1,28 @@
+# AFTER DARK
+
+English, buildless Three.js spatial-agent sandbox. Source lives in `dist/` (no compilation required).
+
+## Run
+`python3 -m http.server 4186 --directory dist`
+Open http://localhost:4186. Requires a modern WebGL browser. No API keys, backend or accounts. Fonts have local system fallbacks. Three.js is vendored with its license.
+
+## Test
+`node --test tests/*.test.mjs`
+
+## Files
+- `dist/index.html`, `style.css`: accessible controls and responsive game UI.
+- `dist/view.js`: geometry, lighting, selection and drag interaction.
+- `dist/sim.js`: seeded agent simulation, visibility, memory, paths and measured outcomes.
+- `dist/evaluator.js`: isolated evaluation worker, canceled when a new evaluation starts.
+- `dist/data.js`: source provenance, official vendor sample and configuration validation.
+- `dist/app.js`: Undo, live edits, snapshots, comparison, video recording.
+- `dist/semantic-model.md`, `requirements.md`, `guide.html`: model, audit, illustrated project guide.
+- `dist/experiments.json`: reproducible example configurations and computed results.
+
+Saved layouts remain in this browser's local storage. Export for a portable copy. New Site publication is private; change audience intentionally before an instructor-facing submission.
+
+## Visual direction
+A geometric night-market miniature inspired by the user's Tokyo 42 / Cloudpunk references, with original code-generated geometry and signs. Dark navy structures, saturated stall awnings, colored light pools, lantern gates and a restrained dark control interface. The 60 m segment is designed; 12 m width has historical provenance. No claim of photogrammetric reconstruction.
+
+## First-version limitations
+Soft personal-space/yielding, coarse one-metre grid and simplified queues. Stalls are individually movable within two street bands; the road perimeter is fixed. No calibrated pedestrian physics or real-time crowd feeds. Exact heights are artistic. Final reviewed slide deck and videos are separate submission preparation; recording tools and a project guide are provided.

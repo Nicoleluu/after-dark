@@ -1,0 +1,74 @@
+# AFTER DARK — Semantic model
+
+## Spatial idea
+A compact, editable market lets a designer observe how stall placement, walking space and service capacity change food exploration and deliveries. The visual language is an illuminated geometric miniature; the behavioral model is deliberately simple and reproducible.
+
+## Environment and scale
+- Physical street model: 60 × 12 m; rectangular modeled area 720 m².
+- The 60 m segment is a chosen representative subset, NOT a surveyed section or the entire market.
+- The 12 m width references the Songshan official chronology's 1975 road-widening record, NOT present-day pedestrian clear width.
+- The reported approximately 600 m market length provides context only.
+- Grid resolution: 1 m. Timestep: 0.5 simulated seconds.
+- 12 stalls, each represented by a 3.4 × 3 m obstacle footprint. Stall dimensions are assumptions.
+- Dynamic: agent positions, queues and local crowd density change over time.
+- Seeded stochastic initial preferences; deterministic evolution for a fixed seed and configuration.
+- Multi-agent and partially observable. Visitors and suppliers have no initial global route map.
+
+## Entities and relations
+World contains three 20 m districts, stall occupants and moving agents. A stall sells one category. A visitor requests two different categories. A supplier is assigned four stall deliveries. Agents observe cells, discover stalls, create remembered landmarks, plan on their observed map, and consume spatial capacity.
+
+## Two location frames
+1. World frame: (x,z), metres from the west/south study boundary.
+2. District frame: district index floor(x/20), local coordinate (x mod 20,z).
+A stall or agent occupies a position in both frames. The inspector exposes both. Display coordinates in the Three.js scene use the same metric scale with a translation of (-30,-6).
+
+## Two distance metrics
+- Euclidean metric: sqrt((x1-x2)^2+(z1-z2)^2).
+- Graph metric: number of 1 m edges on a shortest walkable four-neighbor path. Disconnected locations have no finite route. BFS is a shortest-path planner for uniform edge lengths.
+Agent paths use only observed cells. The graph changes when the designer edits stall placement.
+
+## Agents
+### Visitors
+- Goals: complete two food-category purchases, then leave.
+- Knowledge: initially empty; 6 m line-of-sight scan with stall occlusion.
+- Aroma: within the local aroma radius, unknown stalls bias exploration toward promising visible frontiers; aroma does not reveal the whole map.
+- Memory: discovered stall IDs and named district/stall landmarks persist within a run.
+- Plan: choose a known needed stall by straight-line distance plus queue penalty; find an observed-cell path; otherwise explore a frontier. Replan every four simulated seconds or when a route ends.
+- Action: walk, locally yield, join a queue, receive service, update remaining goals.
+- Performance: completed visitors / full assigned visitor cohort. Average order wait is queue-entry-to-service-completion time, including service, over completed purchases.
+### Suppliers
+- Goals: complete four assigned deliveries per supplier, 12 total tasks across three suppliers.
+- Same limited map and landmark memory as visitors.
+- Action: explore, route, unload for eight seconds, move to next task.
+- Performance: completed deliveries / 12 assigned tasks; average completed delivery time from task assignment to completed unloading.
+
+## Obstacles, hindrances, affordances
+- Stalls are impassable grid obstacles. Fixed street boundaries limit placement.
+- Local density within 1.3 m slows movement by factor 1/(1+0.28 × neighbors).
+- Agents use local occupancy checks and yielding. This is soft crowd avoidance, not a calibrated collision or evacuation model.
+- A central 1 m delivery band (z=6…7 m) boosts supplier movement by 20%; it is a modelled affordance, not a claim about actual Raohe operations.
+- Queues occupy visible space outside stall service faces. Queue layout is simplified and not a capacity certification.
+
+## Two simulation contexts
+- The animated street is an ongoing demonstration, warmed up for 35 s. Finished agents are replaced to keep the market alive.
+- The Market pulse evaluates one finite cohort over 30 simulated minutes. It does not recycle agents. Fixed seed 42 makes before/after comparisons reproducible.
+- Every committed edit resets knowledge and reruns the evaluation. Undo restores the previous configuration, not historical agent trajectories.
+- Speed changes playback pace only. It does not change simulated-time performance units.
+- No completion observations means “—”, not zero. Incomplete tasks stay in completion-rate denominators but are excluded from completed-task averages.
+
+## Designer workflow
+Edit a slider or stall → validate spatial bounds → rebuild the animated scene → evaluate in a background worker → show metrics. New layout permutes stall positions, preserving identities. Save layout stores configuration, image and metrics locally. Saved layouts can be restored, compared and exported. No account or server storage is required.
+
+## Real-world data used in the model
+1. Official Taipei Department of Health Raohe vendor directory: vendor identities and products determine modeled food categories and possible visitor goals. This is a sample, not an exhaustive census. English names/categories are our translations.
+https://foodtracer.health.gov.taipei/UniPages/CustPageView?fid=8cd4e2c6-ee6a-486b-b827-27dad0f85b3e&market_id=TPD1&mid=ae7e0dd6-468a-4acd-83eb-9e708c9e6073
+2. Official Songshan chronology: historical road width of 12 m in 1975 informs the width parameter.
+https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTA3MDgwN%2BWkp%2BS6i%2BiomC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzI0L3JlbGZpbGUvMC8xMDc5Ny82MTExMDE3NTEzMjcxLnBkZg%3D%3D
+3. Taiwan Tourism Administration: approximately 600 m market length provides context.
+https://www.taiwan.net.tw/m1.aspx?id=r177&sno=0001090
+4. Taipei Travel: 17:00–00:00 published operating period supplies evening context.
+https://www.travel.taipei/en/attraction/details/1691/
+Sources checked 2026-11-29. No live crowd or queue data is claimed.
+
+## Assumptions and limits
+Service time (24 s base), speed, sensing range, aroma radius, preferences, footprints and crowd response are hypotheses. Fruit is grouped with refreshing food/drink goals for this small model. Building heights and lighting are artistic. The real-data secondary requirement is targeted; exact real-place 3D+time reconstruction is not claimed. A 1 m grid produces discretization effects, so small geometry changes may not change routes. This is an educational design experiment, not a prediction of real market safety or revenue.
