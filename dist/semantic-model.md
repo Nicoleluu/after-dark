@@ -81,3 +81,6 @@ Three food stands have four modeled dining seats each, included in a 6.8 × 3.3 
 Each experience's completion denominator includes all assigned goals, including unfinished goals. The category denominators sum to twice the visitor cohort. Each stall inspector reports live queue and occupancy plus its completed visits and mean wait from the 30-minute evaluation. Camera and outfit variation do not change performance.
 
 Existing v2 browser saves are retained under their original storage key; mixed-use layouts use a new v4 key because footprints and goal semantics changed. Exported experiments in this version use the updated model.
+
+## Game attendance fix
+Visitors with a play goal have one seeded preference: basketball, balloon shooting, goldfish scooping or pinball. A different game no longer satisfies that goal. Preferences do not grant knowledge of stall positions: visitors still discover venues and route through their observed map. Game activity slots stand in front of equipment. Net-scooping and aiming poses appear only while a real admitted visit is active. The goal remains grouped under play in performance totals.

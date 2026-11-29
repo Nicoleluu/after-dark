@@ -520,29 +520,29 @@
           "assigned": 191,
           "completed": 191,
           "completion": 1,
-          "waiting": 1.1489528795811519,
-          "time": 2.109214659685864
+          "waiting": 1.1962478184991274,
+          "time": 2.145776614310646
         },
         "play": {
           "assigned": 57,
-          "completed": 47,
-          "completion": 0.8245614035087719,
-          "waiting": 0.6609929078014184,
-          "time": 2.557641843971631
+          "completed": 46,
+          "completion": 0.8070175438596491,
+          "waiting": 0.2286231884057971,
+          "time": 2.2965579710144928
         },
         "shopping": {
           "assigned": 55,
-          "completed": 50,
-          "completion": 0.9090909090909091,
-          "waiting": 0.8674999999999999,
-          "time": 2.5875833333333333
+          "completed": 49,
+          "completion": 0.8909090909090909,
+          "waiting": 0.8804421768707482,
+          "time": 2.6631972789115648
         },
         "services": {
           "assigned": 57,
-          "completed": 41,
-          "completion": 0.7192982456140351,
-          "waiting": 8.86808943089431,
-          "time": 11.596768292682926
+          "completed": 40,
+          "completion": 0.7017543859649122,
+          "waiting": 9.083958333333333,
+          "time": 11.787541666666666
         }
       },
       "stalls": [
@@ -584,7 +584,7 @@
         },
         {
           "completed": 9,
-          "waiting": 0.18796296296296297
+          "waiting": 0.2361111111111111
         },
         {
           "completed": 0,
@@ -596,43 +596,43 @@
         },
         {
           "completed": 16,
-          "waiting": 1.2317708333333333
+          "waiting": 1.3567708333333333
         },
         {
           "completed": 22,
-          "waiting": 1.3503787878787878
+          "waiting": 1.6954545454545455
+        },
+        {
+          "completed": 7,
+          "waiting": 0.04761904761904762
         },
         {
           "completed": 10,
-          "waiting": 0.4266666666666667
+          "waiting": 0.885
         },
         {
-          "completed": 8,
-          "waiting": 0.8552083333333333
+          "completed": 9,
+          "waiting": 0.12962962962962962
+        },
+        {
+          "completed": 14,
+          "waiting": 12.531547619047618
+        },
+        {
+          "completed": 14,
+          "waiting": 0.4976190476190476
+        },
+        {
+          "completed": 4,
+          "waiting": 0.008333333333333333
         },
         {
           "completed": 0,
           "waiting": null
         },
         {
-          "completed": 14,
-          "waiting": 12.540476190476191
-        },
-        {
-          "completed": 17,
-          "waiting": 0.6235294117647059
-        },
-        {
-          "completed": 11,
-          "waiting": 1.5075757575757576
-        },
-        {
-          "completed": 1,
-          "waiting": 0.008333333333333333
-        },
-        {
           "completed": 8,
-          "waiting": 0.3177083333333333
+          "waiting": 0.20833333333333334
         },
         {
           "completed": 0,
@@ -651,40 +651,40 @@
           "waiting": 0.35333333333333333
         },
         {
-          "completed": 3,
-          "waiting": 0.11944444444444445
+          "completed": 4,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 9,
-          "waiting": 0.24444444444444444
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 9,
-          "waiting": 7.427777777777778
-        },
-        {
-          "completed": 19,
-          "waiting": 1.0539473684210525
+          "completed": 2,
+          "waiting": 0.008333333333333333
         },
         {
           "completed": 6,
-          "waiting": 0.1361111111111111
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 9,
+          "waiting": 7.423148148148148
+        },
+        {
+          "completed": 21,
+          "waiting": 1.1154761904761905
+        },
+        {
+          "completed": 4,
+          "waiting": 0.008333333333333333
         },
         {
           "completed": 10,
-          "waiting": 10.332500000000001
+          "waiting": 10.335
         },
         {
           "completed": 25,
-          "waiting": 2.420666666666667
+          "waiting": 2.4123333333333337
         },
         {
           "completed": 23,
-          "waiting": 1.595289855072464
+          "waiting": 1.5992753623188407
         },
         {
           "completed": 10,
@@ -700,7 +700,7 @@
         },
         {
           "completed": 5,
-          "waiting": 3.17
+          "waiting": 3.1533333333333333
         },
         {
           "completed": 0,
@@ -715,16 +715,16 @@
           "waiting": 0.9958333333333333
         }
       ],
-      "shopping": 0.85,
-      "waiting": 2.073308080808081,
+      "shopping": 0.8444444444444444,
+      "waiting": 2.056880733944954,
       "delivery": 0.40476190476190477,
       "deliveryTime": 0.8911764705882352,
-      "finished": 153,
+      "finished": 152,
       "visitors": 180,
       "deliveries": 17,
-      "congestion": 0.1558470431302801,
+      "congestion": 0.1553475935828877,
       "time": 1800,
-      "queue": 7
+      "queue": 8
     }
   },
   {
@@ -1248,29 +1248,29 @@
           "assigned": 191,
           "completed": 190,
           "completion": 0.9947643979057592,
-          "waiting": 1.12109649122807,
-          "time": 2.0824780701754384
+          "waiting": 1.1581140350877195,
+          "time": 2.105372807017544
         },
         "play": {
           "assigned": 57,
-          "completed": 47,
-          "completion": 0.8245614035087719,
-          "waiting": 0.7370567375886524,
-          "time": 2.422056737588653
+          "completed": 45,
+          "completion": 0.7894736842105263,
+          "waiting": 0.2890740740740741,
+          "time": 2.178888888888889
         },
         "shopping": {
           "assigned": 55,
           "completed": 54,
           "completion": 0.9818181818181818,
-          "waiting": 0.9967592592592592,
-          "time": 2.7185493827160494
+          "waiting": 0.9520061728395063,
+          "time": 2.684197530864197
         },
         "services": {
           "assigned": 57,
           "completed": 40,
           "completion": 0.7017543859649122,
-          "waiting": 9.289166666666667,
-          "time": 11.980020833333333
+          "waiting": 9.288125,
+          "time": 11.983145833333333
         }
       },
       "stalls": [
@@ -1312,7 +1312,7 @@
         },
         {
           "completed": 9,
-          "waiting": 0.23333333333333334
+          "waiting": 0.21481481481481482
         },
         {
           "completed": 0,
@@ -1324,35 +1324,35 @@
         },
         {
           "completed": 15,
-          "waiting": 1.3027777777777778
+          "waiting": 1.4111111111111112
         },
         {
           "completed": 22,
-          "waiting": 1.3768939393939392
+          "waiting": 1.6590909090909092
         },
         {
-          "completed": 12,
-          "waiting": 0.5513888888888889
+          "completed": 6,
+          "waiting": 0.06944444444444445
         },
         {
-          "completed": 11,
-          "waiting": 0.9954545454545455
+          "completed": 10,
+          "waiting": 1.005
         },
         {
-          "completed": 0,
-          "waiting": null
+          "completed": 10,
+          "waiting": 0.18000000000000002
         },
         {
           "completed": 14,
-          "waiting": 12.64047619047619
+          "waiting": 12.633333333333333
         },
         {
           "completed": 18,
-          "waiting": 0.951851851851852
+          "waiting": 0.899537037037037
         },
         {
-          "completed": 11,
-          "waiting": 1.5121212121212122
+          "completed": 6,
+          "waiting": 0.10555555555555556
         },
         {
           "completed": 0,
@@ -1360,7 +1360,7 @@
         },
         {
           "completed": 8,
-          "waiting": 0.12916666666666668
+          "waiting": 0.16145833333333334
         },
         {
           "completed": 0,
@@ -1379,40 +1379,40 @@
           "waiting": 0.6069444444444444
         },
         {
-          "completed": 3,
-          "waiting": 0.11944444444444445
-        },
-        {
           "completed": 4,
           "waiting": 0.008333333333333333
         },
         {
-          "completed": 0,
-          "waiting": null
+          "completed": 2,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 5,
+          "waiting": 0.008333333333333333
         },
         {
           "completed": 9,
-          "waiting": 7.426851851851851
+          "waiting": 7.428703703703704
         },
         {
           "completed": 18,
-          "waiting": 1.0708333333333333
+          "waiting": 0.9888888888888889
         },
         {
-          "completed": 6,
+          "completed": 2,
           "waiting": 0.008333333333333333
         },
         {
           "completed": 10,
-          "waiting": 10.488333333333333
+          "waiting": 10.489166666666668
         },
         {
           "completed": 25,
-          "waiting": 2.2123333333333335
+          "waiting": 2.183666666666667
         },
         {
           "completed": 23,
-          "waiting": 1.625
+          "waiting": 1.617391304347826
         },
         {
           "completed": 10,
@@ -1428,7 +1428,7 @@
         },
         {
           "completed": 5,
-          "waiting": 4.161666666666666
+          "waiting": 4.163333333333333
         },
         {
           "completed": 0,
@@ -1440,17 +1440,17 @@
         },
         {
           "completed": 2,
-          "waiting": 1.0333333333333334
+          "waiting": 1.0458333333333334
         }
       ],
       "shopping": 0.8666666666666667,
-      "waiting": 2.109387550200803,
+      "waiting": 2.070378787878788,
       "delivery": 0.40476190476190477,
       "deliveryTime": 0.9318627450980392,
       "finished": 156,
       "visitors": 180,
       "deliveries": 17,
-      "congestion": 0.08911399838508405,
+      "congestion": 0.08774926279524685,
       "time": 1800,
       "queue": 8
     }
@@ -1976,29 +1976,29 @@
           "assigned": 364,
           "completed": 327,
           "completion": 0.8983516483516484,
-          "waiting": 6.208868501529052,
-          "time": 7.852250254842
+          "waiting": 6.2553007135575935,
+          "time": 7.888871049949032
         },
         "play": {
           "assigned": 120,
-          "completed": 99,
-          "completion": 0.825,
-          "waiting": 3.698400673400674,
-          "time": 6.852617845117845
+          "completed": 95,
+          "completion": 0.7916666666666666,
+          "waiting": 1.321140350877193,
+          "time": 4.920114035087719
         },
         "shopping": {
           "assigned": 112,
-          "completed": 93,
-          "completion": 0.8303571428571429,
-          "waiting": 7.6278673835125455,
-          "time": 10.639767025089606
+          "completed": 94,
+          "completion": 0.8392857142857143,
+          "waiting": 7.883687943262411,
+          "time": 10.90093085106383
         },
         "services": {
           "assigned": 124,
-          "completed": 31,
-          "completion": 0.25,
-          "waiting": 8.724731182795699,
-          "time": 13.88465053763441
+          "completed": 30,
+          "completion": 0.24193548387096775,
+          "waiting": 9.012777777777778,
+          "time": 14.14691666666667
         }
       },
       "stalls": [
@@ -2040,7 +2040,7 @@
         },
         {
           "completed": 17,
-          "waiting": 0.5784313725490196
+          "waiting": 0.5191176470588236
         },
         {
           "completed": 0,
@@ -2052,23 +2052,23 @@
         },
         {
           "completed": 28,
-          "waiting": 10.283035714285715
+          "waiting": 10.423809523809524
         },
         {
           "completed": 35,
-          "waiting": 7.266904761904763
+          "waiting": 7.650952380952381
         },
         {
-          "completed": 23,
-          "waiting": 4.8847826086956525
+          "completed": 8,
+          "waiting": 0.3541666666666667
         },
         {
-          "completed": 19,
-          "waiting": 6.123684210526316
+          "completed": 17,
+          "waiting": 4.830392156862745
         },
         {
-          "completed": 0,
-          "waiting": null
+          "completed": 16,
+          "waiting": 1.1213541666666667
         },
         {
           "completed": 7,
@@ -2076,19 +2076,19 @@
         },
         {
           "completed": 33,
-          "waiting": 10.69949494949495
+          "waiting": 10.938383838383837
         },
         {
-          "completed": 15,
-          "waiting": 4.525555555555556
+          "completed": 11,
+          "waiting": 0.38106060606060604
         },
         {
-          "completed": 2,
+          "completed": 1,
           "waiting": 0.008333333333333333
         },
         {
           "completed": 12,
-          "waiting": 0.65
+          "waiting": 0.2701388888888889
         },
         {
           "completed": 0,
@@ -2107,44 +2107,44 @@
           "waiting": 3.0568181818181817
         },
         {
-          "completed": 11,
-          "waiting": 2.1151515151515152
+          "completed": 9,
+          "waiting": 0.2490740740740741
         },
         {
-          "completed": 12,
-          "waiting": 1.9145833333333333
+          "completed": 8,
+          "waiting": 0.5885416666666666
         },
         {
-          "completed": 0,
-          "waiting": null
+          "completed": 14,
+          "waiting": 0.5732142857142858
         },
         {
           "completed": 7,
-          "waiting": 11.566666666666666
+          "waiting": 11.554761904761905
         },
         {
-          "completed": 31,
-          "waiting": 6.381720430107526
+          "completed": 32,
+          "waiting": 6.92578125
         },
         {
-          "completed": 19,
-          "waiting": 1.2271929824561405
+          "completed": 12,
+          "waiting": 0.2875
         },
         {
           "completed": 5,
-          "waiting": 9.665
+          "waiting": 9.666666666666666
         },
         {
           "completed": 36,
-          "waiting": 10.36111111111111
+          "waiting": 10.496759259259258
         },
         {
           "completed": 36,
-          "waiting": 10.775462962962964
+          "waiting": 10.733564814814816
         },
         {
           "completed": 17,
-          "waiting": 4.911274509803921
+          "waiting": 4.91078431372549
         },
         {
           "completed": 29,
@@ -2156,7 +2156,7 @@
         },
         {
           "completed": 5,
-          "waiting": 8.181666666666667
+          "waiting": 8.191666666666666
         },
         {
           "completed": 0,
@@ -2168,17 +2168,17 @@
         },
         {
           "completed": 5,
-          "waiting": 3.5633333333333335
+          "waiting": 3.5533333333333332
         }
       ],
       "shopping": 0.6361111111111111,
-      "waiting": 6.403900709219858,
-      "delivery": 0.2857142857142857,
-      "deliveryTime": 0.6965277777777777,
+      "waiting": 6.085669642857143,
+      "delivery": 0.40476190476190477,
+      "deliveryTime": 1.0691176470588235,
       "finished": 229,
       "visitors": 360,
-      "deliveries": 12,
-      "congestion": 0.36214749242333444,
+      "deliveries": 17,
+      "congestion": 0.3650751690557607,
       "time": 1800,
       "queue": 78
     }
@@ -2704,29 +2704,29 @@
           "assigned": 191,
           "completed": 191,
           "completion": 1,
-          "waiting": 0.3553228621291449,
-          "time": 0.9986387434554974
+          "waiting": 0.36605584642233857,
+          "time": 0.9987696335078534
         },
         "play": {
           "assigned": 57,
           "completed": 47,
           "completion": 0.8245614035087719,
-          "waiting": 0.21400709219858158,
-          "time": 1.4484219858156027
+          "waiting": 0.03404255319148936,
+          "time": 1.4651063829787236
         },
         "shopping": {
           "assigned": 55,
           "completed": 51,
           "completion": 0.9272727272727272,
-          "waiting": 0.4050653594771242,
-          "time": 1.5827124183006538
+          "waiting": 0.39803921568627454,
+          "time": 1.5916830065359482
         },
         "services": {
           "assigned": 57,
           "completed": 49,
           "completion": 0.8596491228070176,
-          "waiting": 6.878231292517007,
-          "time": 8.472414965986395
+          "waiting": 6.529931972789115,
+          "time": 8.136190476190476
         }
       },
       "stalls": [
@@ -2768,7 +2768,7 @@
         },
         {
           "completed": 9,
-          "waiting": 0.06296296296296296
+          "waiting": 0.062037037037037036
         },
         {
           "completed": 0,
@@ -2780,43 +2780,43 @@
         },
         {
           "completed": 16,
-          "waiting": 0.4348958333333333
+          "waiting": 0.5052083333333334
         },
         {
           "completed": 22,
-          "waiting": 0.4022727272727273
+          "waiting": 0.48068181818181815
         },
         {
-          "completed": 11,
-          "waiting": 0.0787878787878788
-        },
-        {
-          "completed": 7,
-          "waiting": 0.22023809523809523
-        },
-        {
-          "completed": 0,
-          "waiting": null
-        },
-        {
-          "completed": 24,
-          "waiting": 10.359375
-        },
-        {
-          "completed": 16,
-          "waiting": 0.09739583333333333
-        },
-        {
-          "completed": 11,
-          "waiting": 0.5492424242424242
-        },
-        {
-          "completed": 0,
-          "waiting": null
+          "completed": 8,
+          "waiting": 0.0125
         },
         {
           "completed": 9,
-          "waiting": 0.07685185185185185
+          "waiting": 0.125
+        },
+        {
+          "completed": 7,
+          "waiting": 0.010714285714285714
+        },
+        {
+          "completed": 23,
+          "waiting": 10.070652173913043
+        },
+        {
+          "completed": 16,
+          "waiting": 0.0953125
+        },
+        {
+          "completed": 4,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 1,
+          "waiting": 0.008333333333333333
+        },
+        {
+          "completed": 9,
+          "waiting": 0.04722222222222223
         },
         {
           "completed": 0,
@@ -2835,40 +2835,40 @@
           "waiting": 0.16
         },
         {
-          "completed": 6,
-          "waiting": 0.05694444444444444
+          "completed": 4,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 6,
-          "waiting": 0.11388888888888889
+          "completed": 3,
+          "waiting": 0.008333333333333333
         },
         {
-          "completed": 0,
-          "waiting": null
+          "completed": 8,
+          "waiting": 0.021875
         },
         {
           "completed": 9,
-          "waiting": 3.4277777777777776
+          "waiting": 3.4212962962962963
         },
         {
           "completed": 21,
-          "waiting": 0.6968253968253968
+          "waiting": 0.6813492063492064
         },
         {
-          "completed": 6,
-          "waiting": 0.09722222222222222
+          "completed": 4,
+          "waiting": 0.008333333333333333
         },
         {
           "completed": 10,
-          "waiting": 5.100833333333333
+          "waiting": 5.1
         },
         {
           "completed": 24,
-          "waiting": 0.7496527777777777
+          "waiting": 0.7538194444444444
         },
         {
           "completed": 23,
-          "waiting": 0.46702898550724636
+          "waiting": 0.4398550724637681
         },
         {
           "completed": 10,
@@ -2884,7 +2884,7 @@
         },
         {
           "completed": 4,
-          "waiting": 1.4166666666666667
+          "waiting": 1.4145833333333333
         },
         {
           "completed": 0,
@@ -2900,13 +2900,13 @@
         }
       ],
       "shopping": 0.8944444444444445,
-      "waiting": 1.2888067061143986,
+      "waiting": 1.218293885601578,
       "delivery": 0.40476190476190477,
-      "deliveryTime": 0.8813725490196078,
+      "deliveryTime": 0.8872549019607843,
       "finished": 161,
       "visitors": 180,
       "deliveries": 17,
-      "congestion": 0.15938243023401327,
+      "congestion": 0.15741598715097604,
       "time": 1800,
       "queue": 0
     }

@@ -15,7 +15,7 @@ export class Simulation{
  const kinds=['savory','sweet','drink','play','shopping','services'];for(let i=0;i<config.crowd;i++){let k=Math.floor(this.random()*kinds.length);this.addAgent(i,'visitor',[kinds[k],kinds[(k+1+Math.floor(this.random()*(kinds.length-1)))%kinds.length]],i*.35);}
  for(let i=0;i<3;i++)this.addAgent(config.crowd+i,'supplier',config.stalls.filter((_,j)=>j%3===i).map(s=>s.id),i*2);
  }
- addAgent(id,type,goals,spawn){const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
+ addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
  visible(a,b){const d=euclidean(a,b),n=Math.ceil(d*3);for(let i=1;i<n;i++){const t=i/n;if(this.grid[cell(a.x+(b.x-a.x)*t,a.z+(b.z-a.z)*t)])return false;}return true;}
  scan(a){a.scanCount++;for(let z=Math.max(0,Math.floor(a.z-6));z<Math.min(12,a.z+7);z++)for(let x=Math.max(0,Math.floor(a.x-6));x<Math.min(W,a.x+7);x++){let p={x:x+.5,z:z+.5};if(euclidean(a,p)<=6&&this.visible(a,p))a.known[cell(p.x,p.z)]=1;}
  a.known[cell(a.x,a.z)]=1;
@@ -23,10 +23,10 @@ export class Simulation{
  const zone=Math.floor(a.x/20),landmark='Street district '+(zone+1);if(!a.landmarks.includes(landmark))a.landmarks.push(landmark);
  }
  servicePoint(s){const {w,d}=footprint(s);return {x:s.x+w/2,z:s.fixed?.5:s.z<6?s.z+d+.6:s.z-.6};}
- activityPoint(s,slot){const {w,d}=footprint(s),v=VENDORS[s.id];if(s.seats)return {x:s.x+4.2+(slot%2)*1.45,z:s.z+.7+Math.floor(slot/2)*1.7};return {x:s.x+w*(slot+1)/((s.capacity||1)+1),z:s.fixed?.5:s.z<6?s.z+d-.4:s.z+.4};}
+ activityPoint(s,slot){const {w,d}=footprint(s),v=VENDORS[s.id];if(v.group==='play')return {x:s.x+w*(slot+1)/((s.capacity||1)+1),z:s.z<6?s.z+d+.35:s.z-.35};if(s.seats)return {x:s.x+4.2+(slot%2)*1.45,z:s.z+.7+Math.floor(slot/2)*1.7};return {x:s.x+w*(slot+1)/((s.capacity||1)+1),z:s.fixed?.5:s.z<6?s.z+d-.4:s.z+.4};}
  complete(a,s){const exit=this.servicePoint(s);a.x=exit.x;a.z=exit.z;const category=VENDORS[s.id].category;this.records.push({stall:s.id,category,group:VENDORS[s.id].group,wait:a.serviceStarted-a.queuedAt,elapsed:this.time-a.taskStart});a.goals.splice(a.goals.indexOf(category),1);a.taskStart=this.time;a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}
  choose(a){
- let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals[0]===s.id:a.goals.includes(VENDORS[s.id].category)));
+ let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals[0]===s.id:a.goals.includes(VENDORS[s.id].category)&&(VENDORS[s.id].group!=='play'||VENDORS[s.id].kind===a.gamePreference)));
  candidates.sort((s,t)=>euclidean(a,this.servicePoint(s))+this.queues[s.id].length*2-euclidean(a,this.servicePoint(t))-this.queues[t.id].length*2);
  for(const s of candidates){const sp=this.servicePoint(s),center=cell(sp.x,sp.z);for(const n of [center,center-1,center+1,center-W,center+W]){if(n<0||n>=W*H||this.grid[n]||!a.known[n]||euclidean(point(n),sp)>=1.1)continue;const p=pathfind(this.grid,cell(a.x,a.z),n,a.known);if(p!==null){a.target=s.id;a.path=p;a.phase='heading';return;}}}
  if(a.phase==='exploring'&&a.path.length)return;
