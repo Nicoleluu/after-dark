@@ -29,3 +29,11 @@
 @media(max-width:650px){#inspector,.inspecting #inspector{top:auto;bottom:310px;height:270px;left:12px;right:12px;width:auto}.venue-header .live-venue{padding:7px 0}.venue-header .inspector-type{margin-bottom:5px}#inspector .venue-header .inspector-title{font-size:19px;padding-bottom:4px}.venue-header .live-venue strong{font-size:15px}}
 .spacing-note{margin:8px 0 15px;line-height:1.5}.inspecting #controls .spacing-note{display:none}#controls label[for=width]{flex-wrap:wrap;gap:4px}#controls label[for=width] output{margin-left:auto}
 @media(min-width:1001px){#controls{max-height:calc(100dvh - 410px)}#controls h1{font-size:18px}#controls .range-label{margin-top:14px}#controls .intro{margin-bottom:12px}#controls .select-label{margin-top:12px}}
+
+/* Ground-anchored controls stay below the surrounding interface. */
+.stall-actions{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.stall-actions button{position:absolute;display:grid;place-items:center;width:38px;height:38px;padding:0;border-radius:50%;transform:translate(-50%,-50%);pointer-events:auto;color:#ffe0a0;background:#1b242de8;border:1px solid #efd199a0;box-shadow:0 3px 14px #0008,0 0 12px #efc97922;font-size:26px;line-height:1;backdrop-filter:blur(8px)}
+.stall-actions button:hover,.stall-actions button:focus-visible{background:#4c4434;border-color:#ffe4ac;box-shadow:0 0 18px #e8bb6555;outline-color:#ffe0a0}
+.stall-actions button:active{transform:translate(-50%,-50%) scale(.94)}
+.stall-actions button::after{content:attr(data-tooltip);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;background:#151d25f5;color:#f5e5c9;border:1px solid #eed19b44;border-radius:6px;padding:7px 10px;font:500 12px 'DM Sans',sans-serif;opacity:0;pointer-events:none;transition:opacity .15s}
+.stall-actions button:hover::after,.stall-actions button:focus-visible::after{opacity:1}
