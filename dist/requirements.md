@@ -1,40 +1,37 @@
-# AFTER DARK — Course requirement audit, first version
+# AFTER DARK — Current requirement evidence
 
-| Requirement | Implementation | Evidence |
+This audit describes implemented simulator evidence. It is not a claim that all submission deliverables are complete.
+
+| Course requirement | Current implementation | Where to inspect |
 |---|---|---|
-| Web app and baseline simulation | Automatic default street, no start gate | index.html + app.js |
-| Semantic spatial model | Entities, relations, assumptions and source provenance | semantic-model.md |
-| Two location notions | World metres and district-local metres | Stall / agent inspector |
-| Two distance metrics | Euclidean and traversable shortest graph path | sim.js, agent inspector |
-| Two agent types | Visitors and suppliers | Different appearance, goals and pace |
-| Limited knowledge and scanning | Occluded 6 m scans, known-cell array | Simulation.scan; agent inspector |
-| Spatial memory / created landmarks | Persistent discovered stalls and named districts | Agent Remembers field |
-| Goals and measurable performance | Two activity goals; 14 deliveries per supplier | Layout performance, activity categories and delivery diagnostics |
-| Planning ahead | Known-map BFS, four-second replanning, frontier exploration | Visible path when selecting an agent |
-| Physical vs abstract choice | Physical metric street | 180 × 12 m study model |
-| Multi-agent occupancy | Local density response and soft yielding | Animated visitors / carts |
-| Dynamic/static choice | Dynamic agents and queues | Continuous simulation |
-| Deterministic/stochastic choice | Seeded preferences, reproducible dynamics | Model tests |
-| Obstacles | Impassable stall grid cells | Placement validation + BFS |
-| Hindrances and affordances | Crowding penalty; delivery band bonus | sim.js movement rules |
-| Multiple environment options | Direct layout edits and permutation generator | New layout, Undo, saved layouts |
-| Observe different arrangements | Instant updates, equal-horizon metrics, saved comparison | Market pulse + saved comparison |
-| Secondary: real data | Historical road width and official vendor sample affect model | data.js + sources |
+| Web spatial simulation and baseline semantic model | Automatic default street and documented behavior | App; semantic-model.md |
+| Two notions of location for occupants | World metres and nine 20 m district-local frames | Venue / agent Spatial evidence; guide coordinate diagram |
+| Two distance metrics | Euclidean and shortest known-map grid distance, same endpoints | Follow a walking agent; expand Spatial evidence |
+| Two types of agents | Visitors and suppliers | Follow a visitor / Follow a supplier |
+| Partial observability and scanning | Occluded 6 m scans, initially empty maps | Visible tiles and known-cell count in Spatial evidence |
+| Spatial memory used in decisions | Remembered venues filter candidate choices; timestamped queue memory affects cost | Discovered / Selected / Decision evidence; sim.js |
+| Goals and performance | Two visitor goals; 14 deliveries per supplier; completion and durations | Journey card, Activity results, delivery diagnostics |
+| Planning with limited knowledge | Known-cell BFS and frontier exploration | Solid green route while Spatial evidence is open |
+| Physical environment | Metric road and venue footprints | 180 × 12 m model; diagram |
+| Dynamic environment | Moving agents, queues, capacity and events | Live scene |
+| Deterministic choice | Repeatable fixed-seed evaluation and serialized event schedule | Replay; baseline context |
+| Multi-agent space consumption | Local slowing/yielding, unique queue spots, finite activity slots | Live activity; model tests |
+| Obstacles | Venue footprint grid cells block traversal | Route diagram and known-map path |
+| Hindrances and affordances | Local density penalty and z=6…7 m supplier speed bonus | Semantic model and constraints diagram |
+| Multiple environments, manual option | Edit, New layout, baseline, save/restore/export | Manual design cycle in guide |
+| Secondary function | Official vendor/product sample and historical width reference | Sources in semantic model; data.js |
 
-## Submission artifacts
-- Simulation URL: https://after-dark-raohe.lunicole0801.chatgpt.site (requires successful publication; new Site is private).
-- Semantic model: supplied.
-- Requirement diagrams and example experiment table: supplied in Project guide.
-- Instruction/manual and demo videos: recording tools in Menu generate WebM drafts. Review recordings before submission.
-- Interesting environments: reference experiment configurations/results supplied in experiments.json; user-created configurations can also be saved and exported.
-- Final slide deck: still to assemble from the project guide, reviewed screenshots, experiments and videos. The project guide is not a final slide deck.
-- Submission access: owner-private hosting is not an instructor-shareable submission until the user chooses appropriate sharing.
+## Choice boundaries
+The project uses physical, dynamic, fixed-input deterministic simulation and manual environment design. Automatically evaluating an edit is not automated environment evolution. The secondary approach is real-world data, not a surveyed 3D-plus-time reconstruction. The 180 m extent, venue dimensions, added businesses, demand, behavior and shelter assignments include assumptions.
 
-## Verification
-Meaningful automated tests cover bounds, obstacle routes, unknown-cell restrictions, reproducibility, completed goals, service sensitivity, memory acquisition and denominator correctness. Browser checks cover the scene, parameter edits, Undo, stall customization, save/restore and menus.
+## Evidence limits
+District names are descriptive labels; the venue memory, known map and observed queues drive decisions. Discovery/selection records show actual use, not proof of optimality. Distance comparisons use the same 1 m grid-centre endpoints; both obstacles and four-neighbor discretization can produce a detour. Simulation time and live elapsed journey time are labelled separately. Knowledge resets after layout changes are exposed.
 
-## Mixed-use update
-The modeled destinations now include 36 street stalls and 6 fixed shops. Visitors pursue two goals from six categories; Activity results groups them into food, play, shopping and services, each with assigned/completed counts, completion rate, wait and finish duration. Variable footprints and finite seat/activity capacity are tested. These additions are scenario assumptions, not new real-world data claims.
+## Remaining submission work
+- Assemble the final slide deck with the URL, semantic model and requirement diagrams.
+- Record an instruction video showing actual UI operation and environment generation.
+- Record a demo showing sequential experiments and a resulting design choice.
+- Reevaluate selected reference configurations with the current model; include behavior visualizations and short interpretations.
+- Ensure the instructor can access the site; owner-private publication alone is not submission access.
 
-## Current verification
-Regression tests cover local-only queue observations, reachable frontier exploration, complete baseline deliveries across seeds 42/7/123, queue placement on walkable cells, capacity-limited admission and reproducible visitor-interest changes. Old result snapshots are not treated as current-model evidence.
+The guide contains current conceptual diagrams; videos and slides are intentionally deferred. Reference configurations are offered for reevaluation and archived numeric results are not presented as current evidence.

@@ -23,7 +23,7 @@ export class Simulation{
  relayout(config){
  this.config=clone(config);this.grid=makeGrid(config);this.queueSignature=null;
  for(const a of this.agents){
-  a.path=[];a.nextPlan=0;a.known.fill(0);a.exploreVisits.fill(0);a.memory=[];a.observations={};a.landmarks=[];
+  a.path=[];a.nextPlan=0;a.known.fill(0);a.exploreVisits.fill(0);a.memory=[];a.observations={};a.landmarks=[];a.discoveries={};a.decisions=[];a.knowledgeSince=this.time;
   if(a.target!==null&&['using','seated'].includes(a.phase)){Object.assign(a,this.activityPoint({...this.config.stalls[a.target],capacity:Math.max(this.config.stalls[a.target].capacity,a.slot+1)},a.slot));continue;}
   if(a.target!==null&&a.phase==='unloading'){Object.assign(a,this.servicePoint(this.config.stalls[a.target]));continue;}
   if(a.phase==='queued')continue;
@@ -32,11 +32,11 @@ export class Simulation{
  }
  this.placeQueues();
  }
- addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],completedTasks:[],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],observations:{},landmarks:[],path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
+ addAgent(id,type,goals,spawn){const gamePreference=['basketball','balloons','goldfish','pinball'][Math.floor(rng(this.config.seed+id*7919+137)()*4)];const left=id%2===0;const entry=[.5,30.5,60.5,90.5,120.5,W-.5][id%6];this.agents.push({id,type,gamePreference,x:entry,z:type==='supplier'?6.5:4.5+(id%3),spawn,goals:[...goals],initialGoals:[...goals],completedTasks:[],known:new Uint8Array(W*H),exploreVisits:new Uint16Array(W*H),memory:[],observations:{},landmarks:[],discoveries:{},decisions:[],knowledgeSince:spawn,path:[],target:null,phase:'exploring',nextPlan:0,wait:0,delay:0,started:spawn,taskStart:spawn,heading:left?1:-1,done:false,scanCount:0,replans:0});}
  visible(a,b){const d=euclidean(a,b),n=Math.ceil(d*3);for(let i=1;i<n;i++){const t=i/n;const sample=cell(a.x+(b.x-a.x)*t,a.z+(b.z-a.z)*t);if(sample!==cell(b.x,b.z)&&this.grid[sample])return false;}return true;}
  scan(a){a.scanCount++;for(let z=Math.max(0,Math.floor(a.z-6));z<Math.min(12,a.z+7);z++)for(let x=Math.max(0,Math.floor(a.x-6));x<Math.min(W,a.x+7);x++){let p={x:x+.5,z:z+.5};if(euclidean(a,p)<=6&&this.visible(a,p))a.known[cell(p.x,p.z)]=1;}
  a.known[cell(a.x,a.z)]=1;
- for(const s of this.config.stalls){const p=this.servicePoint(s);if(euclidean(a,p)<6&&this.visible(a,p)){a.observations[s.id]={queue:this.queues[s.id].filter(id=>{const b=this.agents[id];return b&&euclidean(a,b)<=6&&this.visible(a,b);}).length,at:this.time};if(!a.memory.includes(s.id)){a.memory.push(s.id);a.known[cell(p.x,p.z)]=1;a.landmarks.push(VENDORS[s.id].name);}}}
+ for(const s of this.config.stalls){const p=this.servicePoint(s);if(euclidean(a,p)<6&&this.visible(a,p)){a.observations[s.id]={queue:this.queues[s.id].filter(id=>{const b=this.agents[id];return b&&euclidean(a,b)<=6&&this.visible(a,b);}).length,at:this.time};if(!a.memory.includes(s.id)){a.memory.push(s.id);a.discoveries[s.id]=this.time;a.known[cell(p.x,p.z)]=1;a.landmarks.push(VENDORS[s.id].name);}}}
  const zone=Math.floor(a.x/20),landmark='Street district '+(zone+1);if(!a.landmarks.includes(landmark))a.landmarks.push(landmark);
  }
  servicePoint(s){const {w,d}=footprint(s);return {x:s.x+w/2,z:s.fixed?.5:s.z<6?s.z+d+.6:s.z-.6};}
@@ -51,7 +51,7 @@ export class Simulation{
  choose(a){
  let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals.includes(s.id):a.goals.includes(VENDORS[s.id].category)&&(VENDORS[s.id].group!=='play'||VENDORS[s.id].kind===a.gamePreference)));
  candidates.sort((s,t)=>this.visitorCost(a,s)-this.visitorCost(a,t));
- for(const s of candidates){const sp=this.servicePoint(s),center=cell(sp.x,sp.z);for(const n of [center,center-1,center+1,center-W,center+W]){if(n<0||n>=W*H||this.grid[n]||!a.known[n]||euclidean(point(n),sp)>=1.1)continue;const p=pathfind(this.grid,cell(a.x,a.z),n,a.known);if(p!==null){a.target=s.id;a.path=p;a.phase='heading';return;}}}
+ for(const s of candidates){const sp=this.servicePoint(s),center=cell(sp.x,sp.z);for(const n of [center,center-1,center+1,center-W,center+W]){if(n<0||n>=W*H||this.grid[n]||!a.known[n]||euclidean(point(n),sp)>=1.1)continue;const p=pathfind(this.grid,cell(a.x,a.z),n,a.known);if(p!==null){if(a.target!==s.id){a.decisions.push({at:this.time,stall:s.id,discoveredAt:a.discoveries[s.id]??this.time,observedAt:a.observations[s.id]?.at??null,queue:a.observations[s.id]?.queue??0,candidates:candidates.length,cost:this.visitorCost(a,s)});if(a.decisions.length>6)a.decisions.shift();}a.target=s.id;a.path=p;a.phase='heading';return;}}}
  if(a.phase==='exploring'&&a.path.length)return;
  a.target=null;a.phase='exploring';
  // Plan only within the observed reachable component, including observed walls.
