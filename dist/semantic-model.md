@@ -33,9 +33,9 @@ Agent paths use only observed cells. The graph changes when the designer edits s
 - Knowledge: initially empty; 6 m line-of-sight scan with stall occlusion.
 - Aroma: within the local aroma radius, unknown stalls bias exploration toward promising visible frontiers; aroma does not reveal the whole map.
 - Memory: discovered stall IDs and named district/stall landmarks persist within a run.
-- Plan: choose a known needed stall by straight-line distance plus queue penalty; find an observed-cell path; otherwise explore a frontier. Replan every four simulated seconds or when a route ends.
+- Plan: choose a known needed stall by straight-line distance plus last-observed queue penalty; find an observed-cell path; otherwise explore a frontier. Replan every four simulated seconds or when a route ends.
 - Action: walk, locally yield, queue, occupy an activity slot or dining seat, complete a timed visit, update remaining goals.
-- Performance: completed visitors / full assigned visitor cohort. Overall queue wait measures entry-to-admission, excluding activity time, over admitted visits. Activity results separately report goal completion, average queue wait and goal-assignment-to-finish duration over completed visits for food, play, shopping and services.
+- Performance: completed visitors / full assigned visitor cohort. Overall queue wait measures entry-to-admission, excluding activity time, over admitted visits. Activity results separately report goal completion, average queue wait and current-pursuit-to-finish duration over completed visits for food, play, shopping and services.
 ### Suppliers
 - Goals: complete 14 assigned deliveries per supplier, 42 total tasks across three suppliers.
 - Same limited map and landmark memory as visitors.
@@ -57,7 +57,7 @@ Agent paths use only observed cells. The graph changes when the designer edits s
 - No completion observations means “—”, not zero. Incomplete tasks stay in completion-rate denominators but are excluded from completed-task averages.
 
 ## Designer workflow
-Edit a slider or stall → validate spatial bounds → rebuild the animated scene → evaluate in a background worker → show metrics. New layout permutes stall positions, preserving identities. Save layout stores configuration, image and metrics locally. Saved layouts can be restored, compared and exported. No account or server storage is required.
+Edit a slider or stall → validate spatial bounds → rebuild the animated scene → evaluate in a background worker → show metrics. New layout permutes stall positions, preserving identities. Save layout stores configuration, image and metrics locally. Saved layouts can be restored, compared and exported. Pin baseline keeps a session-local reference for metric differences. Old v4 layouts are offered for restoration, with old results excluded from comparisons until re-saved under the new model. No account or server storage is required.
 
 ## Real-world data used in the model
 1. Official Taipei Department of Health Raohe vendor directory: vendor identities and products determine modeled food categories and possible visitor goals. This is a sample, not an exhaustive census. English names/categories are our translations.
@@ -84,3 +84,14 @@ Existing v2 browser saves are retained under their original storage key; mixed-u
 
 ## Game attendance fix
 Visitors with a play goal have one seeded preference: basketball, balloon shooting, goldfish scooping or pinball. A different game no longer satisfies that goal. Preferences do not grant knowledge of stall positions: visitors still discover venues and route through their observed map. Game activity slots stand in front of equipment. Net-scooping and aiming poses appear only while a real admitted visit is active. The goal remains grouped under play in performance totals.
+
+## Research and play update
+Queue observations count visible waiting people, are timestamped, and refresh only when the service face is within 6 m unobstructed sight. Long queues can be underestimated when their tail is out of view. A remembered venue does not expose its current queue remotely. Visible obstacle cells become known; exploration searches the reachable known component and penalizes previously chosen frontiers. Suppliers choose among discovered outstanding destinations rather than blocking on an undiscovered fixed first stop. They still begin without a map. Delivery diagnostics account for completed, undiscovered, no known route, pending, travelling and unloading tasks at the evaluation horizon.
+
+Visitor interests use positive relative weights for food, play, shopping and services. Food weight is divided across savory/sweet/drink; two distinct categories are sampled without replacement from the weighted distribution. These are relative interests, not promised demographic percentages. Changing a weight reruns the seeded cohort.
+
+Queue layout supports eastward, westward and folded rows. Desired spots are assigned to unique walkable 1 m grid cells, reserving service faces and other queues. Queues may spill beyond the chosen pattern when space is unavailable. Walking agents yield briefly to queued agents but avoidance remains soft, not collision-free pedestrian physics. Queue repositioning is an instantaneous design preview, not simulated joining-path motion.
+
+Dining capacity can be adjusted from 1 to 4 seats at existing dining venues. Play capacity ranges from 1 to the venue's designed maximum (2 basketball lanes/balloon stations, 3 goldfish spots/pinball machines). Geometry, occupancy and admission capacity change together; the footprint remains fixed and does not offer unlimited equipment. No seating is added to takeaway stands. Global service speed and local visit pace scale the whole activity duration, including dining/play; they are design assumptions, not measured labor productivity.
+
+Layout performance is a finite 30-minute evaluation. Queue now / In use now are explicitly live. Category completion is visible in the main dock, with time and delivery diagnostics in Activity results. Current-pursuit time starts at arrival for the first activity and after the previous completion for the second. Incomplete tasks remain in denominators and are excluded from completed-time means.

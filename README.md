@@ -30,3 +30,5 @@ Soft personal-space/yielding, coarse one-metre grid and simplified queues. Stree
 Detailed-stall edition: 14 food-specific visual recipes in `dist/stalls.js`, including two explicitly designed (not sourced business) tofu/tea stands. Shared materials are batched per stall; steam animates separately. Models are stylized, not surveyed vendor equipment.
 
 Mixed-use edition: seven non-food types, variable obstacle footprints, finite activity slots and dine-in seating, 42 total destinations, and category-level performance. Browser saves use v4; older saves remain untouched under their earlier key. See the semantic model for simplified transitions and assumed durations.
+
+Research/play edition: timestamped locally visible queue memory, reachable frontier exploration, flexible delivery order, walkable queue layouts, bounded seat/game capacity with matching geometry, weighted visitor interests, category performance and pinned-baseline differences. Run `node scripts/refresh-experiments.mjs` to refresh current-model example results. v4 saves are retained and offered as configurations with stale metrics removed; restore and save to recalculate.

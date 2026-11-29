@@ -9,7 +9,7 @@
 | Two agent types | Visitors and suppliers | Different appearance, goals and pace |
 | Limited knowledge and scanning | Occluded 6 m scans, known-cell array | Simulation.scan; agent inspector |
 | Spatial memory / created landmarks | Persistent discovered stalls and named districts | Agent Remembers field |
-| Goals and measurable performance | Two purchases; four deliveries per supplier | Four Market pulse measures |
+| Goals and measurable performance | Two activity goals; 14 deliveries per supplier | Layout performance, activity categories and delivery diagnostics |
 | Planning ahead | Known-map BFS, four-second replanning, frontier exploration | Visible path when selecting an agent |
 | Physical vs abstract choice | Physical metric street | 180 × 12 m study model |
 | Multi-agent occupancy | Local density response and soft yielding | Animated visitors / carts |
@@ -35,3 +35,6 @@ Meaningful automated tests cover bounds, obstacle routes, unknown-cell restricti
 
 ## Mixed-use update
 The modeled destinations now include 36 street stalls and 6 fixed shops. Visitors pursue two goals from six categories; Activity results groups them into food, play, shopping and services, each with assigned/completed counts, completion rate, wait and finish duration. Variable footprints and finite seat/activity capacity are tested. These additions are scenario assumptions, not new real-world data claims.
+
+## Current verification
+Regression tests cover local-only queue observations, reachable frontier exploration, complete baseline deliveries across seeds 42/7/123, queue placement on walkable cells, capacity-limited admission and reproducible visitor-interest changes. Old result snapshots are not treated as current-model evidence.

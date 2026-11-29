@@ -43,7 +43,7 @@ for(const id of [3,5,13,21])Object.assign(VENDORS[id],{w:2.8,d:2.6});
 for(let i=0;i<6;i++){const kind=['clothes','tea','piercing'][i%3],group=kind==='tea'?'food':kind==='clothes'?'shopping':'services';VENDORS.push({id:36+i,name:['Clothing shop','Tea shop','Piercing studio'][i%3]+' · '+(Math.floor(i/3)+1),original:['服飾店','茶行','耳洞工作室'][i%3],category:kind==='tea'?'drink':group,group,kind,shop:true,building:1+i*5,source:null,color:['#547363','#ac4b37','#a58b57'][i%3],w:5.4,d:1.4,capacity:kind==='piercing'?1:3,duration:kind==='piercing'?150:60,seats:0,sign:['CLOTHES','TEA','STUDIO'][i%3]});}
 export const clone = x=>JSON.parse(JSON.stringify(x));
 export const footprint=s=>({w:s.w??VENDORS[s.id].w,d:s.d??VENDORS[s.id].d});
-export function defaultConfig(){const c={crowd:180,width:3,service:1,seed:42,stalls:VENDORS.map((v,i)=>({id:i,x:v.shop?3+v.building*6-v.w/2:5+Math.floor(i/2)*9.4,z:v.shop?-v.d:i%2?7.5:1.5,w:v.w,d:v.d,seats:v.seats,capacity:v.capacity,service:1,aroma:v.group==='food'?7:0,fixed:!!v.shop}))};return layoutWidth(c,3);}
+export function defaultConfig(){const c={crowd:180,width:3,service:1,seed:42,mix:{food:3,play:1,shopping:1,services:1},stalls:VENDORS.map((v,i)=>({id:i,x:v.shop?3+v.building*6-v.w/2:5+Math.floor(i/2)*9.4,z:v.shop?-v.d:i%2?7.5:1.5,w:v.w,d:v.d,seats:v.seats,capacity:v.capacity,service:1,queueStyle:'east',aroma:v.group==='food'?7:0,fixed:!!v.shop}))};return layoutWidth(c,3);}
 export function layoutWidth(c,w){c.width=w;for(const s of c.stalls)if(!s.fixed)s.z=s.z<6?6-w/2-footprint(s).d:6+w/2;return c;}
 export function validateLayout(c){
  for(const s of c.stalls){const {w,d}=footprint(s);if(!Number.isFinite(w)||!Number.isFinite(d)||w<=0||d<=0)return false;
@@ -53,3 +53,5 @@ export function validateLayout(c){
  for(const b of c.stalls){if(b.id===s.id||b.fixed)continue;const t=footprint(b);if(s.x<b.x+t.w+.25&&s.x+w+.25>b.x&&s.z<b.z+t.d+.25&&s.z+d+.25>b.z)return false;}}
  return true;
 }
+
+export function capacityLimit(s){return VENDORS[s.id].seats||VENDORS[s.id].capacity;}

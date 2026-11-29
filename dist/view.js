@@ -37,7 +37,7 @@ export class MarketView{
  const center=new T.Vector3(s.x+w/2-STREET_LENGTH/2,1,s.z+d/2-6);
  // Face the service edge with enough elevation to see over the opposite row.
  this.camera.zoom=Math.min(5,4.4*5/Math.max(5,w));
- this.controls.target.copy(center);this.camera.position.copy(center).add(new T.Vector3(front*8,17,front*20));this.camera.lookAt(center);this.camera.updateMatrixWorld(true);
+ this.controls.target.copy(center);this.camera.position.copy(center).add(new T.Vector3(front*5,25,front*21));this.camera.lookAt(center);this.camera.updateMatrixWorld(true);
  // Leave room below the model for the control dock, especially on narrow screens.
  const up=new T.Vector3(0,1,0).applyQuaternion(this.camera.quaternion);
  const shift=(this.camera.top-this.camera.bottom)/this.camera.zoom*(innerWidth<=650?.17:.055);
@@ -98,8 +98,8 @@ export class MarketView{
  peopleFor(sim){this.disposeGroup(this.people);this.personMeshes=sim.agents.map(a=>{const g=person(this,a);this.people.add(g);return g;});}
  clearOverlay(){this.disposeGroup(this.overlay);}
  ring(x,z,r,color){let m=new T.Mesh(new T.RingGeometry(r-.04,r,64),new T.MeshBasicMaterial({color,transparent:true,opacity:.8,side:T.DoubleSide,depthWrite:false}));m.rotation.x=-Math.PI/2;m.position.set(x-STREET_LENGTH/2,.04,z-6);this.overlay.add(m);}
- highlight(type,id,sim,aroma=false){this.selected={type,id};this.clearOverlay();if(type==='stall'){let s=this.config.stalls[id];this.ring(s.x+s.w/2,s.z+s.d/2,Math.max(s.w,s.d)/2+.3,VENDORS[id].color);if(aroma){this.ring(s.x+s.w/2,s.z+s.d/2,s.aroma,VENDORS[id].color);this.overlayUntil=performance.now()+2200;}}
- if(type==='agent'){const a=sim.agents[id];this.ring(a.x,a.z,6,'#55cabb');if(a.path.length){let pts=[new T.Vector3(a.x-STREET_LENGTH/2,.1,a.z-6),...a.path.map(n=>{let p=point(n);return new T.Vector3(p.x-STREET_LENGTH/2,.1,p.z-6);})];this.overlay.add(new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:'#cef073'})));}}}
+ highlight(type,id,sim,aroma=false){this.selected={type,id};this.clearOverlay();if(type==='stall'){let s=this.config.stalls[id];this.ring(s.x+s.w/2,s.z+s.d/2,Math.max(s.w,s.d)/2+.3,VENDORS[id].color);const queuePreview=sim.queuePositions(s,Math.max(4,Math.min(8,sim.queues[id].length)));for(const p of queuePreview)this.ring(p.x,p.z,.2,'#e8c68b');if(aroma&&s.aroma){this.ring(s.x+s.w/2,s.z+s.d/2,s.aroma,VENDORS[id].color);this.overlayUntil=performance.now()+2200;}}
+ if(type==='agent'){const a=sim.agents[id];this.ring(a.x,a.z,.55,'#55cabb');for(let n=0;n<a.known.length;n++){if(!a.known[n])continue;const p=point(n);if(Math.hypot(p.x-a.x,p.z-a.z)<=6&&sim.visible(a,p))this.box(this.overlay,p.x-STREET_LENGTH/2,.025,p.z-6,.7,.01,.7,'#365b53');}for(const id of a.memory){const s=this.config.stalls[id],p=sim.servicePoint(s);this.ring(p.x,p.z,.32,'#cdb177');}if(a.path.length){let pts=[new T.Vector3(a.x-STREET_LENGTH/2,.1,a.z-6),...a.path.map(n=>{let p=point(n);return new T.Vector3(p.x-STREET_LENGTH/2,.1,p.z-6);})];this.overlay.add(new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:'#cef073'})));}}}
  screenRay(e){let r=this.canvas.getBoundingClientRect();this.pointer.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);this.ray.setFromCamera(this.pointer,this.camera);}
  ground(e){this.screenRay(e);let p=new T.Vector3();this.ray.ray.intersectPlane(new T.Plane(new T.Vector3(0,1,0),0),p);return {x:p.x+STREET_LENGTH/2,z:p.z+6};}
  down(e){if(e.button!==0)return;this.screenRay(e);let hit=this.ray.intersectObjects([...this.clickables,...this.people.children],true)[0];if(hit){let data=hit.object.userData;this.controls.enabled=false;this.downPoint={x:e.clientX,y:e.clientY,data};if(data.type==='stall'&&!this.config.stalls[data.id].fixed){let p=this.ground(e),s=this.config.stalls[data.id];this.drag={id:s.id,dx:p.x-s.x,dz:p.z-s.z,original:{x:s.x,z:s.z},moved:false};}this.canvas.setPointerCapture(e.pointerId);}}
