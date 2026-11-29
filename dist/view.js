@@ -15,11 +15,23 @@ export class MarketView{
  home(){this.cancelCameraMotion();this.viewMode='street';this.camera.zoom=1.15;this.camera.position.set(-35,35,40);this.controls.target.set(-60,0,0);this.camera.lookAt(this.controls.target);this.controls.update();if(this.renderer)this.resize();}
  setView(mode){this.cancelCameraMotion();this.viewMode=mode;const target=this.controls.target.clone();if(mode==='overview'){target.set(0,0,0);this.camera.zoom=.34;}else this.camera.zoom=1.15;const offset=mode==='overhead'?new T.Vector3(0,70,.01):mode==='reverse'?new T.Vector3(-25,65,-28):new T.Vector3(25,35,40);this.controls.target.copy(target);this.camera.position.copy(target).add(offset);this.camera.lookAt(target);this.camera.updateProjectionMatrix();this.controls.update();}
  travel(metres){this.cancelCameraMotion();if(this.viewMode==='overview')this.setView('street');const dx=metres-STREET_LENGTH/2-this.controls.target.x;this.controls.target.x+=dx;this.camera.position.x+=dx;this.controls.update();}
- cancelCameraMotion(){this.cameraMotion=null;}
+ cancelCameraMotion(keepOrigin=false){if(this.cameraMotion?.returning&&!keepOrigin)this.inspectionOrigin=null;this.cameraMotion=null;}
+ cameraSnapshot(){return {position:this.camera.position.clone(),target:this.controls.target.clone(),zoom:this.camera.zoom,mode:this.viewMode};}
+ discardInspection(){this.inspectionOrigin=null;this.cancelCameraMotion();}
+ transitionCamera(from,to,returning=false){
+ this.cancelCameraMotion(true);this.viewMode=to.mode;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){this.camera.position.copy(to.position);this.controls.target.copy(to.target);this.camera.zoom=to.zoom;this.camera.lookAt(to.target);this.camera.updateProjectionMatrix();if(returning)this.inspectionOrigin=null;return;}
+ const start=new T.Spherical().setFromVector3(from.position.clone().sub(from.target)),end=new T.Spherical().setFromVector3(to.position.clone().sub(to.target));
+ const angle=Math.atan2(Math.sin(end.theta-start.theta),Math.cos(end.theta-start.theta));
+ this.cameraMotion={from,to,start,end,angle,began:performance.now(),duration:720,returning};
+ this.camera.position.copy(from.position);this.controls.target.copy(from.target);this.camera.zoom=from.zoom;this.camera.lookAt(from.target);this.camera.updateProjectionMatrix();
+ }
+ returnFromInspection(){if(!this.inspectionOrigin)return null;const to=this.inspectionOrigin;this.cancelCameraMotion(true);const damping=this.controls.enableDamping;this.controls.enableDamping=false;this.controls.update();this.controls.enableDamping=damping;this.transitionCamera(this.cameraSnapshot(),to,true);return to;}
+
  focusStall(s){
- this.cancelCameraMotion();
+ this.cancelCameraMotion(true);
  const dampingBefore=this.controls.enableDamping;this.controls.enableDamping=false;this.controls.update();this.controls.enableDamping=dampingBefore;
- const from={position:this.camera.position.clone(),target:this.controls.target.clone(),zoom:this.camera.zoom};
+ const from=this.cameraSnapshot();if(!this.inspectionOrigin)this.inspectionOrigin=from;
  const front=s.fixed||s.z<6?1:-1,{w,d}=footprint(s);
  this.viewMode=front>0?'street':'reverse';
  const center=new T.Vector3(s.x+w/2-STREET_LENGTH/2,1,s.z+d/2-6);
@@ -31,19 +43,13 @@ export class MarketView{
  const shift=(this.camera.top-this.camera.bottom)/this.camera.zoom*(innerWidth<=650?.17:.055);
  this.camera.position.addScaledVector(up,-shift);this.controls.target.addScaledVector(up,-shift);
  const damping=this.controls.enableDamping;this.controls.enableDamping=false;this.controls.update();this.controls.enableDamping=damping;this.camera.updateProjectionMatrix();
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
- const to={position:this.camera.position.clone(),target:this.controls.target.clone(),zoom:this.camera.zoom};
- const start=new T.Spherical().setFromVector3(from.position.clone().sub(from.target)),end=new T.Spherical().setFromVector3(to.position.clone().sub(to.target));
- const angle=Math.atan2(Math.sin(end.theta-start.theta),Math.cos(end.theta-start.theta));
- this.cameraMotion={from,to,start,end,angle,began:performance.now(),duration:720};
- this.camera.position.copy(from.position);this.controls.target.copy(from.target);this.camera.zoom=from.zoom;this.camera.lookAt(from.target);this.camera.updateProjectionMatrix();
- }
+ this.transitionCamera(from,this.cameraSnapshot());
  }
  animateCamera(now){const motion=this.cameraMotion;if(!motion)return false;const t=Math.min(1,Math.max(0,(now-motion.began)/motion.duration)),e=t*t*(3-2*t),{from,to,start,end,angle}=motion;
  this.controls.target.lerpVectors(from.target,to.target,e);
  const orbit=new T.Spherical(T.MathUtils.lerp(start.radius,end.radius,e),T.MathUtils.lerp(start.phi,end.phi,e),start.theta+angle*e);
  this.camera.position.copy(this.controls.target).add(new T.Vector3().setFromSpherical(orbit));this.camera.zoom=Math.exp(T.MathUtils.lerp(Math.log(from.zoom),Math.log(to.zoom),e));
- if(t===1){this.camera.position.copy(to.position);this.controls.target.copy(to.target);this.camera.zoom=to.zoom;this.cameraMotion=null;}
+ if(t===1){this.camera.position.copy(to.position);this.controls.target.copy(to.target);this.camera.zoom=to.zoom;this.cameraMotion=null;if(motion.returning)this.inspectionOrigin=null;}
  this.camera.lookAt(this.controls.target);this.camera.updateProjectionMatrix();return true;
  }
  resize(){this.cancelCameraMotion();const w=innerWidth,h=innerHeight;this.renderer.setSize(w,h,false);const aspect=w/h;let half=aspect<1?23/aspect:24;this.camera.left=-half*aspect;this.camera.right=half*aspect;this.camera.top=half;this.camera.bottom=-half;this.camera.updateProjectionMatrix();}
