@@ -32,3 +32,10 @@ Detailed-stall edition: 14 food-specific visual recipes in `dist/stalls.js`, inc
 Mixed-use edition: seven non-food types, variable obstacle footprints, finite activity slots and dine-in seating, 42 total destinations, and category-level performance. Browser saves use v4; older saves remain untouched under their earlier key. See the semantic model for simplified transitions and assumed durations.
 
 Research/play edition: timestamped locally visible queue memory, reachable frontier exploration, flexible delivery order, walkable queue layouts, bounded seat/game capacity with matching geometry, weighted visitor interests, category performance and pinned-baseline differences. Run `node scripts/refresh-experiments.mjs` to refresh current-model example results. v4 saves are retained and offered as configurations with stale metrics removed; restore and save to recalculate.
+
+## GitHub automatic deployment
+
+The public GitHub Pages site is https://nicoleluu.github.io/after-dark/.
+Every push to `main` runs the simulator tests, packages only `dist/`, and deploys it via `.github/workflows/pages.yml`. A failing test prevents deployment and leaves the last successful site online. No build or API-key secret is required. You can also run the workflow manually from the repository's Actions tab.
+
+Use `git push origin main` after committing updates. Monitor the **Test and deploy AFTER DARK** workflow in GitHub Actions. The original ChatGPT Sites address is a separate deployment and is not updated by this workflow. Browser-local saved layouts do not transfer between these two website origins; export them from the old address if needed.
