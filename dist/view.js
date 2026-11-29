@@ -2,7 +2,8 @@ import * as T from 'three';
 import {OrbitControls} from './vendor/OrbitControls.js';
 import {VENDORS,STREET_LENGTH} from './data.js';
 import {point} from './sim.js';
-const matCache=new Map();function mat(c,em=0){const key=c+':'+em;if(!matCache.has(key))matCache.set(key,new T.MeshStandardMaterial({color:c,roughness:.65,metalness:.12,emissive:c,emissiveIntensity:em}));return matCache.get(key);}
+import {dressStall} from './stalls.js';
+const matCache=new Map();export function mat(c,em=0){const key=c+':'+em;if(!matCache.has(key))matCache.set(key,new T.MeshStandardMaterial({color:c,roughness:.65,metalness:.12,emissive:c,emissiveIntensity:em}));return matCache.get(key);}
 export class MarketView{
  constructor(canvas,onSelect,onMove,onHint){this.canvas=canvas;this.onSelect=onSelect;this.onMove=onMove;this.onHint=onHint;this.scene=new T.Scene();this.scene.background=new T.Color('#131821');this.scene.fog=new T.FogExp2('#131821',.0015);this.renderer=new T.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});this.renderer.setPixelRatio(Math.min(devicePixelRatio,2));this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=T.PCFSoftShadowMap;this.renderer.toneMapping=T.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.2;
  this.camera=new T.OrthographicCamera(-45,45,30,-30,.1,300);this.controls=new OrbitControls(this.camera,canvas);this.controls.enableDamping=true;this.controls.enableRotate=true;this.controls.mouseButtons={LEFT:T.MOUSE.PAN,MIDDLE:T.MOUSE.DOLLY,RIGHT:T.MOUSE.ROTATE};this.controls.minZoom=.25;this.controls.maxZoom=5;this.controls.maxPolarAngle=Math.PI*.44;this.controls.minPolarAngle=.001;this.home();
@@ -50,24 +51,7 @@ export class MarketView{
  disposeGroup(g){g.traverse(o=>{o.geometry?.dispose();if(o.material&&!Array.from(matCache.values()).includes(o.material)){if(o.material.map&&o.material.map!==this.glowTexture)o.material.map.dispose();o.material.dispose?.();}});g.clear();}
  build(config){this.config=config;this.disposeGroup(this.dynamic);this.stallGroups=[];this.clickables=[];for(const s of config.stalls)this.stall(s);this.clearOverlay();}
  stall(s){const v=VENDORS[s.id],g=new T.Group();g.position.set(s.x-STREET_LENGTH/2,0,s.z-6);g.userData={type:'stall',id:s.id};this.dynamic.add(g);this.stallGroups[s.id]=g;const front=s.z<6?1:-1,face=front>0?3.05:-.05;
- this.box(g,1.7,0,1.5,3.4,.25,3,'#5b584b');this.box(g,1.7,.25,1.5,3.2,.9,2.7,'#9c9d8e');this.box(g,1.7,.95,1.5,3.5,.12,3.1,'#b3bec6');
- // Wheels, metal legs, food trays, luminous signage, striped awnings.
- for(let x of [.25,3.1])for(let z of [.2,2.8]){let w=this.cylinder(g,x,-.02,z,.15,.2,'#0b101a');w.rotation.x=Math.PI/2;this.box(g,x,1.05,z,.07,1.55,.07,'#8f9fb2');}
- for(let i=0;i<6;i++)this.box(g,.3+i*.56,2.55,1.5,.55,.14,3.5,i%2?v.color:'#dbc798',0);
- this.box(g,1.7,2.35,face,3.5,.35,.12,v.color,0);this.text(g,['胡椒餅','藥燉排骨','仙草豆花','木瓜牛奶','地瓜球','現打果汁','烤魷魚','杏仁豆腐','天婦羅','龍鬚糖','水果','干貝燒'][s.id%12],1.7,2.55,front>0?3.29:-.29,3.2,.65,'#fff0ba',v.color,front>0?0:Math.PI);
- this.text(g,v.name.toUpperCase(),1.7,.65,front>0?2.91:.09,2.8,.4,'#fff0ca','#69533c',front>0?0:Math.PI);
- for(let i=0;i<4;i++){this.box(g,.45+i*.8,1.09,1.7,.58,.07,.7,'#a7b3ba');for(let j=0;j<3;j++)this.cylinder(g,.35+i*.8+j*.12,1.16,1.7,.09,.09,v.category==='drink'?v.color:'#d59d54');}
- this.box(g,1.7,2.2,1.5,2.8,.05,.08,'#fff1c6',2);
- // Each food stand gets its own equipment rather than identical trays.
- if(s.id%3===0){this.cylinder(g,2.5,1.1,1.2,.38,.5,'#676962');this.cylinder(g,2.5,1.6,1.2,.4,.07,'#c5c4ac');}
- if(s.id%3===1){for(let k=0;k<3;k++){this.cylinder(g,.7+k*.6,1.13,1.3,.22,.24,'#bc9561');this.cylinder(g,.7+k*.6,1.38,1.3,.23,.04,'#d6b57e');}}
- if(s.id%3===2){for(let k=0;k<4;k++)this.cylinder(g,.5+k*.55,1.1,1.2,.13,.4,['#a76c31','#dfbe59','#cb773d','#8d993e'][k]);}
- this.box(g,2.9,.1,2.5,.35,.5,.35,'#c17c39');this.cylinder(g,.3,0,2.5,.2,.7,'#998f74');
- // A vendor in an apron stands behind the counter.
- this.box(g,1.6,0,1.1,.38,1.1,.3,'#f1dfbd');this.box(g,1.6,.35,1.28,.35,.65,.04,v.color);this.box(g,1.6,1.1,1.1,.27,.3,.25,'#cd9c79');this.box(g,1.6,1.38,1.1,.34,.08,.3,'#f3e8cc');
- this.lantern(g,.3,2.1,face,.18);this.glow(g,1.7,.03,front>0?3.7:-.7,3.1,'#f6cc87',true);
- if(s.id%6===0){let l=new T.PointLight('#ffdc98',8,7,2);l.position.set(1.7,2,face);g.add(l);}
- if(v.category!=='drink'){for(let i=0;i<3;i++){let p=new T.Sprite(new T.SpriteMaterial({map:this.glowTexture,color:'#99bbdc',transparent:true,opacity:.13,depthWrite:false}));p.position.set(.8+i*.6,1.7+i*.3,1.8);p.scale.set(.7,1.2,1);p.userData.steam=i;g.add(p);}}
+ dressStall(this,g,s,v);
  let badgeCanvas=document.createElement('canvas');badgeCanvas.width=256;badgeCanvas.height=80;let texture=new T.CanvasTexture(badgeCanvas);texture.colorSpace=T.SRGBColorSpace;let badge=new T.Sprite(new T.SpriteMaterial({map:texture,depthTest:false,transparent:true}));badge.scale.set(3.5,1.1,1);badge.position.set(1.7,3.65,1.5);badge.userData={canvas:badgeCanvas,texture,count:-1};g.add(badge);g.userData.badge=badge;this.bake(g);
  g.traverse(o=>{if(o.isMesh){o.userData={type:'stall',id:s.id};this.clickables.push(o);}});
  }
@@ -82,7 +66,8 @@ export class MarketView{
  move(e){if(this.drag){let p=this.ground(e),d=this.drag;if(Math.hypot(e.clientX-this.downPoint.x,e.clientY-this.downPoint.y)>5)d.moved=true;if(d.moved){d.x=Math.round((p.x-d.dx)*2)/2;d.z=Math.round((p.z-d.dz)*2)/2;this.stallGroups[d.id].position.set(d.x-STREET_LENGTH/2,0,d.z-6);this.onHint('Release to place · keep the central walkway clear');}return;}
  this.screenRay(e);let hit=this.ray.intersectObjects(this.clickables,false)[0];this.canvas.style.cursor=hit?'grab':'default';}
  up(e){if(this.drag){let d=this.drag;if(d.moved)this.onMove(d.id,d.x,d.z);else this.onSelect('stall',d.id);this.drag=null;}else if(this.downPoint)this.onSelect(this.downPoint.data.type,this.downPoint.data.id);this.downPoint=null;this.controls.enabled=true;}
- update(sim,dt){for(const s of this.config.stalls){const badge=this.stallGroups[s.id].userData.badge;const count=sim.queues[s.id].length;if(badge.userData.count!==count){const c=badge.userData.canvas.getContext('2d');c.clearRect(0,0,256,80);c.fillStyle=count>8?'#a33f24':'#343c32';c.beginPath();c.roundRect(4,4,248,72,14);c.fill();c.fillStyle='#ffe4a1';c.font='600 30px sans-serif';c.textAlign='center';c.fillText(count+' waiting',128,52);badge.userData.texture.needsUpdate=true;badge.userData.count=count;}badge.visible=count>0&&this.camera.zoom>.6;}for(const a of sim.agents){let g=this.personMeshes[a.id];if(!g)continue;g.visible=sim.time>=a.spawn&&!a.done;if(!g.visible)continue;g.userData.marker.visible=a.phase==='queued';let tx=a.x-STREET_LENGTH/2,tz=a.z-6;const blend=Math.min(1,dt*8);g.position.x+=(tx-g.position.x)*blend;g.position.z+=(tz-g.position.z)*blend;g.position.y=a.phase==='queued'?0:Math.sin(performance.now()*.008+a.id)*.025;if(a.path.length){let p=point(a.path[0]);g.rotation.y=Math.atan2(p.x-a.x,p.z-a.z);}}
+ update(sim,dt){const now=performance.now()*.001;this.dynamic.traverse(o=>{if(o.userData.vapor){const a=o.userData.vapor,t=(now*.22+a.phase)%1;o.position.set(a.x+Math.sin(t*5+a.phase)*.12,a.y+t*1.25,a.z);o.scale.setScalar(.24+t*.75);o.material.opacity=Math.sin(t*Math.PI)*.22;}});
+for(const s of this.config.stalls){const badge=this.stallGroups[s.id].userData.badge;const count=sim.queues[s.id].length;if(badge.userData.count!==count){const c=badge.userData.canvas.getContext('2d');c.clearRect(0,0,256,80);c.fillStyle=count>8?'#a33f24':'#343c32';c.beginPath();c.roundRect(4,4,248,72,14);c.fill();c.fillStyle='#ffe4a1';c.font='600 30px sans-serif';c.textAlign='center';c.fillText(count+' waiting',128,52);badge.userData.texture.needsUpdate=true;badge.userData.count=count;}badge.visible=count>0&&this.camera.zoom>.6;}for(const a of sim.agents){let g=this.personMeshes[a.id];if(!g)continue;g.visible=sim.time>=a.spawn&&!a.done;if(!g.visible)continue;g.userData.marker.visible=a.phase==='queued';let tx=a.x-STREET_LENGTH/2,tz=a.z-6;const blend=Math.min(1,dt*8);g.position.x+=(tx-g.position.x)*blend;g.position.z+=(tz-g.position.z)*blend;g.position.y=a.phase==='queued'?0:Math.sin(performance.now()*.008+a.id)*.025;if(a.path.length){let p=point(a.path[0]);g.rotation.y=Math.atan2(p.x-a.x,p.z-a.z);}}
  if(this.overlayUntil&&performance.now()>this.overlayUntil){this.overlayUntil=0;if(this.selected?.type==='stall')this.highlight('stall',this.selected.id,sim);}
  this.controls.update();this.renderer.render(this.scene,this.camera);}
  capture(){this.renderer.render(this.scene,this.camera);return this.canvas.toDataURL('image/jpeg',.8);}

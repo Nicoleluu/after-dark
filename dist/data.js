@@ -21,6 +21,9 @@ const VENDOR_SAMPLE = [
 export const STREET_LENGTH=180, STREET_WIDTH=12;
 // Extra stands repeat the documented food sample, not claims of additional real vendors.
 export const VENDORS=Array.from({length:36},(_,id)=>({...VENDOR_SAMPLE[id%12],id,sampleId:id%12,name:VENDOR_SAMPLE[id%12].name+(id>=12?' · '+(Math.floor(id/12)+1):''),color:['#ba392d','#d8ab42','#65815d','#c66a39','#ba4033','#728258'][id%6]}));
+// Two designed food stands extend the sourced sample; they are not verified businesses.
+Object.assign(VENDORS[12],{name:'Stinky tofu',original:'現炸臭豆腐',category:'savory',sign:'TOFU',kind:'tofu',source:null});
+Object.assign(VENDORS[13],{name:'Bubble tea',original:'手搖珍珠奶茶',category:'drink',sign:'TEA',kind:'tea',source:null});
 export const clone = x=>JSON.parse(JSON.stringify(x));
 export function defaultConfig(){return {crowd:180,width:3,service:1,seed:42,stalls:VENDORS.map((v,i)=>({id:i,x:5+Math.floor(i/2)*9.4,z:i%2?7.5:1.5,service:1,aroma:7}))};}
 export function layoutWidth(c,w){c.width=w; for(const s of c.stalls)s.z=s.z<6?6-w/2-3:6+w/2; return c;}

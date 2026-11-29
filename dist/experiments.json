@@ -264,13 +264,13 @@
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 2.2601851851851853,
+      "waiting": 2.387453703703704,
       "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6127777777777778,
+      "deliveryTime": 0.6066666666666667,
       "finished": 180,
       "visitors": 180,
       "deliveries": 15,
-      "congestion": 0.17619939489987033,
+      "congestion": 0.19227016885553472,
       "time": 1800,
       "queue": 0
     }
@@ -540,13 +540,13 @@
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 2.353587962962963,
+      "waiting": 2.391574074074074,
       "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6316666666666666,
+      "deliveryTime": 0.6205555555555555,
       "finished": 180,
       "visitors": 180,
       "deliveries": 15,
-      "congestion": 0.10482135170038744,
+      "congestion": 0.12550842533410808,
       "time": 1800,
       "queue": 0
     }
@@ -815,16 +815,16 @@
       ]
     },
     "metrics": {
-      "shopping": 0.875,
-      "waiting": 8.817098765432098,
+      "shopping": 0.8444444444444444,
+      "waiting": 9.444917168674698,
       "delivery": 0.4166666666666667,
-      "deliveryTime": 0.6444444444444444,
-      "finished": 315,
+      "deliveryTime": 0.6294444444444445,
+      "finished": 304,
       "visitors": 360,
       "deliveries": 15,
-      "congestion": 0.4678568363230624,
+      "congestion": 0.4780317954826591,
       "time": 1800,
-      "queue": 45
+      "queue": 56
     }
   },
   {
@@ -1092,13 +1092,13 @@
     },
     "metrics": {
       "shopping": 1,
-      "waiting": 0.9616435185185186,
+      "waiting": 1.0174074074074073,
       "delivery": 0.4166666666666667,
-      "deliveryTime": 0.5755555555555555,
+      "deliveryTime": 0.59,
       "finished": 180,
       "visitors": 180,
       "deliveries": 15,
-      "congestion": 0.1462758219377364,
+      "congestion": 0.16317104565760582,
       "time": 1800,
       "queue": 0
     }

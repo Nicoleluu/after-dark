@@ -26,3 +26,5 @@ A geometric night-market miniature inspired by the user's Tokyo 42 / Cloudpunk r
 
 ## First-version limitations
 Soft personal-space/yielding, coarse one-metre grid and simplified queues. Stalls are individually movable within two street bands; the road perimeter is fixed. No calibrated pedestrian physics or real-time crowd feeds. Exact heights are artistic. Final reviewed slide deck and videos are separate submission preparation; recording tools and a project guide are provided.
+
+Detailed-stall edition: 14 food-specific visual recipes in `dist/stalls.js`, including two explicitly designed (not sourced business) tofu/tea stands. Shared materials are batched per stall; steam animates separately. Models are stylized, not surveyed vendor equipment.
