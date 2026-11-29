@@ -1,3 +1,4 @@
+import {activeEvent} from './events.js';
 import {VENDORS,clone,STREET_LENGTH,footprint,ACTIVITY_GROUPS} from './data.js';
 export const W=STREET_LENGTH,H=12;
 export function rng(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
@@ -11,7 +12,7 @@ export function pathfind(grid,start,end,known=null){
 }
 export function euclidean(a,b){return Math.hypot(a.x-b.x,a.z-b.z);}
 export class Simulation{
- constructor(config){this.config=clone(config);this.grid=makeGrid(config);this.random=rng(config.seed);this.time=0;this.agents=[];this.waits=[];this.deliveries=[];this.blocked=0;this.walking=0;this.queues=config.stalls.map(()=>[]);this.visits=new Uint32Array(W*H);this.finished=0;this.active=config.stalls.map(()=>[]);this.records=[];
+ constructor(config){this.config=clone(config);this.grid=makeGrid(config);this.random=rng(config.seed);this.time=0;this.agents=[];this.waits=[];this.deliveries=[];this.blocked=0;this.walking=0;this.queues=config.stalls.map(()=>[]);this.visits=new Uint32Array(W*H);this.finished=0;this.active=config.stalls.map(()=>[]);this.records=[];this.triggeredEvents=new Set();this.eventLog=[];this.visitorTotal=config.crowd;
  const kinds=['savory','sweet','drink','play','shopping','services'],mix=config.mix||{food:3,play:1,shopping:1,services:1};
  const pick=exclude=>{const options=kinds.filter(k=>k!==exclude),weights=options.map(k=>kinds.indexOf(k)<3?mix.food/3:mix[k]),total=weights.reduce((n,w)=>n+w,0);let n=this.random()*total;return options.find((k,i)=>(n-=weights[i])<0)||options[0];};
  for(let i=0;i<config.crowd;i++){const first=pick();this.addAgent(i,'visitor',[first,pick(first)],i*.35);}
@@ -23,7 +24,7 @@ export class Simulation{
  this.config=clone(config);this.grid=makeGrid(config);this.queueSignature=null;
  for(const a of this.agents){
   a.path=[];a.nextPlan=0;a.known.fill(0);a.exploreVisits.fill(0);a.memory=[];a.observations={};a.landmarks=[];
-  if(a.target!==null&&['using','seated'].includes(a.phase)){Object.assign(a,this.activityPoint(this.config.stalls[a.target],a.slot));continue;}
+  if(a.target!==null&&['using','seated'].includes(a.phase)){Object.assign(a,this.activityPoint({...this.config.stalls[a.target],capacity:Math.max(this.config.stalls[a.target].capacity,a.slot+1)},a.slot));continue;}
   if(a.target!==null&&a.phase==='unloading'){Object.assign(a,this.servicePoint(this.config.stalls[a.target]));continue;}
   if(a.phase==='queued')continue;
   if(this.grid[cell(a.x,a.z)]){let closest=null,distance=Infinity;for(let n=0;n<this.grid.length;n++){if(this.grid[n])continue;const p=point(n),d=euclidean(a,p);if(d<distance){distance=d;closest=p;}}if(closest)Object.assign(a,closest);}
@@ -41,9 +42,15 @@ export class Simulation{
  servicePoint(s){const {w,d}=footprint(s);return {x:s.x+w/2,z:s.fixed?.5:s.z<6?s.z+d+.6:s.z-.6};}
  activityPoint(s,slot){const {w,d}=footprint(s),v=VENDORS[s.id];if(v.group==='play')return {x:s.x+w*((slot+.5)/(s.capacity||1)),z:s.z<6?s.z+d+.35:s.z-.35};if(s.seats)return {x:s.x+4.3+(slot%2)*1.45,z:s.z+.7+Math.floor(slot/2)*1.7};return {x:s.x+w*((slot+.5)/(s.capacity||1)),z:s.fixed?.5:s.z<6?s.z+d-.4:s.z+.4};}
  complete(a,s){const exit=this.servicePoint(s);a.x=exit.x;a.z=exit.z;const category=VENDORS[s.id].category;a.completedTasks.push({goal:category,stall:s.id,elapsed:this.time-a.taskStart,at:this.time});this.records.push({stall:s.id,category,group:VENDORS[s.id].group,wait:a.serviceStarted-a.queuedAt,elapsed:this.time-a.taskStart});a.goals.splice(a.goals.indexOf(category),1);a.taskStart=this.time;a.phase='exploring';a.target=null;a.nextPlan=0;a.path=[];if(!a.goals.length){a.done=true;a.phase='complete';a.completedAt=this.time;this.finished++;}}
+ visitorCost(a,s){const base=euclidean(a,this.servicePoint(s))+(a.observations[s.id]?.queue||0)*2,e=activeEvent(this.config.events,this.time);return a.type==='visitor'&&e?.type==='viral'&&e.stallId===s.id?base/e.multiplier:base;}
+ processEvents(){for(const e of this.config.events||[]){if(e.at>this.time||this.triggeredEvents.has(e.id))continue;this.triggeredEvents.add(e.id);this.eventLog.push({...e});if(e.type!=='tour')continue;
+ const random=rng(e.seed),kinds=['savory','sweet','drink','play','shopping','services'],mix=this.config.mix||{food:3,play:1,shopping:1,services:1};
+ const pick=exclude=>{const options=kinds.filter(k=>k!==exclude),weights=options.map(k=>kinds.indexOf(k)<3?mix.food/3:mix[k]);let n=random()*weights.reduce((a,b)=>a+b,0);return options.find((k,i)=>(n-=weights[i])<0)||options[0];};
+ for(let i=0;i<e.count;i++){const first=pick(),id=this.agents.length;this.addAgent(id,'visitor',[first,pick(first)],e.at+i*1.5);const a=this.agents.at(-1);a.x=e.entry==='west'?.5:W-.5;a.z=4.5+i%3;a.heading=e.entry==='west'?1:-1;a.tour=true;a.eventId=e.id;}this.visitorTotal+=e.count;
+ }}
  choose(a){
  let candidates=this.config.stalls.filter(s=>a.memory.includes(s.id)&&(a.type==='supplier'?a.goals.includes(s.id):a.goals.includes(VENDORS[s.id].category)&&(VENDORS[s.id].group!=='play'||VENDORS[s.id].kind===a.gamePreference)));
- candidates.sort((s,t)=>euclidean(a,this.servicePoint(s))+(a.observations[s.id]?.queue||0)*2-euclidean(a,this.servicePoint(t))-(a.observations[t.id]?.queue||0)*2);
+ candidates.sort((s,t)=>this.visitorCost(a,s)-this.visitorCost(a,t));
  for(const s of candidates){const sp=this.servicePoint(s),center=cell(sp.x,sp.z);for(const n of [center,center-1,center+1,center-W,center+W]){if(n<0||n>=W*H||this.grid[n]||!a.known[n]||euclidean(point(n),sp)>=1.1)continue;const p=pathfind(this.grid,cell(a.x,a.z),n,a.known);if(p!==null){a.target=s.id;a.path=p;a.phase='heading';return;}}}
  if(a.phase==='exploring'&&a.path.length)return;
  a.target=null;a.phase='exploring';
@@ -59,7 +66,7 @@ export class Simulation{
  else {a.path=[];a.phase='searching';}
 
  }
- step(dt=.5){this.time+=dt;
+ step(dt=.5){this.time+=dt;this.processEvents();
  // A visit occupies a real activity/seat slot; queued visitors wait outside it.
  for(const s of this.config.stalls){const q=this.queues[s.id],active=this.active[s.id],v=VENDORS[s.id];
   for(let i=active.length-1;i>=0;i--){const a=this.agents[active[i]];a.serviceRemaining-=dt*this.config.service*s.service;if(a.serviceRemaining<=0){active.splice(i,1);this.complete(a,s);}}
@@ -94,9 +101,9 @@ export class Simulation{
  placeQueues(){const signature=this.queues.map(q=>q.join('.')).join(',');if(signature===this.queueSignature)return;this.queueSignature=signature;const reserved=new Set(this.config.stalls.map(s=>{const p=this.servicePoint(s);return cell(p.x,p.z);}));for(const s of this.config.stalls){const q=this.queues[s.id];if(!q.length)continue;const positions=this.queuePositions(s,q.length,reserved);q.forEach((id,i)=>{if(positions[i])Object.assign(this.agents[id],positions[i]);});}}
  deliveryDiagnostics(){const result={completed:this.deliveries.length,undiscovered:0,unreachable:0,pending:0,travelling:0,unloading:0};for(const a of this.agents.filter(a=>a.type==='supplier'))for(const id of a.goals){if(!a.memory.includes(id)){result.undiscovered++;continue;}if(a.target===id){result[a.phase==='unloading'?'unloading':'travelling']++;continue;}const p=this.servicePoint(this.config.stalls[id]);result[pathfind(this.grid,cell(a.x,a.z),cell(p.x,p.z),a.known)===null?'unreachable':'pending']++;}return result;}
  metrics(){const categories={};for(const group of ACTIVITY_GROUPS){const rows=this.records.filter(r=>r.group===group),assigned=this.agents.filter(a=>a.type==='visitor').reduce((n,a)=>n+a.initialGoals.filter(c=>VENDORS.some(v=>v.category===c&&v.group===group)).length,0);categories[group]={assigned,completed:rows.length,completion:assigned?rows.length/assigned:0,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null,time:rows.length?rows.reduce((n,r)=>n+r.elapsed,0)/rows.length/60:null};}
- const stalls=this.config.stalls.map(s=>{const rows=this.records.filter(r=>r.stall===s.id);return {completed:rows.length,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null};});const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length/60:null;return {deliveryDiagnostics:this.deliveryDiagnostics(),categories,stalls,shopping:this.finished/this.config.crowd,waiting:avg(this.waits),delivery:this.deliveries.length/this.config.stalls.length,deliveryTime:avg(this.deliveries),finished:this.finished,visitors:this.config.crowd,deliveries:this.deliveries.length,congestion:this.walking?this.blocked/this.walking:0,time:this.time,queue:this.queues.reduce((s,q)=>s+q.length,0)};}
+ const stalls=this.config.stalls.map(s=>{const rows=this.records.filter(r=>r.stall===s.id);return {completed:rows.length,waiting:rows.length?rows.reduce((n,r)=>n+r.wait,0)/rows.length/60:null};});const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length/60:null;return {deliveryDiagnostics:this.deliveryDiagnostics(),categories,stalls,shopping:this.finished/this.visitorTotal,waiting:avg(this.waits),delivery:this.deliveries.length/this.config.stalls.length,deliveryTime:avg(this.deliveries),finished:this.finished,visitors:this.visitorTotal,eventCount:this.eventLog.length,deliveries:this.deliveries.length,congestion:this.walking?this.blocked/this.walking:0,time:this.time,queue:this.queues.reduce((s,q)=>s+q.length,0)};}
 }
 export function evaluate(config,seconds=1800){const s=new Simulation(config);for(let t=0;t<seconds;t+=.5)s.step(.5);return s.metrics();}
 
 export function agentProgress(a,time){const end=a.done?a.completedAt:time;return {completed:a.initialGoals.length-a.goals.length,total:a.initialGoals.length,elapsed:Math.max(0,end-a.spawn),currentElapsed:a.done?0:Math.max(0,time-a.taskStart),done:a.done};}
-export function canRecycleAgent(a,time,selectedId=null){return a.done&&a.id!==selectedId&&time-a.completedAt>2;}
+export function canRecycleAgent(a,time,selectedId=null){return a.done&&!a.tour&&a.id!==selectedId&&time-a.completedAt>2;}
