@@ -89,3 +89,19 @@
   body:not(.first-person) .metric strong{font-size:29px}
   body:not(.first-person) .category-pulse{padding-top:7px}
 }
+
+/* The gate is the title screen. Keep its sign and street unobstructed. */
+#entrance{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:linear-gradient(0deg,rgba(15,19,23,.65),transparent 35%,transparent 85%,rgba(15,19,23,.2));transition:opacity .45s ease}
+.entrance-caption{position:absolute;top:30px;left:36px;color:#f7e1af;font-size:14px;letter-spacing:.12em}
+.entrance-action{position:absolute;bottom:12%;text-align:center}
+#startMarket{min-width:170px;padding:14px 36px;border:1px solid #f5d28c;border-radius:6px;background:#eed39c;color:#302719;font-size:22px;font-weight:650;box-shadow:0 4px 30px #eea94924}
+#startMarket:hover{background:#ffe6b5;box-shadow:0 4px 35px #eea94945}
+#startMarket:focus-visible{outline:3px solid white;outline-offset:5px}
+.entrance-action p{color:#f0e5d0;font-size:13px;margin:12px 0}
+body.at-entrance>:not(#world):not(#entrance):not(#loading):not(script){visibility:hidden;opacity:0}
+body.at-entrance #world{pointer-events:none}
+body.entering-market #entrance{opacity:0;pointer-events:none}
+body:not(.at-entrance)>header,body:not(.at-entrance)>footer,body:not(.at-entrance)>#controls,body:not(.at-entrance)>.world-tools{animation:market-ui .5s ease both}
+@keyframes market-ui{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#entrance{transition:none}body:not(.at-entrance)>*{animation:none!important}}
+@media(max-width:650px){.entrance-caption{top:24px;left:24px}.entrance-action{bottom:16%}}
