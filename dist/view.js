@@ -15,6 +15,19 @@ export class MarketView{
  home(){this.viewMode='street';this.camera.zoom=1.15;this.camera.position.set(-35,35,40);this.controls.target.set(-60,0,0);this.camera.lookAt(this.controls.target);this.controls.update();if(this.renderer)this.resize();}
  setView(mode){this.viewMode=mode;const target=this.controls.target.clone();if(mode==='overview'){target.set(0,0,0);this.camera.zoom=.34;}else this.camera.zoom=1.15;const offset=mode==='overhead'?new T.Vector3(0,70,.01):mode==='reverse'?new T.Vector3(-25,65,-28):new T.Vector3(25,35,40);this.controls.target.copy(target);this.camera.position.copy(target).add(offset);this.camera.lookAt(target);this.camera.updateProjectionMatrix();this.controls.update();}
  travel(metres){if(this.viewMode==='overview')this.setView('street');const dx=metres-STREET_LENGTH/2-this.controls.target.x;this.controls.target.x+=dx;this.camera.position.x+=dx;this.controls.update();}
+ focusStall(s){
+ const front=s.fixed||s.z<6?1:-1,{w,d}=footprint(s);
+ this.viewMode=front>0?'street':'reverse';
+ const center=new T.Vector3(s.x+w/2-STREET_LENGTH/2,1,s.z+d/2-6);
+ // Face the service edge with enough elevation to see over the opposite row.
+ this.camera.zoom=Math.min(5,4.4*5/Math.max(5,w));
+ this.controls.target.copy(center);this.camera.position.copy(center).add(new T.Vector3(front*8,17,front*20));this.camera.lookAt(center);this.camera.updateMatrixWorld(true);
+ // Leave room below the model for the control dock, especially on narrow screens.
+ const up=new T.Vector3(0,1,0).applyQuaternion(this.camera.quaternion);
+ const shift=(this.camera.top-this.camera.bottom)/this.camera.zoom*(innerWidth<=650?.17:.055);
+ this.camera.position.addScaledVector(up,-shift);this.controls.target.addScaledVector(up,-shift);
+ const damping=this.controls.enableDamping;this.controls.enableDamping=false;this.controls.update();this.controls.enableDamping=damping;this.camera.updateProjectionMatrix();
+ }
  resize(){const w=innerWidth,h=innerHeight;this.renderer.setSize(w,h,false);const aspect=w/h;let half=aspect<1?23/aspect:24;this.camera.left=-half*aspect;this.camera.right=half*aspect;this.camera.top=half;this.camera.bottom=-half;this.camera.updateProjectionMatrix();}
  box(g,x,y,z,w,h,d,c,em=0){let m=new T.Mesh(new T.BoxGeometry(w,h,d),mat(c,em));m.position.set(x,y+h/2,z);m.castShadow=h>.3;m.receiveShadow=true;g.add(m);return m;}
  cylinder(g,x,y,z,r,h,c){let m=new T.Mesh(new T.CylinderGeometry(r,r,h,10),mat(c));m.position.set(x,y+h/2,z);m.castShadow=true;g.add(m);return m;}
