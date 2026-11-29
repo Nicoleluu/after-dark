@@ -1,3 +1,4 @@
+import { buildEntranceGate } from './entrance-gate.js';
 import { MarketEntrance } from './entrance.js';
 import {distanceEvidence} from './spatial-evidence.js';
 import {RainAtmosphere} from './rain-atmosphere.js';
@@ -109,7 +110,8 @@ export class MarketView{
  this.gate(-88);this.gate(88);this.box(g,-99,-.15,0,18,.15,22,'#454640');for(let z=-8;z<9;z+=2)this.box(g,-102,.01,z,2,.02,.65,'#b1aa8a');
  for(let x=-87;x<88;x+=3)this.box(g,x,.018,.5,1,.012,.035,'#b7ac7b');
  }
- gate(x){const g=this.static;const light=new T.PointLight('#ffc078',22,18,2);light.position.set(x-3,4,0);g.add(light);for(let z of [-4.7,4.7]){this.box(g,x,0,z,.7,5.6,.7,'#a63a28');this.box(g,x,0,z,.95,.45,.95,'#aaa18a');this.box(g,x,4.8,z,.9,.5,.9,'#d5a348');}this.box(g,x,4.8,0,.65,.8,10,'#97372a');for(const side of [-1,1]){this.text(g,'AFTER DARK',x+side*.36,5.36,0,5.8,.8,'#ffe3a0','#742720',side*Math.PI/2);this.text(g,'NIGHT MARKET',x+side*.37,4.87,0,4.2,.35,'#ffe3a0','#742720',side*Math.PI/2);}for(let z=-5;z<=5;z+=.4){for(const side of [-1,1]){this.box(g,x+side*1.28,5.63,z,.075,.09,.09,'#ffcc77',2);this.glow(g,x+side*1.32,5.7,z,.32,'#ffbf5b');}}for(let k=0;k<4;k++)this.box(g,x,5.6+k*.18,0,2.5-k*.3,.18,11-k*.4,'#a95435');for(let z of [-5.5,5.5]){let edge=this.box(g,x,6.1,z,2.3,.18,1,'#c08243');edge.rotation.x=z<0?-.3:.3;}for(let z of [-3.5,-1.8,0,1.8,3.5])this.lantern(g,x,4,z,.32);}
+ gate(x){buildEntranceGate(this,x);}
+
  disposeGroup(g){g.traverse(o=>{if(o.userData.povMaterial){o.userData.povMaterial.dispose();o.material=o.userData.originalMaterial;}o.geometry?.dispose();if(o.material&&!Array.from(matCache.values()).includes(o.material)){if(o.material.map&&o.material.map!==this.glowTexture)o.material.map.dispose();o.material.dispose?.();}});g.clear();}
  build(config){const previous=this.stallGroups.map(g=>({x:g.position.x,z:g.position.z})),changed=this.layoutGap!==undefined&&this.layoutGap!==config.width;this.config=config;this.disposeGroup(this.dynamic);this.stallGroups=[];this.clickables=[];for(const s of config.stalls)this.stall(s);
  const rows=config.stalls.filter(s=>!s.fixed&&previous[s.id]).map(s=>({id:s.id,from:previous[s.id].z,to:s.z-6,fromX:previous[s.id].x,toX:s.x-STREET_LENGTH/2}));
